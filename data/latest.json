@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 01:43 CST",
+  "generated_at": "2026-11-30 02:07 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,168 +273,168 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "score": 481949,
+      "score": 483099,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-11-28T17:43:33Z"
+      "published": "2026-11-29T18:07:49Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395367,
+      "score": 395430,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-11-28T17:39:10Z"
+      "published": "2026-11-29T18:00:29Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 328909,
+      "score": 329692,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-11-28T17:43:26Z"
+      "published": "2026-11-29T18:07:27Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 312319,
+      "score": 312869,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-11-28T17:42:59Z"
+      "published": "2026-11-29T18:06:39Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 266719,
+      "score": 266965,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-11-28T17:42:04Z"
+      "published": "2026-11-29T18:06:15Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 266719,
+      "score": 266965,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-11-28T17:42:04Z"
+      "published": "2026-11-29T18:06:15Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "score": 212779,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-11-29T18:07:55Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "score": 212779,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-11-29T18:07:55Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 212360,
+      "score": 212467,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-11-28T17:38:40Z"
-    },
-    {
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "source": "GitHub",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "score": 212127,
-      "tags": [
-        "AI/Agent",
-        "ai",
-        "ai-agents",
-        "ai-crawler"
-      ],
-      "published": "2026-11-28T17:36:49Z"
-    },
-    {
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "source": "GitHub",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "score": 212127,
-      "tags": [
-        "AI/Agent",
-        "ai",
-        "ai-agents",
-        "ai-crawler"
-      ],
-      "published": "2026-11-28T17:36:49Z"
+      "published": "2026-11-29T17:50:37Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 200653,
+      "score": 201293,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-11-28T17:41:43Z"
+      "published": "2026-11-29T18:03:54Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
-      "summary": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 188391,
+      "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "score": 188511,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-11-28T17:39:49Z"
+      "published": "2026-11-29T18:03:03Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "score": 188204,
+      "score": 188226,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agents",
         "ai"
       ],
-      "published": "2026-11-28T17:38:46Z"
+      "published": "2026-11-29T18:04:18Z"
     }
   ],
   "stocks": [
@@ -458,30 +458,30 @@
   "information_gap": {
     "items": [
       {
-        "title": "M5: Claude-backed plan, implement, verify stages",
-        "url": "https://github.com/jozifmikhael/agent-runner/issues/34",
+        "title": "Priority tasks: a burst of webhook-triggered foreman ticks is reported as a loop, and cannot be acknowledged",
+        "url": "https://github.com/dividendsolo/collector/issues/309",
         "source": "GitHub Issues",
-        "summary": "Depends on #33. Spec review: required (re-run after SDK details are verified). The spec reviewer could not load the `claude-api` skill; the implementer reads it first (Skill tool) and corrects any SDK detail below that disagrees with it, saying so in the PR.\n\nReplace the fake `time.sleep` stages with real Claude calls: plan, implement, verify. Contract in #33.\n\n## Structure\n\n`worker.py` is growing past one job. Split by responsibility, keeping the flow readable top-down:\n- `worker.py` — CLI, loo",
-        "score": 1.0,
+        "summary": "> *This was generated by AI during triage.*\n\n## What happens\n\nDuring a triage session on 2026-11-29 James saw this in Priority tasks:\n\n`Foreman on ezio started 10 times in 60 s: it is starting itself in a loop`\n\nThe foreman was not looping. Every one of those starts was a GitHub webhook firing because a card had just been labelled `ready-for-agent`. The session moved ten cards in about five minutes, so ten ticks started, each one a correct response to a real card becoming available. `~/.hermes/l",
+        "score": 4.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 4 项"
+        "evidence": "关键词命中 1 项"
       },
       {
-        "title": "AI agent 引擎解耦：可插拔引擎（claude/pi/opencode/dsh）+ 统一前端",
-        "url": "https://github.com/sidestai/sidedesk-win/issues/288",
+        "title": "Website: fix 138 broken external links (blog, user stories, security.txt)",
+        "url": "https://github.com/apache/camel-website/issues/1892",
         "source": "GitHub Issues",
-        "summary": "> [!NOTE]\n> 从私有仓库 `gozhhu/sidedesk-win` 复制的历史记录。\n> - 复制日期：2026-11-29\n> - 原 Issue：[#361](https://github.com/gozhhu/sidedesk-win/issues/361)\n> - 原作者：MrKop-git\n> - 创建时间：2026-10-07T01:47:52Z\n> - 更新时间：2026-10-18T09:14:55Z\n> - 原状态：开放\n> - 原负责人：无\n> - 原里程碑：backlog 待排期\n> 源记录保留；新库中的作者与操作时间为复制账号所有。正文内原仓库编号引用已改为显式链接。\n\n<!-- sidedesk-issue-migration:gozhhu/sidedesk-win:361 -->\n\n## 背景与目标\n\n当前 AI agent 调用散在两处：gateway 边车的 `/dispatch` 一次性任务模型（语音任务链路）与三条直连 LLM API 的对话通路，引擎与前端耦合，无法更换引擎。\n\n**目标**：AI agent 引擎可插拔（claude ",
+        "summary": "## Description\n\nA trial run of the external link check from #1891 (lychee, against `main` on 2026-11-29) found **138 broken external links** out of 3,291 unique URLs. Links to camel.apache.org itself and to the docs are excluded; `check:links` covers those.\n\n| Where | Broken |\n|---|---|\n| Blog posts (`content/blog/`) | 111 |\n| `content/community/user-stories.md` | 16 |\n| Security advisories (`content/security/`) | 6 |\n| Release notes (`content/releases/release-2.21.0.md`) | 3 |\n| `content/misc/s",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 3 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -497,17 +497,30 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "Morning cycle board: GLOBALSTATUS x RUCKUS (max 6)",
-        "url": "https://github.com/lquessenberry/downtime-checker/issues/75",
+        "title": "项目路线图与进度 · 从建仓、日常开发到交付和清理",
+        "url": "https://github.com/chrono-harness/chrono-harness-main/issues/15",
         "source": "GitHub Issues",
-        "summary": "Parent: #2. Bounded morning loop. Does not FTP. Does not merge production.\n\n<!-- cycle: 1 -->\n\n## Roles\n- GLOBALSTATUS: product owner (layers, pins, NUKEMAP link, staging)\n- RUCKUS: reviewer (tests, licenses, no SPLC dump, no auto-merge)\n\n## PR order\n1. #60 designations ingest + geocode + Cesium pins (this cycle)\n2. #59 unified claims.jsonl\n3. #34 poll-runner rebase onto feat/globalstatus-prod\n4. #39 NUKEMAP remains an external link\n5. Radiation cluster #68–#74\n6. Low-bandwidth #62–#67\n\n## Cycle",
-        "score": 191.0,
+        "summary": "第一次克隆一个业务仓，agent 能从根指南找到工具、跑完检查、把结果交给需要的人吗？这张路线图跟踪从模板接入到真实使用的整条路。\n\n<!-- spec-roadmap:progress:start -->\n**93 个场景均已按各自列明的范围验收。** 第 26 项在固定的 25 仓矩阵中补齐了工作树重绑、旧分页迁移与证据别名保管的生产判断及下游原件。两项 Dependabot 上线后的自然事件验收仍开放。[场景 26 签收](https://github.com/chrono-harness/chrono-harness-judge-projects/issues/23#issuecomment-7259368867) · [其他场景原验收](https://github.com/chrono-harness/chrono-harness-main/issues/15#issuecomment-7161213425)\n<!-- spec-roadmap:progress:end -->\n\n<!-- org-issue-snapshot:start -->\n11 月 30 日核对时，",
+        "score": 74.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 3 项"
+      },
+      {
+        "title": "Epic [0037]: Simple Ariadne — one CLI, one approval, automatic drafts, Ossie 0.3",
+        "url": "https://github.com/legout/ariadne/issues/127",
+        "source": "GitHub Issues",
+        "summary": "<!-- record-0037-epic-2026-11-23 -->\n\nRetrospective tracker record for **spec 0037 r2**, created on 2026-11-23 at the owner's request to document work that ran without tickets (\"add issues for history reasons\"). It groups the umbrella's sub-specifications on the tracker. It adds no scope and grants nothing: approval, execution, integration and publication authority stay with the sources and the owner.\n\n## Approved sources\n\n- [Spec 0037 r2](https://github.com/legout/ariadne/blob/3a2e5bb5cad394eb3",
+        "score": 27.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "What does dimensionality reduction mean?",
@@ -562,68 +575,57 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[bug] Skip intro button not retained after initial timeout",
-        "url": "https://github.com/Silo-Server/silo-android/issues/1017",
+        "title": "bug(migration): repo-upgrade fails with 'File name too long' part-way, leaving three instances written twice",
+        "url": "https://github.com/the-greenman/srs-rust/issues/1739",
         "source": "GitHub Issues",
-        "summary": "### What happened\n\nSame behavior as reported for server/web UI\nhttps://github.com/Silo-Server/silo-server/issues/3365\n\nIf you miss the skip intro button and then activate the player UI during the intro, the skip intro button is no longer available\n\n### Steps to reproduce\n\n1. Play file\n2. wait for \"Skip Intro\" to appear\n3. ignore it and let it \"time out\"\n4. touch screen to activate player web UI\n5. No \"Skip Intro\" button appears, even when still in the intro\n\n\n### Expected behavior\n\nTo show the s",
-        "score": 4.0,
+        "summary": "## What happens\n\n`srs repo apply-migration --id repo-upgrade` on a copy of the srs-programme corpus exits 1 after writing three files, and leaves the repository with those three instances present twice.\n\n```\nio error at \".../records/notes/nearby-ai-needs-communities-…-vsm-2026-11-07-2df79a12.json\": File name too long (os error 36)\n```\n\nThe file name it tries to write is 276 bytes. The limit on Linux is 255.\n\n## State before\n\n`srs repo migrations` reports the entry on build 676 and on build 705 a",
+        "score": 1.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Maven Build Failure with &quot;mvn install&quot; command",
+        "url": "https://stackoverflow.com/questions/54528556/maven-build-failure-with-mvn-install-command",
+        "source": "Stack Overflow",
+        "summary": "<p>I was trying to generate and test my codes (if working) for Cucumber-Maven report then opened command prompt. I have tried \"mvn clean\", it was BUILD SUCCESS. After that, I have tried \"mvn install\" and encountered BUILD FAILURE (error was shown).</p>\n\n<pre><code>[INFO] ------------------------------------------------------------------------\n[INFO] BUILD FAILURE\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  22.844 s\n[INFO] Finished at: 2019-",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Pull rows from a Google Sheet, and place them into an email (365)",
+        "url": "https://stackoverflow.com/questions/76502211/pull-rows-from-a-google-sheet-and-place-them-into-an-email-365",
+        "source": "Stack Overflow",
+        "summary": "<p>im stuck with an automation workflow on Make.com</p>\n<p>I'm trying to create a flow that starts with Google Forms, once a form has been submitted, it will automatically add a new row in Sheets, and then send them a confirmation email.</p>\n<p>However, I want to send myself an email when the first 3 forms are created, with the details that they have entered in the form. As of right now, i have everything set up correctly except the final email. I can't figure out how to pull the 3 rows of data ",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "易用性与流程",
         "urgency": "中",
         "audience": "个人用户",
         "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[Bug] Merged parent upgrade warns about a path the higher version already fixes",
-        "url": "https://github.com/OWASP/cve-lite-cli/issues/1875",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\nFollow-up to #1782, as agreed in https://github.com/OWASP/cve-lite-cli/pull/1782#issuecomment-7242540091.\n\nIf two findings need the same parent at different versions, the plan installs the higher one. Since #1782, a finding that was only checked at the lower version shows a warning and isn't counted as fixed. But nobody checks it at the higher version. So when the higher version fixes it too, the plan warns for no reason and says \"1 of 2\" instead of \"all 2\".\n\nThis happens because eac",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Follow-up: review findings on PR #2078",
-        "url": "https://github.com/arrrrny/zuraffa/issues/2230",
-        "source": "GitHub Issues",
-        "summary": "The review of `arrrrny/zuraffa#2078` landed on commit `403d79e14723c6f6aadc04d41de9432a9f2371fa` AFTER the pull request was merged or closed, so the pipeline could not apply its fixes round: the findings below outlived the PR and had no owner.\n\nThey are tracked as held implementation work on the forklift board (task `84f85802-e811-4d67-8960-cee9b273d79d`); this issue is where the findings themselves live.\n\n## Findings by severity\n\n### Review summary (1)\n\n<details>\n<summary>Review summary</summar",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "fix(merge): port fail-closed structural merge hardening upstream",
-        "url": "https://github.com/arrrrny/zorphy/issues/367",
-        "source": "GitHub Issues",
-        "summary": "## Forklift Lock-Gate\n\n- **Wave:** Wave 2 (Consumer Data Safety)\n- **Phase:** Smart-merge correctness\n- **Agent role:** Structural Merge Engineer\n- **Effort:** L\n- **Depends on (lock gate):** None — starts immediately\n- **Unblocks:** #356 release payload and `arrrrny/zuraffa#2216` public API adoption\n\n<!-- FORKLIFT-LOCK-GATE\nDepends on: None\n-->\n\n## Summary\n\nPort the correctness protections in Zuraffa's divergent smart-merge copy into Zorphy's public merge implementation before asking consumers ",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 3 项"
       }
     ],
     "category_counts": {
-      "集成与兼容": 4,
+      "可靠性与质量": 6,
       "其他": 1,
+      "需求缺口": 1,
+      "集成与兼容": 1,
       "隐私与合规": 2,
-      "可靠性与质量": 5
+      "易用性与流程": 1
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 6 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
