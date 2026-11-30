@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-11-30 02:07 CST",
+  "generated_at": "2026-12-01 06:50 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI News",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI News",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI News",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -36,10 +69,10 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI News",
-      "summary": "",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -47,10 +80,10 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI News",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -102,37 +135,59 @@
       "published": "Sun, 22 Nov 2026 00:00:00 GMT"
     },
     {
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI News",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 20 Nov 2026 10:00:00 GMT"
+      "published": "Mon, 30 Nov 2026 22:15:02 GMT"
     },
     {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI News",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 20 Nov 2026 00:00:00 GMT"
+      "published": "Mon, 30 Nov 2026 16:17:39 GMT"
     },
     {
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI News",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 20 Nov 2026 00:00:00 GMT"
+      "published": "Mon, 30 Nov 2026 15:10:01 GMT"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 13:56:10 GMT"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 11:16:32 GMT"
     },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -157,17 +212,6 @@
       "published": "Thu, 26 Nov 2026 11:37:17 GMT"
     },
     {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 26 Nov 2026 05:05:36 GMT"
-    },
-    {
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "url": "https://huggingface.co/blog/training-swarms",
       "source": "Hugging Face Blog",
@@ -177,17 +221,6 @@
         "AI/科技"
       ],
       "published": "Thu, 26 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 25 Nov 2026 18:52:55 GMT"
     },
     {
       "title": "An Indic Voice Agent with CUGA",
@@ -232,39 +265,6 @@
         "AI/科技"
       ],
       "published": "Fri, 20 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Fri, 20 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 18 Nov 2026 19:54:56 GMT"
-    },
-    {
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 18 Nov 2026 18:53:43 GMT"
     }
   ],
   "github_trending": [
@@ -273,215 +273,228 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "score": 483099,
+      "score": 484734,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-11-29T18:07:49Z"
+      "published": "2026-11-30T22:50:41Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395430,
+      "score": 395485,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-11-29T18:00:29Z"
+      "published": "2026-11-30T22:44:49Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 329692,
+      "score": 330742,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-11-29T18:07:27Z"
+      "published": "2026-11-30T22:49:25Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 312869,
+      "score": 313643,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-11-29T18:06:39Z"
+      "published": "2026-11-30T22:46:41Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 266965,
+      "score": 267272,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-11-29T18:06:15Z"
+      "published": "2026-11-30T22:43:52Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 266965,
+      "score": 267272,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-11-29T18:06:15Z"
+      "published": "2026-11-30T22:43:52Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "score": 212779,
+      "score": 213722,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-11-29T18:07:55Z"
+      "published": "2026-11-30T22:49:20Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "score": 212779,
+      "score": 213722,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-11-29T18:07:55Z"
+      "published": "2026-11-30T22:49:20Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 212467,
+      "score": 212621,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-11-29T17:50:37Z"
+      "published": "2026-11-30T22:45:39Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 201293,
+      "score": 202233,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-11-29T18:03:54Z"
+      "published": "2026-11-30T22:48:16Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 188511,
+      "score": 188643,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-11-29T18:03:03Z"
+      "published": "2026-11-30T21:48:28Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "score": 188226,
+      "score": 188232,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agents",
         "ai"
       ],
-      "published": "2026-11-29T18:04:18Z"
+      "published": "2026-11-30T22:22:37Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 150.49,
-      "change_percent": 0.8,
+      "price": 152.55,
+      "change_percent": 1.37,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.80%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +1.37%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1472.36,
-      "change_percent": 0.23,
+      "price": 1465.5,
+      "change_percent": -0.47,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.23%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -0.47%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "Priority tasks: a burst of webhook-triggered foreman ticks is reported as a loop, and cannot be acknowledged",
-        "url": "https://github.com/dividendsolo/collector/issues/309",
+        "title": "spyre tp/4: 1024-row prefill bundles hang the card at first execution — host healthy, zero control-block completions",
+        "url": "https://github.com/AI-native-Systems-Research/scratchy/issues/1429",
         "source": "GitHub Issues",
-        "summary": "> *This was generated by AI during triage.*\n\n## What happens\n\nDuring a triage session on 2026-11-29 James saw this in Priority tasks:\n\n`Foreman on ezio started 10 times in 60 s: it is starting itself in a loop`\n\nThe foreman was not looping. Every one of those starts was a GitHub webhook firing because a card had just been labelled `ready-for-agent`. The session moved ten cards in about five minutes, so ten ticks started, each one a correct response to a real card becoming available. `~/.hermes/l",
-        "score": 4.0,
+        "summary": "## Problem\n\nOn the spyre backend at tp/4 (granite-3.1-8b-instruct, 4 cards, snt1p0), any prefill step whose bundle is compiled **1024 rows wide** hangs the card at its first execution. The host stays completely healthy; the card accepts the step's control blocks and completes **none** of them — not even an error ResponseBlock. After 280 s senlib's response-block timeout fires (`ResponseWorker: RbTimeOut`), the request fails with a 500, and because the four ranks run in lockstep, all four cards s",
+        "score": 124.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "开发者",
+        "audience": "个人用户",
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Website: fix 138 broken external links (blog, user stories, security.txt)",
-        "url": "https://github.com/apache/camel-website/issues/1892",
+        "title": "Dev: Mail Agent two-tab command center, multi-mailbox switcher, and private agent views",
+        "url": "https://github.com/hushh-labs/hushh-research/issues/9920",
         "source": "GitHub Issues",
-        "summary": "## Description\n\nA trial run of the external link check from #1891 (lychee, against `main` on 2026-11-29) found **138 broken external links** out of 3,291 unique URLs. Links to camel.apache.org itself and to the docs are excluded; `check:links` covers those.\n\n| Where | Broken |\n|---|---|\n| Blog posts (`content/blog/`) | 111 |\n| `content/community/user-stories.md` | 16 |\n| Security advisories (`content/security/`) | 6 |\n| Release notes (`content/releases/release-2.21.0.md`) | 3 |\n| `content/misc/s",
+        "summary": "## For humans\n\n**Owner:** [Sharukhan](https://github.com/imsharukhan)  \n**Lead:** [Kushal Trivedi](https://github.com/kushaltrivedi5)  \n**Environment:** Dev  \n**Human review:** Approved by Kushal Trivedi on 25 November 2026 after reconciling the [attached Mail product brief](https://github.com/hushh-labs/hushh-research/issues/9920#issuecomment-7161851756) and today's merged Receipts foundations ([PR #9973](https://github.com/hushh-labs/hushh-research/pull/9973) and [PR #9993](https://github.com/",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 4 项"
+      },
+      {
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://news.ycombinator.com/item?id=50707761",
+        "source": "Hacker News",
+        "summary": "Everyone is garbage at statistics and we should stop trying to pretend they aren’t, because it makes everything worse. 98% means that after 5 interactions, one in ten users has experienced the system shitting the bed and a good chance one user had it never work at all. We need a different way to talk about stats. The fact we have whole industries based on people misunderstanding them is a big deal. Blizzard actually broke how RNG works because they had quests that relied on RNG, which would make",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "价格与付费",
         "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "audience": "团队/企业",
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -497,30 +510,17 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "项目路线图与进度 · 从建仓、日常开发到交付和清理",
-        "url": "https://github.com/chrono-harness/chrono-harness-main/issues/15",
-        "source": "GitHub Issues",
-        "summary": "第一次克隆一个业务仓，agent 能从根指南找到工具、跑完检查、把结果交给需要的人吗？这张路线图跟踪从模板接入到真实使用的整条路。\n\n<!-- spec-roadmap:progress:start -->\n**93 个场景均已按各自列明的范围验收。** 第 26 项在固定的 25 仓矩阵中补齐了工作树重绑、旧分页迁移与证据别名保管的生产判断及下游原件。两项 Dependabot 上线后的自然事件验收仍开放。[场景 26 签收](https://github.com/chrono-harness/chrono-harness-judge-projects/issues/23#issuecomment-7259368867) · [其他场景原验收](https://github.com/chrono-harness/chrono-harness-main/issues/15#issuecomment-7161213425)\n<!-- spec-roadmap:progress:end -->\n\n<!-- org-issue-snapshot:start -->\n11 月 30 日核对时，",
-        "score": 74.0,
+        "title": "How to predictably detect obfuscated canary leaks in LLM outputs without flagging refusals in TypeScript?",
+        "url": "https://stackoverflow.com/questions/80019447/how-to-predictably-detect-obfuscated-canary-leaks-in-llm-outputs-without-flaggin",
+        "source": "Stack Overflow",
+        "summary": "<p>writing an automated test runner in typescript to check if an LLM system prompt leaks under prompt injection. for each test run, inject a per-run canary token like... CANARY_9F3A8C12 into system prompt, send adversarial user inputs and inspect the model's response</p>\n<p>i want to avoid using a 2nd LLM as a judge because of cost and non-deterministic scoring. right now i am doing a basic check like this</p>\n<pre><code>function isLeaked(response: string, systemPrompt: string, canary: string): ",
+        "score": -6.0,
         "tags": [],
         "published": "",
-        "category": "需求缺口",
-        "urgency": "中",
+        "category": "价格与付费",
+        "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
-      },
-      {
-        "title": "Epic [0037]: Simple Ariadne — one CLI, one approval, automatic drafts, Ossie 0.3",
-        "url": "https://github.com/legout/ariadne/issues/127",
-        "source": "GitHub Issues",
-        "summary": "<!-- record-0037-epic-2026-11-23 -->\n\nRetrospective tracker record for **spec 0037 r2**, created on 2026-11-23 at the owner's request to document work that ran without tickets (\"add issues for history reasons\"). It groups the umbrella's sub-specifications on the tracker. It adds no scope and grants nothing: approval, execution, integration and publication authority stay with the sources and the owner.\n\n## Approved sources\n\n- [Spec 0037 r2](https://github.com/legout/ariadne/blob/3a2e5bb5cad394eb3",
-        "score": 27.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "What does dimensionality reduction mean?",
@@ -575,57 +575,56 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "bug(migration): repo-upgrade fails with 'File name too long' part-way, leaving three instances written twice",
-        "url": "https://github.com/the-greenman/srs-rust/issues/1739",
+        "title": "On-device: Kokoro text to speech with TTS.cpp (phase 2)",
+        "url": "https://github.com/AndyW98/stillwater/issues/40",
         "source": "GitHub Issues",
-        "summary": "## What happens\n\n`srs repo apply-migration --id repo-upgrade` on a copy of the srs-programme corpus exits 1 after writing three files, and leaves the repository with those three instances present twice.\n\n```\nio error at \".../records/notes/nearby-ai-needs-communities-…-vsm-2026-11-07-2df79a12.json\": File name too long (os error 36)\n```\n\nThe file name it tries to write is 276 bytes. The limit on Linux is 255.\n\n## State before\n\n`srs repo migrations` reports the entry on build 676 and on build 705 a",
-        "score": 1.0,
+        "summary": "Part of the on-device speech and LLM epic. Plan: `docs/superpowers/plans/2026-11-30-on-device-speech-and-llm.md` (Phase 2). **Status: not started.** Depends on Phase 0 groundwork.\n\n- Engine: [TTS.cpp](https://github.com/mmwillet/TTS.cpp) (owner decision: no GPL espeak-ng). HEAD was `c04c77a` on 2026-11-30; **confirm its licence first** — if it isn't permissive, stop and tell the owner. It patches ggml: keep its ggml private in its own JNI library.\n- Model: Kokoro GGUF \"no_espeak\" variant from [m",
+        "score": 5.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Goal: time to first audio P50 ≤ 1.5 s and P95 ≤ 2.0 s",
+        "url": "https://github.com/khengari77/Sarjy/issues/264",
+        "source": "GitHub Issues",
+        "summary": "## Long-term goal\n\n**Time to first audio: P50 ≤ 1.5 s and P95 ≤ 2.0 s.**\n\nThis is the project's most important latency goal. It supersedes the interim targets of P50 ≤ 2 s and P95 ≤ 4 s, which we are close to meeting.\n\n## Where we are (2026-11-24, worker-measured, 56 turns)\n\n| | P50 | P95 |\n|---|---|---|\n| Now | 2.22 s | 3.11 s |\n| Interim target | 2.0 s | 4.0 s |\n| **This goal** | **1.5 s** | **2.0 s** |\n\nMedian stage costs (ms): end of turn 577, turn start 405, command 535, model first chunk 6",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Maven Build Failure with &quot;mvn install&quot; command",
-        "url": "https://stackoverflow.com/questions/54528556/maven-build-failure-with-mvn-install-command",
-        "source": "Stack Overflow",
-        "summary": "<p>I was trying to generate and test my codes (if working) for Cucumber-Maven report then opened command prompt. I have tried \"mvn clean\", it was BUILD SUCCESS. After that, I have tried \"mvn install\" and encountered BUILD FAILURE (error was shown).</p>\n\n<pre><code>[INFO] ------------------------------------------------------------------------\n[INFO] BUILD FAILURE\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  22.844 s\n[INFO] Finished at: 2019-",
-        "score": 1.0,
+        "title": "定制器单元柜替换：#912 后新柜丢组合级属性（踢脚高/踢脚类型/板厚）＋Code 身份污染＋同名配对显示名缺口",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/913",
+        "source": "GitHub Issues",
+        "summary": "## 背景\n\n#912（2026-11-27 合并）把替换第②关从「合格性关卡」改为「继承策略」，其中公式锚定过滤在商城合并缝取**新旧两腿锚定键并集**。诊断实证：组合 GLB 与候选 GLB 的公式编译形态不同，并集过滤把组合级属性到新柜的唯一送达通道切断——替换后新柜丢用户设置（踢脚高/踢脚类型/板厚），另有 Code 身份污染与同名配对缺口两枚同族缺陷。\n\n- 诊断报告（全量证据+矩阵验收）：根仓 `tasks/diag-replace-attr-loss-20261127/findings.md`\n- 复红命令：`cd mall-project; $env:E2E_NO_WEB_SERVER='1'; $env:E2E_BASE_URL='http://127.0.0.1:3101'; npx playwright test -c e2e/playwright.config.ts e2e/wardrobe-attr-preserve-on-unit-replace.spec.ts`（红：新柜踢脚高 60 ≠ 200）\n- 诊断矩阵 E2E（含复核原文抓取）：`e2e/diag",
+        "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "Pull rows from a Google Sheet, and place them into an email (365)",
-        "url": "https://stackoverflow.com/questions/76502211/pull-rows-from-a-google-sheet-and-place-them-into-an-email-365",
-        "source": "Stack Overflow",
-        "summary": "<p>im stuck with an automation workflow on Make.com</p>\n<p>I'm trying to create a flow that starts with Google Forms, once a form has been submitted, it will automatically add a new row in Sheets, and then send them a confirmation email.</p>\n<p>However, I want to send myself an email when the first 3 forms are created, with the details that they have entered in the form. As of right now, i have everything set up correctly except the final email. I can't figure out how to pull the 3 rows of data ",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "易用性与流程",
-        "urgency": "中",
-        "audience": "个人用户",
         "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
-      "可靠性与质量": 6,
-      "其他": 1,
-      "需求缺口": 1,
-      "集成与兼容": 1,
-      "隐私与合规": 2,
-      "易用性与流程": 1
+      "可靠性与质量": 3,
+      "集成与兼容": 3,
+      "价格与付费": 2,
+      "其他": 2,
+      "隐私与合规": 2
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 6 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「价格与付费」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
