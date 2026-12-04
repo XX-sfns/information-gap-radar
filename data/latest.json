@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-03 19:56 CST",
+  "generated_at": "2026-12-05 02:16 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
     {
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -58,10 +102,10 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -69,10 +113,10 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -91,48 +135,37 @@
       "published": "Tue, 01 Dec 2026 16:30:00 GMT"
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI News",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+      "published": "Fri, 04 Dec 2026 15:30:06 GMT"
     },
     {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI News",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI News",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI News",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 24 Nov 2026 13:00:00 GMT"
+      "published": "Thu, 03 Dec 2026 15:55:32 GMT"
     },
     {
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -144,17 +177,6 @@
         "AI/科技"
       ],
       "published": "Thu, 03 Dec 2026 05:01:31 GMT"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 02 Dec 2026 15:59:23 GMT"
     },
     {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -234,37 +256,15 @@
       "published": "Mon, 30 Nov 2026 11:16:32 GMT"
     },
     {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
       "source": "Hugging Face Blog",
       "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 27 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 26 Nov 2026 11:37:17 GMT"
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 26 Nov 2026 00:00:00 GMT"
+      "published": "Sat, 28 Nov 2026 00:00:00 GMT"
     }
   ],
   "github_trending": [
@@ -273,178 +273,178 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "score": 487961,
+      "score": 489375,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-03T11:55:49Z"
+      "published": "2026-12-04T18:12:03Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395602,
+      "score": 395638,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-03T11:56:22Z"
+      "published": "2026-12-04T18:02:13Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 331859,
+      "score": 332724,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-03T11:54:15Z"
+      "published": "2026-12-04T18:09:27Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 315580,
+      "score": 316445,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-03T11:55:54Z"
+      "published": "2026-12-04T18:15:08Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 267946,
+      "score": 268297,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-03T11:56:22Z"
+      "published": "2026-12-04T18:13:17Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 267946,
+      "score": 268297,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-03T11:56:22Z"
+      "published": "2026-12-04T18:13:17Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 215843,
+      "score": 216793,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-03T11:56:07Z"
+      "published": "2026-12-04T18:14:35Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 215843,
+      "score": 216793,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-03T11:56:07Z"
+      "published": "2026-12-04T18:14:35Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 212966,
+      "score": 213118,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-03T11:55:12Z"
+      "published": "2026-12-04T18:06:29Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 203979,
+      "score": 204763,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-03T11:56:09Z"
+      "published": "2026-12-04T18:15:20Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 188976,
+      "score": 189122,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-03T11:55:16Z"
+      "published": "2026-12-04T18:07:53Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188255,
+      "score": 188278,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agents",
         "ai"
       ],
-      "published": "2026-12-03T09:55:37Z"
+      "published": "2026-12-04T17:42:25Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 151.72,
-      "change_percent": -3.16,
+      "price": 138.58,
+      "change_percent": -7.96,
       "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -3.16%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -7.96%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
@@ -458,56 +458,17 @@
   "information_gap": {
     "items": [
       {
-        "title": "BUG: salaries API payments subresource still serves the all-null specimen for unknown ids after the main-route fix",
-        "url": "https://github.com/Dolibarr/dolibarr/issues/43835",
+        "title": "Quota-aware AI model routing across `ratelimit`, `local_ratelimit`, `ext_proc`, and AI filters",
+        "url": "https://github.com/envoyproxy/envoy/issues/49704",
         "source": "GitHub Issues",
-        "summary": "# BUG: salaries API payments subresource still serves the all-null specimen for unknown ids after the main-route fix\n\n- **Suite:** api/salaries/10_salaries.hurl (SAL1, payments subresource pins)\n- **Observed:** 2026-12-03, commit a73b58c2970685960e0b72752d40e3af9d257186 (develop)\n- **Kinship:** #43668 (main route /salaries/{id} never-404 specimen —\n  FIXED by commit 61916b9039bfe0bdd962c1c4e674c6f6769e1ef0 \"Sec: Fix\n  wrong test on salary id\"); tally #43385 (falsy ids inconsistently\n  handled ac",
+        "summary": "*Title*: Quota-aware AI model routing across `ratelimit`, `local_ratelimit`, `ext_proc`, and AI filters\n\n*Description*:\n\n### TL;DR (Executive Summary)\n\nEnvoy's AI filters can route a client's requested model across an ordered list of fallback models (#48492). Today, Envoy discovers that a backend is out of quota only after sending a request upstream and receiving a `429` error. This project adds **quota-aware routing** so Envoy skips exhausted models up front and charges usage only to the model ",
         "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "AI adoption is an org design problem",
-        "url": "https://news.ycombinator.com/item?id=50744092",
-        "source": "Hacker News",
-        "summary": "&gt; There&#x27;s no reason to feel guilty about using technology to work more effectively. Nor to go overboard with it. Everything in moderation except productivity and maximizing shareholder value. (“My wife and my blood pressure already told me to stop.”) &gt; Humans are going to be around for a long time. It’s not a question about being human. It’s a question about being a human in what state, serving what. &gt; I actually think it&#x27;s better to honestly talk to people who see it as an AI",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "价格与付费",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "fix(analytics): keep form-error `fields` under GA4's 100-character limit, and make the 503 test check the 400 status",
-        "url": "https://github.com/soniCaH/www.kcvvelewijt.be/issues/3914",
-        "source": "GitHub Issues",
-        "summary": "> *This was generated by AI during triage.*\n\n## Agent Brief\n\n**Category:** bug\n**Summary:** The `fields` param of the form-error analytics events can go over GA4's 100-character limit, and one Membership form test cannot fail when the 400 check is removed. Fix both.\n\nFound by the #3811 research (findings 2 and 3 of the CodeRabbit review on #3790). Finding 1 of #3811 was already fixed by #3820.\n\n### Problem 1: `fields` can go over GA4's 100-character limit\n\n**Current behaviour:**\n`membership_form",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "Persona packs: installable, composable rule packs (generic, domain, language, organisation)",
-        "url": "https://github.com/BSH2409/hunkyard/issues/92",
-        "source": "GitHub Issues",
-        "summary": "## Goal\n\nLet a developer install a **persona**: a named set of rule packs that together describe how a strong software developer works. A persona is built from layers:\n\n| Layer | Example packs | Active when |\n|---|---|---|\n| Generic craft | `software-developer` | always |\n| Domain | `database-design`, `architecture-design`, `api-design`, `testing` | the task touches that domain |\n| Language / framework | `go`, `ruby`, `rails`, `typescript`, `python` | the task touches files of that language |\n| ",
-        "score": 0.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -523,17 +484,30 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "[8.2] Content + widget QA coverage matrices (creation, static render, DTS interaction)",
-        "url": "https://github.com/intersoftdatalabs-in/percussioncms/issues/6238",
+        "title": "Coordination Merge Ledger (CML)",
+        "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
         "source": "GitHub Issues",
-        "summary": "## Summary\n\nClosed-inventory automated coverage for content creation (every built-in type) and widget rendering (every widget type: static output on a published site, plus DTS round-trips for dynamic widgets).\n\nSpec (source of truth): `specs/2401-content-widget-coverage/spec.md` (branch `2401-content-widget-coverage`) with plan, data model, contracts, and task breakdown (`tasks.md`, 23 tasks).\n\n## Why\n\nThere is no automated proof that every shipped content type can still be created end-to-end, o",
-        "score": 48.0,
+        "summary": "This issue coordinates concurrent work on Nexus TatarusGate. \n\nRead it before claiming a workstream, pushing to a shared branch, or merging a pull request.\n\nSeveral agents are reviewing, updating, and merging open pull requests simultaneously (Claude Code, Codex, Cursor, Antigravity, Muse), at the maintainer's request.\n\nThis issue is the shared coordination ledger, so two agents don't resolve the same conflict twice, merge a superseded pull request, or ship a defect a review already reproduced.\n",
+        "score": 436.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "需求缺口",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "can I add Easter egg",
+        "url": "https://github.com/OmniBlocks/monorepo/issues/956",
+        "source": "GitHub Issues",
+        "summary": "@supervoidcoder it's for the classmate, I think he would like it he made an amazing game",
+        "score": 360.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
       },
       {
         "title": "What does dimensionality reduction mean?",
@@ -549,17 +523,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "How do I install pipx on Windows?",
-        "url": "https://stackoverflow.com/questions/66822627/how-do-i-install-pipx-on-windows",
-        "source": "Stack Overflow",
-        "summary": "<p>I'm currently trying to follow the guides from <a href=\"https://github.com/SFDO-Tooling/CumulusCI\" rel=\"nofollow noreferrer\">CumulusCI</a>, and I'm having some trouble installing pipx inside my computer.</p>\n<p>I already have installed Python 3, and I'm currently running the following command:</p>\n<pre class=\"lang-none prettyprint-override\"><code>pip install --user pipx\n</code></pre>\n<p>The result is the following:</p>\n<pre class=\"lang-none prettyprint-override\"><code>Requirement already sati",
-        "score": 11.0,
+        "title": "[Bug] buildSession loses persisted context estimation and usage-payload anchor after reload (follow-up to #2129) | [Bug] buildSession 重载后丢失持久化上下文估算与 usage-payload 锚点（#2129 后续）",
+        "url": "https://github.com/ranxianglei/billion-context/issues/5914",
+        "source": "GitHub Issues",
+        "summary": "## 问题概述\n\n这是 #2129 / 已合并 #2130 的后续持久化缺口；也关联 #2142 新增的上下文显示口径分离。我没有要求恢复整个 stats，也不是要求把保守字符上界改为 tokenizer 估算。\n\n在 0.1.212（daa082ea）及 2026-11-08 读取的 master 中，写入 session.stats 的三个持久观测/锚点没有被 buildSession 恢复：\n\n- contextEstimateTokens\n- contextEstimateCalibrated\n- lastUsagePayloadUpper\n\n恢复后 displayContextBest 由有 usage 锚点的校准估算退回字符上界；看起来像上下文突然增加，但统计口径其实变了。\n\n## 环境与验证边界\n\n- billion-context 0.1.212，安装基线 daa082ea。\n- Windows x64，Pi/PiDeck，OpenAI-compatible Responses 经本地 Magpie 网关；无需该网关或真实账号即可运行以下最小复现。\n- 现场存储是 un",
+        "score": 7.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "2d trilateration",
@@ -575,17 +549,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "A tester's test skipped by its own gate counts as red",
-        "url": "https://github.com/JN0V/workline/issues/2600",
+        "title": "Desktop: codex_app project/thread tools consistently fail with MCP -32000",
+        "url": "https://github.com/openai/codex/issues/54650",
         "source": "GitHub Issues",
-        "summary": "## Need\n\nA developer whose issue carries a slow acceptance test the tester gated on purpose is blocked forever: the proof counts the skip as red.\n\n## Steps to reproduce\n\n1. The tester writes three acceptance tests that each run the doctor on the docs, about 513 s together. To keep `cmd/workline` under its 20 min CI cap, it gates them behind `WORKLINE_DOCS_TESTS`, as the weekly docs tests are.\n2. The developer's proof runs the project's tests. The three are skipped.\n3. Output, on the pull request",
-        "score": 6.0,
+        "summary": "## Summary\nIn the ChatGPT/Codex desktop Work environment on macOS, internal codex_app tools consistently fail with a generic MCP error. This prevents listing projects and threads, ordering projects alphabetically, and updating the current thread title.\n\nOpenAI Help Center AI support directed this desktop bug report to this issue tracker. If this is not the correct component, please indicate the appropriate private reporting channel.\n\n## Environment\n- Desktop client: 26.1007.71326 (Mac OS, arm64)",
+        "score": 4.0,
         "tags": [],
         "published": "",
-        "category": "其他",
-        "urgency": "低",
+        "category": "可靠性与质量",
+        "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 0 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
@@ -601,30 +575,57 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "bug: icon placement in glass tab bar is messed up",
-        "url": "https://github.com/SysAdminDoc/HushGram/issues/997",
+        "title": "How to test a power bi report?",
+        "url": "https://stackoverflow.com/questions/75416856/how-to-test-a-power-bi-report",
+        "source": "Stack Overflow",
+        "summary": "<p>Is there any other way I can test a power bi report or any etl things ?</p>\n<p>I am a QA who does automation and quality testing for applications and bi reports. So i mostly use sql queries or sometimes python that almost match the dax to test the power bi reports. I am looking for some good resources to learn from too</p>\n",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Audit async methods that return structs on Native AOT paths",
+        "url": "https://github.com/honua-io/honua-server/issues/10367",
         "source": "GitHub Issues",
-        "summary": "### HushGram and Instagram versions\n\nHushGram 0.0.23 on Instagram 457.0.0.55.73 (2147483647)\n\n### Which Instagram file did you patch?\n\narm64-v8a 480 - 640 dpi build 386414341\n\n### What did you patch Instagram with?\n\nMorphe Manager (the Android app)\n\n### Its version\n\n2.10.1\n\n### How was it installed?\n\nStandard install (re-signed)\n\n### Phone and Android version\n\nsamsung SM-S711B, Android 16 (SDK 36)\n\n### Which patch sources were enabled for Instagram?\n\nHushgram only\n\n### Which patches did you sele",
+        "summary": "## Summary\n\n#10366 found a value corrupted on the Native AOT image: `CrsUnits`, a `readonly record struct` returned through an async `ValueTask` chain. The geoprocessing measurement types are now classes, but the same shape appears in many other places on paths the AOT image runs.\n\n## Scope\n\nA name-based scan of `src/` for `async Task<T>` / `async ValueTask<T>` methods, where `T` is declared only as a struct, finds about 490 methods. The scan is approximate (it matches type names, not symbols). ",
         "score": 1.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "BackstopJS: Not able to scroll the page to end using scrollToSelector",
+        "url": "https://stackoverflow.com/questions/65719643/backstopjs-not-able-to-scroll-the-page-to-end-using-scrolltoselector",
+        "source": "Stack Overflow",
+        "summary": "<p>I am using two files one to keep all the URLs and other variables and other to keep the scenario config</p>\n<pre><code>const projectId = &quot;test&quot;; // \n\nlet baseUrl = &quot;someurl&quot;; // \nlet scrollToSelector = &quot;&quot;;\nlet removeSelector = &quot;&quot;;\n\n// Replace the values of the below array with the relative URLs of your website. E.g., &quot;/about&quot;, &quot;/contact&quot;, &quot;/pricing&quot;, etc.\n// Use just &quot;/&quot; to test the homepage of your website.\n// Ad",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
-      "可靠性与质量": 3,
-      "价格与付费": 1,
-      "集成与兼容": 4,
-      "其他": 2,
-      "隐私与合规": 2
+      "集成与兼容": 3,
+      "其他": 3,
+      "需求缺口": 1,
+      "隐私与合规": 2,
+      "可靠性与质量": 2,
+      "价格与付费": 1
     },
     "next_actions": [
-      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
