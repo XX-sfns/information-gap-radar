@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-05 02:16 CST",
+  "generated_at": "2026-12-06 02:20 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -12,6 +23,17 @@
         "AI/科技"
       ],
       "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "How we measure alignment",
@@ -102,17 +124,6 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI News",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-    },
-    {
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
@@ -122,17 +133,6 @@
         "AI/科技"
       ],
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI News",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 01 Dec 2026 16:30:00 GMT"
     },
     {
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -272,203 +272,242 @@
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "score": 489375,
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "score": 490311,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-04T18:12:03Z"
+      "published": "2026-12-05T18:19:36Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395638,
+      "score": 395686,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-04T18:02:13Z"
+      "published": "2026-12-05T18:11:31Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 332724,
+      "score": 333205,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-04T18:09:27Z"
+      "published": "2026-12-05T18:17:04Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 316445,
+      "score": 316985,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-04T18:15:08Z"
+      "published": "2026-12-05T18:16:18Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 268297,
+      "score": 268523,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-04T18:13:17Z"
+      "published": "2026-12-05T18:11:49Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 268297,
+      "score": 268523,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-04T18:13:17Z"
+      "published": "2026-12-05T18:11:49Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 216793,
+      "score": 217138,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-04T18:14:35Z"
+      "published": "2026-12-05T18:20:18Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 216793,
+      "score": 217138,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-04T18:14:35Z"
+      "published": "2026-12-05T18:20:18Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213118,
+      "score": 213186,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-04T18:06:29Z"
+      "published": "2026-12-05T17:38:34Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 204763,
+      "score": 205302,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-04T18:15:20Z"
+      "published": "2026-12-05T18:18:07Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189122,
+      "score": 189239,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-04T18:07:53Z"
+      "published": "2026-12-05T18:15:20Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188278,
+      "score": 188288,
       "tags": [
         "AI/Agent",
         "agentic-ai",
-        "agents",
-        "ai"
+        "agentic-workflow",
+        "agents"
       ],
-      "published": "2026-12-04T17:42:25Z"
+      "published": "2026-12-05T18:19:34Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 138.58,
-      "change_percent": -7.96,
+      "price": 138.81,
+      "change_percent": -7.81,
       "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -7.96%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -7.81%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1485.0,
-      "change_percent": 0.22,
+      "price": 1513.0,
+      "change_percent": 1.89,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.22%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +1.89%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "Quota-aware AI model routing across `ratelimit`, `local_ratelimit`, `ext_proc`, and AI filters",
-        "url": "https://github.com/envoyproxy/envoy/issues/49704",
+        "title": "Workerd package-boundary lint misses modules Royalty's Room kind pulls in",
+        "url": "https://github.com/funkstyr/projects/issues/300",
         "source": "GitHub Issues",
-        "summary": "*Title*: Quota-aware AI model routing across `ratelimit`, `local_ratelimit`, `ext_proc`, and AI filters\n\n*Description*:\n\n### TL;DR (Executive Summary)\n\nEnvoy's AI filters can route a client's requested model across an ordered list of fallback models (#48492). Today, Envoy discovers that a backend is out of quota only after sending a request upstream and receiving a `429` error. This project adds **quota-aware routing** so Envoy skips exhausted models up front and charges usage only to the model ",
-        "score": 1.0,
+        "summary": "> *This was generated by AI during triage.*\n\nFrom Pullfrog's non-blocking finding on #265.\n\n## Agent Brief\n\n**Category:** bug\n**Summary:** The workerd package-boundary lint misses modules that Royalty's Room kind pulls in\n\n**Current behavior:**\nThe `no-restricted-imports` override in `oxlint.config.ts` that keeps React, DOM kit and hooks out of server-safe modules lists only Royalty's entry files. `no-restricted-imports` doesn't follow imports, so modules those entries reach are bundled into the",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "ADR-003: company channels design, FR7 and config schema (docs only)",
+        "url": "https://github.com/RCavemS/ai-wellbeing-qa/issues/81",
+        "source": "GitHub Issues",
+        "summary": "Related: #54, #58\n\n## Scope (Maintainer Decisions, 3 Dec 2026)\n- Detect-and-offer: the assistant may offer company routes when a workplace theme is detected; no route is opened, contacted or recorded without the user's explicit choice. A persistent 'Apoio na empresa' button is always available.\n- Three route kinds kept separate: support (confidential), HR (employer knows), reporting (formal complaint). The UI states the difference before the user chooses.\n- The assistant never takes a report; it",
+        "score": 2.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "高",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "统一 SGLang 跨平台可选外部算子包导入契约（上游 Issue 提案与后续重构 PR）",
+        "url": "https://github.com/TallMessiWu/sglang-forge/issues/22",
+        "source": "GitHub Issues",
+        "summary": "## Problem Statement\n\nSGLang 跨硬件生态（Ascend NPU、Intel XPU、AMD ROCm、NVIDIA CUDA、Apple Silicon）广泛依赖各自独立发行的外部算子包（如昇腾算子包、XPU 算子 wheel、ROCm 加速库、CUDA 第三方可选算子库与 Metal 扩展等）。在部分机型或镜像中（例如无预编译算子 wheel 的 Ascend 310P、算子集滞后的 XPU wheel、未装特定加速库的 GPU 环境），这些外部算子包是可选甚至缺席的，但当前仓库缺乏统一的导入边界与硬件能力契约（Capability Contract）：\n\n1. 各平台各自为政：同一类需求散落为裸 `try/except ImportError`、惰性加载代理、局部 `find_spec` 探测、函数内重复导入与平台私有的错误 stub 等五种互不兼容的写法。\n2. 重复样板与热路径损耗：以 `sgl-project/sglang#55174` 为例，为了在缺少昇腾算子包时允许 HTTP 服务入口导入，不得不在三十余个模块重复手写相同的根包缺失守卫，并在量",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
+        "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 4 项"
+      },
+      {
+        "title": "HN Jobs Trends",
+        "url": "https://news.ycombinator.com/item?id=50767082",
+        "source": "Hacker News",
+        "summary": "It&#x27;s broken on both sides of the process. I was on the hiring team at my last role and earlier in the year we had over 600 apps for a staff eng position. Managers had to sift through this mountain of AI spam; it was basically swipe left or swipe right. Depending on who saw your app when it would be a crap shoot on if you ever got contacted. Now on the job searching side with 15 years of experience from Rackspace to a successful exit with Rundeck, from cloud engineering to full-stack develop",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -480,32 +519,6 @@
         "published": "",
         "category": "其他",
         "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "Coordination Merge Ledger (CML)",
-        "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
-        "source": "GitHub Issues",
-        "summary": "This issue coordinates concurrent work on Nexus TatarusGate. \n\nRead it before claiming a workstream, pushing to a shared branch, or merging a pull request.\n\nSeveral agents are reviewing, updating, and merging open pull requests simultaneously (Claude Code, Codex, Cursor, Antigravity, Muse), at the maintainer's request.\n\nThis issue is the shared coordination ledger, so two agents don't resolve the same conflict twice, merge a superseded pull request, or ship a defect a review already reproduced.\n",
-        "score": 436.0,
-        "tags": [],
-        "published": "",
-        "category": "需求缺口",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "can I add Easter egg",
-        "url": "https://github.com/OmniBlocks/monorepo/issues/956",
-        "source": "GitHub Issues",
-        "summary": "@supervoidcoder it's for the classmate, I think he would like it he made an amazing game",
-        "score": 360.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
         "audience": "开发者",
         "evidence": "关键词命中 0 项"
       },
@@ -523,19 +536,6 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[Bug] buildSession loses persisted context estimation and usage-payload anchor after reload (follow-up to #2129) | [Bug] buildSession 重载后丢失持久化上下文估算与 usage-payload 锚点（#2129 后续）",
-        "url": "https://github.com/ranxianglei/billion-context/issues/5914",
-        "source": "GitHub Issues",
-        "summary": "## 问题概述\n\n这是 #2129 / 已合并 #2130 的后续持久化缺口；也关联 #2142 新增的上下文显示口径分离。我没有要求恢复整个 stats，也不是要求把保守字符上界改为 tokenizer 估算。\n\n在 0.1.212（daa082ea）及 2026-11-08 读取的 master 中，写入 session.stats 的三个持久观测/锚点没有被 buildSession 恢复：\n\n- contextEstimateTokens\n- contextEstimateCalibrated\n- lastUsagePayloadUpper\n\n恢复后 displayContextBest 由有 usage 锚点的校准估算退回字符上界；看起来像上下文突然增加，但统计口径其实变了。\n\n## 环境与验证边界\n\n- billion-context 0.1.212，安装基线 daa082ea。\n- Windows x64，Pi/PiDeck，OpenAI-compatible Responses 经本地 Magpie 网关；无需该网关或真实账号即可运行以下最小复现。\n- 现场存储是 un",
-        "score": 7.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
         "title": "2d trilateration",
         "url": "https://stackoverflow.com/questions/9747227/2d-trilateration",
         "source": "Stack Overflow",
@@ -549,17 +549,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Desktop: codex_app project/thread tools consistently fail with MCP -32000",
-        "url": "https://github.com/openai/codex/issues/54650",
+        "title": "[0.6.0] Inkling 2: no answer after thinking budget closes (possibly #588)",
+        "url": "https://github.com/jesdga95/basalt/issues/1064",
         "source": "GitHub Issues",
-        "summary": "## Summary\nIn the ChatGPT/Codex desktop Work environment on macOS, internal codex_app tools consistently fail with a generic MCP error. This prevents listing projects and threads, ordering projects alphabetically, and updating the current thread title.\n\nOpenAI Help Center AI support directed this desktop bug report to this issue tracker. If this is not the correct component, please indicate the appropriate private reporting channel.\n\n## Environment\n- Desktop client: 26.1007.71326 (Mac OS, arm64)",
+        "summary": "### Possible #588 case: no answer after the thinking budget closes (Basalt 0.6.0, Windows)\n\nI may be seeing the problem this PR fixes. After the thinking budget is reached, generation continues to `max_tokens`, and the final reply is empty.\n\n**Setup**\n- Basalt: prebuilt `basalt-v0.6.0-windows-x64.zip`\n- Windows 11, RTX 5080 16 GB, Ryzen 7 9800X3D, 64 GB DDR5-5600\n- Model: `heswithme/Inkling-2-Mini-Orca-Abliterated-NVFP4`\n- File: `Inkling-2-Mini-Orca-Abliterated-NVFP4-MX8.basalt`\n- SHA-256: `ab2e",
         "score": 4.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
@@ -588,19 +588,6 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "Audit async methods that return structs on Native AOT paths",
-        "url": "https://github.com/honua-io/honua-server/issues/10367",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\n#10366 found a value corrupted on the Native AOT image: `CrsUnits`, a `readonly record struct` returned through an async `ValueTask` chain. The geoprocessing measurement types are now classes, but the same shape appears in many other places on paths the AOT image runs.\n\n## Scope\n\nA name-based scan of `src/` for `async Task<T>` / `async ValueTask<T>` methods, where `T` is declared only as a struct, finds about 490 methods. The scan is approximate (it matches type names, not symbols). ",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
         "title": "BackstopJS: Not able to scroll the page to end using scrollToSelector",
         "url": "https://stackoverflow.com/questions/65719643/backstopjs-not-able-to-scroll-the-page-to-end-using-scrolltoselector",
         "source": "Stack Overflow",
@@ -612,20 +599,33 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Maven Build Failure with &quot;mvn install&quot; command",
+        "url": "https://stackoverflow.com/questions/54528556/maven-build-failure-with-mvn-install-command",
+        "source": "Stack Overflow",
+        "summary": "<p>I was trying to generate and test my codes (if working) for Cucumber-Maven report then opened command prompt. I have tried \"mvn clean\", it was BUILD SUCCESS. After that, I have tried \"mvn install\" and encountered BUILD FAILURE (error was shown).</p>\n\n<pre><code>[INFO] ------------------------------------------------------------------------\n[INFO] BUILD FAILURE\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  22.844 s\n[INFO] Finished at: 2019-",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       }
     ],
     "category_counts": {
-      "集成与兼容": 3,
-      "其他": 3,
+      "可靠性与质量": 4,
+      "集成与兼容": 2,
       "需求缺口": 1,
+      "其他": 2,
       "隐私与合规": 2,
-      "可靠性与质量": 2,
       "价格与付费": 1
     },
     "next_actions": [
-      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
