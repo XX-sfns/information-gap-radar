@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 02:20 CST",
+  "generated_at": "2026-12-07 02:07 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -105,7 +105,7 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI News",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -273,168 +273,168 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 490311,
+      "score": 491207,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-05T18:19:36Z"
+      "published": "2026-12-06T18:06:00Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395686,
+      "score": 395738,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-05T18:11:31Z"
+      "published": "2026-12-06T17:54:14Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 333205,
+      "score": 333762,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-05T18:17:04Z"
+      "published": "2026-12-06T18:07:12Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 316985,
+      "score": 317561,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-05T18:16:18Z"
+      "published": "2026-12-06T18:06:39Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 268523,
+      "score": 268739,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-05T18:11:49Z"
+      "published": "2026-12-06T18:01:29Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 268523,
+      "score": 268739,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-05T18:11:49Z"
+      "published": "2026-12-06T18:01:29Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 217138,
+      "score": 217516,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-05T18:20:18Z"
+      "published": "2026-12-06T18:03:26Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 217138,
+      "score": 217516,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-05T18:20:18Z"
+      "published": "2026-12-06T18:03:26Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213186,
+      "score": 213305,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-05T17:38:34Z"
+      "published": "2026-12-06T18:06:56Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 205302,
+      "score": 205837,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-05T18:18:07Z"
+      "published": "2026-12-06T18:07:19Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189239,
+      "score": 189362,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-05T18:15:20Z"
+      "published": "2026-12-06T18:05:42Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188288,
+      "score": 188307,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-05T18:19:34Z"
+      "published": "2026-12-06T18:01:50Z"
     }
   ],
   "stocks": [
@@ -458,11 +458,24 @@
   "information_gap": {
     "items": [
       {
-        "title": "Workerd package-boundary lint misses modules Royalty's Room kind pulls in",
-        "url": "https://github.com/funkstyr/projects/issues/300",
+        "title": "[F-Req] Define traditional linux desktop ENV and JVM variables",
+        "url": "https://github.com/AngelAuraMC/Amethyst-Android/issues/430",
         "source": "GitHub Issues",
-        "summary": "> *This was generated by AI during triage.*\n\nFrom Pullfrog's non-blocking finding on #265.\n\n## Agent Brief\n\n**Category:** bug\n**Summary:** The workerd package-boundary lint misses modules that Royalty's Room kind pulls in\n\n**Current behavior:**\nThe `no-restricted-imports` override in `oxlint.config.ts` that keeps React, DOM kit and hooks out of server-safe modules lists only Royalty's entry files. `no-restricted-imports` doesn't follow imports, so modules those entries reach are bundled into the",
-        "score": 3.0,
+        "summary": "### Is this request related to a bug?\n\nNo but its more about safety\n\n### Describe the request.\n\nyooo so bascially , with all the malware drama in the mod scene lately (hijacked accounts, fake reuploads, clean mods getting a bad update later) and Modrinth adding sandboxing to their app, I think we should talk about adding some kind of mod sandboxing to the launcher too.\n\nPeople assume Android keeps us safe, and yeah it protects us from other apps, but it does nothing inside the launcher itself. M",
+        "score": 12.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Deadlock between settings load and repository initialization",
+        "url": "https://github.com/eclipse-m2e/m2e-core/issues/2319",
+        "source": "GitHub Issues",
+        "summary": "### Duplicate check\n\n- [x] I have searched for existing issues/discussions and could not find a duplicate.\n\n### What happened?\n\nWith my eclipse-platform (plus Equinox, P2 but without SWT) workspace I currently get the following deadlock with m2e 3:\n```\nFound one Java-level deadlock:\n=============================\n\"Worker-2: reload maven project\":\n  waiting to lock monitor 0x000002b99fb6cba0 (object 0x0000000605ade250, a org.eclipse.m2e.core.internal.embedder.MavenImpl$MavenSettings),\n  which is h",
+        "score": 6.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
@@ -471,30 +484,30 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "ADR-003: company channels design, FR7 and config schema (docs only)",
-        "url": "https://github.com/RCavemS/ai-wellbeing-qa/issues/81",
+        "title": "Integrate `discovery` child comments and synthesis into `run-pass` and document discovery workflows",
+        "url": "https://github.com/ianzepp/shipyard/issues/104",
         "source": "GitHub Issues",
-        "summary": "Related: #54, #58\n\n## Scope (Maintainer Decisions, 3 Dec 2026)\n- Detect-and-offer: the assistant may offer company routes when a workplace theme is detected; no route is opened, contacted or recorded without the user's explicit choice. A persistent 'Apoio na empresa' button is always available.\n- Three route kinds kept separate: support (confidential), HR (employer knows), reporting (formal complaint). The UI states the difference before the user chooses.\n- The assistant never takes a report; it",
-        "score": 2.0,
+        "summary": "Parent: #100\n\n## Summary\nIntegrate `discovery` with Shipyard's declarative `pass` runner (`orchestration/scripts/pass/run-pass`) so parent discovery passes can decompose research questions into sub-issues, read trusted child findings comments during `verify`, optionally spawn follow-up waves, and write the final consolidated report on the parent issue — and document the `discovery` workflow in `orchestration/README.md`.\n\n**Important:** Do NOT modify `.github/workflows/*.yml` (GitHub App `workflo",
+        "score": 4.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "高",
-        "audience": "团队/企业",
-        "evidence": "关键词命中 1 项"
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       },
       {
-        "title": "统一 SGLang 跨平台可选外部算子包导入契约（上游 Issue 提案与后续重构 PR）",
-        "url": "https://github.com/TallMessiWu/sglang-forge/issues/22",
-        "source": "GitHub Issues",
-        "summary": "## Problem Statement\n\nSGLang 跨硬件生态（Ascend NPU、Intel XPU、AMD ROCm、NVIDIA CUDA、Apple Silicon）广泛依赖各自独立发行的外部算子包（如昇腾算子包、XPU 算子 wheel、ROCm 加速库、CUDA 第三方可选算子库与 Metal 扩展等）。在部分机型或镜像中（例如无预编译算子 wheel 的 Ascend 310P、算子集滞后的 XPU wheel、未装特定加速库的 GPU 环境），这些外部算子包是可选甚至缺席的，但当前仓库缺乏统一的导入边界与硬件能力契约（Capability Contract）：\n\n1. 各平台各自为政：同一类需求散落为裸 `try/except ImportError`、惰性加载代理、局部 `find_spec` 探测、函数内重复导入与平台私有的错误 stub 等五种互不兼容的写法。\n2. 重复样板与热路径损耗：以 `sgl-project/sglang#55174` 为例，为了在缺少昇腾算子包时允许 HTTP 服务入口导入，不得不在三十余个模块重复手写相同的根包缺失守卫，并在量",
+        "title": "Appium: A new session could not be created",
+        "url": "https://stackoverflow.com/questions/26839118/appium-a-new-session-could-not-be-created",
+        "source": "Stack Overflow",
+        "summary": "<p>Before posting this question I went to these questions on Stackoverflow and other forums:</p>\n\n<ol>\n<li><a href=\"https://stackoverflow.com/questions/22248328/a-new-session-could-not-be-created-original-error-instruments-crashed-on-star\">A new session could not be created. (Original error: Instruments crashed on startup)</a></li>\n<li><a href=\"https://stackoverflow.com/questions/24626529/appium-error-a-new-session-could-not-be-created-original-error-did-not-get\">Appium Error : A new session cou",
         "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "需求缺口",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 4 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "HN Jobs Trends",
@@ -523,6 +536,19 @@
         "evidence": "关键词命中 0 项"
       },
       {
+        "title": "[P1] v0.1 CLI統合・承認登録・オフライン実証",
+        "url": "https://github.com/xmeta/lojban-lexigen/issues/9",
+        "source": "GitHub Issues",
+        "summary": "親Epic: #1\n\n先行: 辞書・検索・生成・LLM・項・評価。\n- [ ] propose/approve/reject/lookup/export 等のCLI契約。JSONと人間向け表示。\n- [ ] 既存語/新語候補/曖昧/保留を出典・検証状態付きで提示。\n- [ ] 未承認語は正式辞書に混入しない。明示承認、履歴、衝突検査、再登録の冪等性。\n- [ ] 同一辞書snapshot・設定で再現可能な生成/検索と承認済語の再検索。\n- [ ] ネットワーク無しの実デモと固定評価、独立査読、CI結果、実行手順を添付。GUIは別リリース。\n\n## 戦略Cへの対応（2026-12-05）\n#57 resident性能、#59 GGUF代替、#61 CLI簡素化。最新#49の一般入力・別途承認・候補DB・限定edit/revokeを基準に、利用者にSHA手作業を強制しない操作層を検討。ただし独立validator・別承認・原本連鎖・権利/実資源・実Q・正式品質/配布ゲートは維持。#63 はP2。\n\n\n## 工程管理\n主所属: G4 (#69)。上位Epic #1。着手条件・受入基準は既存記",
+        "score": 57.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
         "title": "What does dimensionality reduction mean?",
         "url": "https://stackoverflow.com/questions/1994431/what-does-dimensionality-reduction-mean",
         "source": "Stack Overflow",
@@ -549,11 +575,11 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[0.6.0] Inkling 2: no answer after thinking budget closes (possibly #588)",
-        "url": "https://github.com/jesdga95/basalt/issues/1064",
-        "source": "GitHub Issues",
-        "summary": "### Possible #588 case: no answer after the thinking budget closes (Basalt 0.6.0, Windows)\n\nI may be seeing the problem this PR fixes. After the thinking budget is reached, generation continues to `max_tokens`, and the final reply is empty.\n\n**Setup**\n- Basalt: prebuilt `basalt-v0.6.0-windows-x64.zip`\n- Windows 11, RTX 5080 16 GB, Ryzen 7 9800X3D, 64 GB DDR5-5600\n- Model: `heswithme/Inkling-2-Mini-Orca-Abliterated-NVFP4`\n- File: `Inkling-2-Mini-Orca-Abliterated-NVFP4-MX8.basalt`\n- SHA-256: `ab2e",
-        "score": 4.0,
+        "title": "BFloat16 is not supported on MPS (macOS)",
+        "url": "https://stackoverflow.com/questions/77359161/bfloat16-is-not-supported-on-mps-macos",
+        "source": "Stack Overflow",
+        "summary": "<p>I accessed a Llama-based model on Huggingface named: &quot;LeoLM/leo-hessianai-7b-chat&quot;.\nI downloaded the model on my Mac with the device set as 'MPS'. The download worked, however when I want to test the model I get following error:</p>\n<pre><code>TypeError: BFloat16 is not supported on MPS\n</code></pre>\n<p>Above I see the hint:</p>\n<pre><code>FP4 quantization state not initialized. Please call .cuda() or .to(device) on the LinearFP4 layer first.\n</code></pre>\n<p>Here is my code:</p>\n<p",
+        "score": 5.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
@@ -586,45 +612,17 @@
         "urgency": "低",
         "audience": "个人用户",
         "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "BackstopJS: Not able to scroll the page to end using scrollToSelector",
-        "url": "https://stackoverflow.com/questions/65719643/backstopjs-not-able-to-scroll-the-page-to-end-using-scrolltoselector",
-        "source": "Stack Overflow",
-        "summary": "<p>I am using two files one to keep all the URLs and other variables and other to keep the scenario config</p>\n<pre><code>const projectId = &quot;test&quot;; // \n\nlet baseUrl = &quot;someurl&quot;; // \nlet scrollToSelector = &quot;&quot;;\nlet removeSelector = &quot;&quot;;\n\n// Replace the values of the below array with the relative URLs of your website. E.g., &quot;/about&quot;, &quot;/contact&quot;, &quot;/pricing&quot;, etc.\n// Use just &quot;/&quot; to test the homepage of your website.\n// Ad",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "价格与付费",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Maven Build Failure with &quot;mvn install&quot; command",
-        "url": "https://stackoverflow.com/questions/54528556/maven-build-failure-with-mvn-install-command",
-        "source": "Stack Overflow",
-        "summary": "<p>I was trying to generate and test my codes (if working) for Cucumber-Maven report then opened command prompt. I have tried \"mvn clean\", it was BUILD SUCCESS. After that, I have tried \"mvn install\" and encountered BUILD FAILURE (error was shown).</p>\n\n<pre><code>[INFO] ------------------------------------------------------------------------\n[INFO] BUILD FAILURE\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  22.844 s\n[INFO] Finished at: 2019-",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
       }
     ],
     "category_counts": {
-      "可靠性与质量": 4,
-      "集成与兼容": 2,
-      "需求缺口": 1,
+      "可靠性与质量": 5,
+      "集成与兼容": 3,
       "其他": 2,
-      "隐私与合规": 2,
-      "价格与付费": 1
+      "隐私与合规": 2
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
       "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
