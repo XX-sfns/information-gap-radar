@@ -1,0 +1,630 @@
+{
+  "generated_at": "2026-12-08 07:11 CST",
+  "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
+  "ai_news": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI News",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI News",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI News",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 01:05:00 GMT"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI News",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI News",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI News",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 04 Dec 2026 15:30:06 GMT"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 15:55:32 GMT"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 03 Dec 2026 05:01:31 GMT"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 15:06:47 GMT"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 01 Dec 2026 15:50:26 GMT"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 22:15:02 GMT"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 15:10:01 GMT"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 13:56:10 GMT"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 30 Nov 2026 11:16:32 GMT"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "source": "GitHub",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "score": 492483,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai",
+        "android"
+      ],
+      "published": "2026-12-07T23:11:06Z"
+    },
+    {
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "source": "GitHub",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "score": 395808,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "assistant",
+        "crustacean"
+      ],
+      "published": "2026-12-07T22:41:10Z"
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "score": 334427,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "brainstorming",
+        "coding"
+      ],
+      "published": "2026-12-07T23:09:11Z"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "GitHub",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "score": 318472,
+      "tags": [
+        "AI/Agent",
+        "ai-agents",
+        "anthropic",
+        "claude"
+      ],
+      "published": "2026-12-07T23:09:41Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 269011,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2026-12-07T23:09:15Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 269011,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2026-12-07T23:09:15Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 217982,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-12-07T23:11:03Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 217982,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-12-07T23:11:03Z"
+    },
+    {
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "score": 213419,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "apis",
+        "automation"
+      ],
+      "published": "2026-12-07T22:50:26Z"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "score": 206607,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai-agents",
+        "claude"
+      ],
+      "published": "2026-12-07T23:11:10Z"
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "source": "GitHub",
+      "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "score": 189509,
+      "tags": [
+        "AI/Agent",
+        "deepseek",
+        "gemma",
+        "glm"
+      ],
+      "published": "2026-12-07T23:07:43Z"
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "source": "GitHub",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "score": 188340,
+      "tags": [
+        "AI/Agent",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents"
+      ],
+      "published": "2026-12-07T22:30:25Z"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 130.87,
+      "change_percent": -5.72,
+      "signal": "谨慎",
+      "rationale": "近一交易日涨跌 -5.72%；只作信息展示，不构成投资建议。"
+    },
+    {
+      "symbol": "600519.SS",
+      "name": "贵州茅台",
+      "price": 1532.88,
+      "change_percent": 1.31,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 +1.31%；只作信息展示，不构成投资建议。"
+    }
+  ],
+  "information_gap": {
+    "items": [
+      {
+        "title": "bug(ai): Anthropic WIF OAuth tokens fail with HTTP 400 on rejected Claude Code anthropic-beta values (tool-provenance-2026-10-26)",
+        "url": "https://github.com/can1357/oh-my-pi/issues/22197",
+        "source": "GitHub Issues",
+        "summary": "## Summary\n\nRequests using Anthropic Workload Identity Federation (WIF) OAuth tokens (`sk-ant-oat01-*`) fail with HTTP 400 on `v19.4.3+` because `omp` unconditionally sends Claude Code 2.1.336 betas (`resumption-2026-10-08`, `tool-provenance-2026-10-26`) and only retries/disables `resumption-2026-10-08`.\n\n## Environment\n\n- `omp` version: `19.4.8` (regression introduced in `40201ec6` / `v19.4.3`)\n- Provider: custom `anthropic-messages` provider pointing to `https://api.anthropic.com` with a WIF-m",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Workflow failure: pull_request_target startup_failure burst",
+        "url": "https://github.com/kubestellar/console-marketplace/issues/1185",
+        "source": "GitHub Issues",
+        "summary": "## pull_request_target startup_failure burst\n\nThis issue is the re-filed running count record for the correlated `pull_request_target` `startup_failure` burst class (the same record #1171 carried for the patrol's first covered window). It is filed with the patrol's exact dedup title so the patrol's next scheduled run (daily 08:13 UTC) comments on this issue instead of filing a duplicate: its dedup step searches open `workflow-failure`-labeled issues for the exact title `Workflow failure: pull_re",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "feat(automation): add 242[gate] for deterministic PR contract checks",
+        "url": "https://github.com/242places/242places/issues/79",
+        "source": "GitHub Issues",
+        "summary": "## Summary\n\nAdd `242[gate]`, a deterministic pull request check that verifies a PR against its linked issue and the repository PR contract, without an LLM and without secrets.\n\n## Context\n\n`.github/scripts/branch-policy.mjs` checks the base and head branches. `.github/pull_request_template.md` asks for Behavior, Validation and Compatibility, but nothing verifies that the sections exist, that the PR references an issue, or that paired English and French documentation changed together.\n\nThe result",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Appium: A new session could not be created",
+        "url": "https://stackoverflow.com/questions/26839118/appium-a-new-session-could-not-be-created",
+        "source": "Stack Overflow",
+        "summary": "<p>Before posting this question I went to these questions on Stackoverflow and other forums:</p>\n\n<ol>\n<li><a href=\"https://stackoverflow.com/questions/22248328/a-new-session-could-not-be-created-original-error-instruments-crashed-on-star\">A new session could not be created. (Original error: Instruments crashed on startup)</a></li>\n<li><a href=\"https://stackoverflow.com/questions/24626529/appium-error-a-new-session-could-not-be-created-original-error-did-not-get\">Appium Error : A new session cou",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "url": "https://news.ycombinator.com/item?id=50801887",
+        "source": "Hacker News",
+        "summary": "There&#x27;s a lot of skill involved, although it is not 10&#x27;000 hours of hard work on some huge block of knowledge, like most things, math and coding for example. It is simply observing and recognising patterns in agent behaviour, correcting flaws, setting up guardrails and defining scope, the latter being the most important. With a simple prompt like &quot;build X that does Y&quot;, an agent will likely default to writing the minimal version of something that fits your description. Not onl",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "易用性与流程",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "[Integrations] Distribute notifdex-mcp & SKILL.md across MCP Registry, Grok Build, Meta Muse Code, and major agent harnesses",
+        "url": "https://github.com/notifdex/notifdex/issues/220",
+        "source": "GitHub Issues",
+        "summary": "## Goal\n\nExpand distribution and first-class setup support for `notifdex-mcp` and `SKILL.md` across the broader MCP registry and local AI agent harness ecosystem—building on `#193` and PR `#210` once `v0.3.3` ships `notifdex` and `notifdex-mcp` on `PATH` via Homebrew.\n\n---\n\n## Prerequisite: MCP Registry & Scanner Compliance Audit\n\nBefore submitting to external directories or marketplaces, audit `notifdex-mcp` for common automated scanner checks:\n- [ ] **Tool annotations:** Confirm every exposed ",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
+        "url": "https://stackoverflow.com/questions/80009709/how-do-i-enforce-that-an-llm-only-cites-chunk-ids-from-the-retrieved-set-when-t",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm building a RAG app with LangChain. Retrieval returns a list of chunks, each with an ID such as doc_3. The model answers with citations like [doc_3], but sometimes it cites an ID that was never retrieved. I already check every cited ID against the retrieved list in code and reject unknown IDs. That catches invented IDs, but it does not catch a real ID attached to a claim the chunk does not support, and it fails when the model paraphrases instead of quoting.</p>\n<p>What is the recommended w",
+        "score": -5.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Windows10User2-Feedback/Testing",
+        "url": "https://github.com/NathanNeurotic/Launchstation/issues/467",
+        "source": "GitHub Issues",
+        "summary": "Launchstation \"Extract to\" setting still only allows to extract PSUs to \"mc0:/\" and \"mc1:/\" (at least from the UDPFS server) when thanks to the Multitap I have PS2 MCs inserted on 2-B and 2-C and its \"Create PSU\" setting still doesn't appear when copying a PS2 game save from a MC to another (but it does if copying it to the UDPFS server).\n\nLaunchstation still hangs when clicking \"R1\" (when navigating the menu) but this time without any message (like when accessing \"Games\" and \"Files\"). I guess i",
+        "score": 37.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "[设计待立] 任务目标的语义验收（接 ygl verify）",
+        "url": "https://github.com/NelsonLongxiang/workbench-market/issues/941",
+        "source": "GitHub Issues",
+        "summary": "## 由来\n\n从 #263 拆出来。#263 原来列了一项「目标深验」，统筹 11-21 定为**不是 P1 残项**：它要的是一个新功能，得先立设计。这张 issue 只登记现状和开工前要回答的问题，**不排期，不进第七次上线**，也不能当作实现授权。\n\n## 现状（对照 main `47f70dc5`）\n\n- #19 原设计：P1 录入模板里的 `target` 是「期望的目标 SOP 台 slug」。P2 是验收链，流程是：发布 → `verify submit`；构造方用 `verify prepare` 冻结 spec，经人工接口挂到任务上；交付走 `POST /api/tasks/:id/deliveries` → `verify run` → `archive`。验收结果写进任务状态（`accepted` / `returned`），对应元验证器的 M7。\n- 现在：录入发布那条路已经退役，任务只经「安排一件事」（`POST /api/work-items`）建。`target` 变成了「派给的团队」，建事项时核这个团队可派，不可派回 `team_not_assignab",
+        "score": 33.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "BFloat16 is not supported on MPS (macOS)",
+        "url": "https://stackoverflow.com/questions/77359161/bfloat16-is-not-supported-on-mps-macos",
+        "source": "Stack Overflow",
+        "summary": "<p>I accessed a Llama-based model on Huggingface named: &quot;LeoLM/leo-hessianai-7b-chat&quot;.\nI downloaded the model on my Mac with the device set as 'MPS'. The download worked, however when I want to test the model I get following error:</p>\n<pre><code>TypeError: BFloat16 is not supported on MPS\n</code></pre>\n<p>Above I see the hint:</p>\n<pre><code>FP4 quantization state not initialized. Please call .cuda() or .to(device) on the LinearFP4 layer first.\n</code></pre>\n<p>Here is my code:</p>\n<p",
+        "score": 5.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
+        "url": "https://stackoverflow.com/questions/79390210/does-ollama-guarantee-cross-platform-determinism-with-identical-quantization-se",
+        "source": "Stack Overflow",
+        "summary": "<p>I’m working on a project that requires fully deterministic outputs across different machines using Ollama. I’ve ensured the following parameters are identical:</p>\n<p>Model quantization (e.g., llama2:7b-q4_0).</p>\n<p>Seed and temperature=0.</p>\n<p>Ollama version (e.g., v0.1.25).</p>\n<p>However, the hardware/software environments differ in:</p>\n<p>GPU drivers (e.g., NVIDIA 535 vs. 545).</p>\n<p>CPU architecture (e.g., Intel x86 vs. AMD).</p>\n<p>OS (e.g., Windows vs. Linux).\nQuestion:</p>\n<p>The",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "How to test a power bi report?",
+        "url": "https://stackoverflow.com/questions/75416856/how-to-test-a-power-bi-report",
+        "source": "Stack Overflow",
+        "summary": "<p>Is there any other way I can test a power bi report or any etl things ?</p>\n<p>I am a QA who does automation and quality testing for applications and bi reports. So i mostly use sql queries or sometimes python that almost match the dax to test the power bi reports. I am looking for some good resources to learn from too</p>\n",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      }
+    ],
+    "category_counts": {
+      "可靠性与质量": 4,
+      "集成与兼容": 5,
+      "易用性与流程": 1,
+      "其他": 2
+    },
+    "next_actions": [
+      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+    ],
+    "llm_status": "规则分类（LLM 未启用）"
+  }
+}

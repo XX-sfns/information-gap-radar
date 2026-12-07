@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 02:07 CST",
+  "generated_at": "2026-12-08 07:11 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -135,6 +135,17 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT"
+    },
+    {
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face Blog",
@@ -254,17 +265,6 @@
         "AI/科技"
       ],
       "published": "Mon, 30 Nov 2026 11:16:32 GMT"
-    },
-    {
-      "title": "Evaluating agents entirely on the Hub",
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Sat, 28 Nov 2026 00:00:00 GMT"
     }
   ],
   "github_trending": [
@@ -273,196 +273,196 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 491207,
+      "score": 492483,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-06T18:06:00Z"
+      "published": "2026-12-07T23:11:06Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395738,
+      "score": 395808,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-06T17:54:14Z"
+      "published": "2026-12-07T22:41:10Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 333762,
+      "score": 334427,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-06T18:07:12Z"
+      "published": "2026-12-07T23:09:11Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 317561,
+      "score": 318472,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-06T18:06:39Z"
+      "published": "2026-12-07T23:09:41Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 268739,
+      "score": 269011,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-06T18:01:29Z"
+      "published": "2026-12-07T23:09:15Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 268739,
+      "score": 269011,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-06T18:01:29Z"
+      "published": "2026-12-07T23:09:15Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 217516,
+      "score": 217982,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-06T18:03:26Z"
+      "published": "2026-12-07T23:11:03Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 217516,
+      "score": 217982,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-06T18:03:26Z"
+      "published": "2026-12-07T23:11:03Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213305,
+      "score": 213419,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-06T18:06:56Z"
+      "published": "2026-12-07T22:50:26Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 205837,
+      "score": 206607,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-06T18:07:19Z"
+      "published": "2026-12-07T23:11:10Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189362,
+      "score": 189509,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-06T18:05:42Z"
+      "published": "2026-12-07T23:07:43Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188307,
+      "score": 188340,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-06T18:01:50Z"
+      "published": "2026-12-07T22:30:25Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 138.81,
-      "change_percent": -7.81,
+      "price": 130.87,
+      "change_percent": -5.72,
       "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -7.81%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -5.72%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1513.0,
-      "change_percent": 1.89,
+      "price": 1532.88,
+      "change_percent": 1.31,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +1.89%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +1.31%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "[F-Req] Define traditional linux desktop ENV and JVM variables",
-        "url": "https://github.com/AngelAuraMC/Amethyst-Android/issues/430",
+        "title": "bug(ai): Anthropic WIF OAuth tokens fail with HTTP 400 on rejected Claude Code anthropic-beta values (tool-provenance-2026-10-26)",
+        "url": "https://github.com/can1357/oh-my-pi/issues/22197",
         "source": "GitHub Issues",
-        "summary": "### Is this request related to a bug?\n\nNo but its more about safety\n\n### Describe the request.\n\nyooo so bascially , with all the malware drama in the mod scene lately (hijacked accounts, fake reuploads, clean mods getting a bad update later) and Modrinth adding sandboxing to their app, I think we should talk about adding some kind of mod sandboxing to the launcher too.\n\nPeople assume Android keeps us safe, and yeah it protects us from other apps, but it does nothing inside the launcher itself. M",
-        "score": 12.0,
+        "summary": "## Summary\n\nRequests using Anthropic Workload Identity Federation (WIF) OAuth tokens (`sk-ant-oat01-*`) fail with HTTP 400 on `v19.4.3+` because `omp` unconditionally sends Claude Code 2.1.336 betas (`resumption-2026-10-08`, `tool-provenance-2026-10-26`) and only retries/disables `resumption-2026-10-08`.\n\n## Environment\n\n- `omp` version: `19.4.8` (regression introduced in `40201ec6` / `v19.4.3`)\n- Provider: custom `anthropic-messages` provider pointing to `https://api.anthropic.com` with a WIF-m",
+        "score": 2.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
@@ -471,24 +471,24 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Deadlock between settings load and repository initialization",
-        "url": "https://github.com/eclipse-m2e/m2e-core/issues/2319",
+        "title": "Workflow failure: pull_request_target startup_failure burst",
+        "url": "https://github.com/kubestellar/console-marketplace/issues/1185",
         "source": "GitHub Issues",
-        "summary": "### Duplicate check\n\n- [x] I have searched for existing issues/discussions and could not find a duplicate.\n\n### What happened?\n\nWith my eclipse-platform (plus Equinox, P2 but without SWT) workspace I currently get the following deadlock with m2e 3:\n```\nFound one Java-level deadlock:\n=============================\n\"Worker-2: reload maven project\":\n  waiting to lock monitor 0x000002b99fb6cba0 (object 0x0000000605ade250, a org.eclipse.m2e.core.internal.embedder.MavenImpl$MavenSettings),\n  which is h",
-        "score": 6.0,
+        "summary": "## pull_request_target startup_failure burst\n\nThis issue is the re-filed running count record for the correlated `pull_request_target` `startup_failure` burst class (the same record #1171 carried for the patrol's first covered window). It is filed with the patrol's exact dedup title so the patrol's next scheduled run (daily 08:13 UTC) comments on this issue instead of filing a duplicate: its dedup step searches open `workflow-failure`-labeled issues for the exact title `Workflow failure: pull_re",
+        "score": 1.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "个人用户",
+        "audience": "开发者",
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Integrate `discovery` child comments and synthesis into `run-pass` and document discovery workflows",
-        "url": "https://github.com/ianzepp/shipyard/issues/104",
+        "title": "feat(automation): add 242[gate] for deterministic PR contract checks",
+        "url": "https://github.com/242places/242places/issues/79",
         "source": "GitHub Issues",
-        "summary": "Parent: #100\n\n## Summary\nIntegrate `discovery` with Shipyard's declarative `pass` runner (`orchestration/scripts/pass/run-pass`) so parent discovery passes can decompose research questions into sub-issues, read trusted child findings comments during `verify`, optionally spawn follow-up waves, and write the final consolidated report on the parent issue — and document the `discovery` workflow in `orchestration/README.md`.\n\n**Important:** Do NOT modify `.github/workflows/*.yml` (GitHub App `workflo",
-        "score": 4.0,
+        "summary": "## Summary\n\nAdd `242[gate]`, a deterministic pull request check that verifies a PR against its linked issue and the repository PR contract, without an LLM and without secrets.\n\n## Context\n\n`.github/scripts/branch-policy.mjs` checks the base and head branches. `.github/pull_request_template.md` asks for Behavior, Validation and Compatibility, but nothing verifies that the sections exist, that the PR references an issue, or that paired English and French documentation changed together.\n\nThe result",
+        "score": 1.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
@@ -510,17 +510,30 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "HN Jobs Trends",
-        "url": "https://news.ycombinator.com/item?id=50767082",
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "url": "https://news.ycombinator.com/item?id=50801887",
         "source": "Hacker News",
-        "summary": "It&#x27;s broken on both sides of the process. I was on the hiring team at my last role and earlier in the year we had over 600 apps for a staff eng position. Managers had to sift through this mountain of AI spam; it was basically swipe left or swipe right. Depending on who saw your app when it would be a crap shoot on if you ever got contacted. Now on the job searching side with 15 years of experience from Rackspace to a successful exit with Rundeck, from cloud engineering to full-stack develop",
+        "summary": "There&#x27;s a lot of skill involved, although it is not 10&#x27;000 hours of hard work on some huge block of knowledge, like most things, math and coding for example. It is simply observing and recognising patterns in agent behaviour, correcting flaws, setting up guardrails and defining scope, the latter being the most important. With a simple prompt like &quot;build X that does Y&quot;, an agent will likely default to writing the minimal version of something that fits your description. Not onl",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "易用性与流程",
         "urgency": "高",
-        "audience": "团队/企业",
+        "audience": "开发者",
         "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "[Integrations] Distribute notifdex-mcp & SKILL.md across MCP Registry, Grok Build, Meta Muse Code, and major agent harnesses",
+        "url": "https://github.com/notifdex/notifdex/issues/220",
+        "source": "GitHub Issues",
+        "summary": "## Goal\n\nExpand distribution and first-class setup support for `notifdex-mcp` and `SKILL.md` across the broader MCP registry and local AI agent harness ecosystem—building on `#193` and PR `#210` once `v0.3.3` ships `notifdex` and `notifdex-mcp` on `PATH` via Homebrew.\n\n---\n\n## Prerequisite: MCP Registry & Scanner Compliance Audit\n\nBefore submitting to external directories or marketplaces, audit `notifdex-mcp` for common automated scanner checks:\n- [ ] **Tool annotations:** Confirm every exposed ",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -536,11 +549,11 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "[P1] v0.1 CLI統合・承認登録・オフライン実証",
-        "url": "https://github.com/xmeta/lojban-lexigen/issues/9",
+        "title": "Windows10User2-Feedback/Testing",
+        "url": "https://github.com/NathanNeurotic/Launchstation/issues/467",
         "source": "GitHub Issues",
-        "summary": "親Epic: #1\n\n先行: 辞書・検索・生成・LLM・項・評価。\n- [ ] propose/approve/reject/lookup/export 等のCLI契約。JSONと人間向け表示。\n- [ ] 既存語/新語候補/曖昧/保留を出典・検証状態付きで提示。\n- [ ] 未承認語は正式辞書に混入しない。明示承認、履歴、衝突検査、再登録の冪等性。\n- [ ] 同一辞書snapshot・設定で再現可能な生成/検索と承認済語の再検索。\n- [ ] ネットワーク無しの実デモと固定評価、独立査読、CI結果、実行手順を添付。GUIは別リリース。\n\n## 戦略Cへの対応（2026-12-05）\n#57 resident性能、#59 GGUF代替、#61 CLI簡素化。最新#49の一般入力・別途承認・候補DB・限定edit/revokeを基準に、利用者にSHA手作業を強制しない操作層を検討。ただし独立validator・別承認・原本連鎖・権利/実資源・実Q・正式品質/配布ゲートは維持。#63 はP2。\n\n\n## 工程管理\n主所属: G4 (#69)。上位Epic #1。着手条件・受入基準は既存記",
-        "score": 57.0,
+        "summary": "Launchstation \"Extract to\" setting still only allows to extract PSUs to \"mc0:/\" and \"mc1:/\" (at least from the UDPFS server) when thanks to the Multitap I have PS2 MCs inserted on 2-B and 2-C and its \"Create PSU\" setting still doesn't appear when copying a PS2 game save from a MC to another (but it does if copying it to the UDPFS server).\n\nLaunchstation still hangs when clicking \"R1\" (when navigating the menu) but this time without any message (like when accessing \"Games\" and \"Files\"). I guess i",
+        "score": 37.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
@@ -549,30 +562,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "What does dimensionality reduction mean?",
-        "url": "https://stackoverflow.com/questions/1994431/what-does-dimensionality-reduction-mean",
-        "source": "Stack Overflow",
-        "summary": "<p>What does dimensionality reduction mean exactly?</p>\n\n<p>I searched for its meaning, I just found that it means the transformation of raw data into a more useful form.  So what is the benefit of having data in useful form, I mean how can I use it in a practical life (application)?</p>\n",
-        "score": 13.0,
+        "title": "[设计待立] 任务目标的语义验收（接 ygl verify）",
+        "url": "https://github.com/NelsonLongxiang/workbench-market/issues/941",
+        "source": "GitHub Issues",
+        "summary": "## 由来\n\n从 #263 拆出来。#263 原来列了一项「目标深验」，统筹 11-21 定为**不是 P1 残项**：它要的是一个新功能，得先立设计。这张 issue 只登记现状和开工前要回答的问题，**不排期，不进第七次上线**，也不能当作实现授权。\n\n## 现状（对照 main `47f70dc5`）\n\n- #19 原设计：P1 录入模板里的 `target` 是「期望的目标 SOP 台 slug」。P2 是验收链，流程是：发布 → `verify submit`；构造方用 `verify prepare` 冻结 spec，经人工接口挂到任务上；交付走 `POST /api/tasks/:id/deliveries` → `verify run` → `archive`。验收结果写进任务状态（`accepted` / `returned`），对应元验证器的 M7。\n- 现在：录入发布那条路已经退役，任务只经「安排一件事」（`POST /api/work-items`）建。`target` 变成了「派给的团队」，建事项时核这个团队可派，不可派回 `team_not_assignab",
+        "score": 33.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "2d trilateration",
-        "url": "https://stackoverflow.com/questions/9747227/2d-trilateration",
-        "source": "Stack Overflow",
-        "summary": "<p>I am writing some code to participate in an AI challenge. The main objective for the AI challenge is to take a simulated robot and navigate it through a maze to a destination zone. The secondary objective which is optional is to find a recharger placed in the maze at an unknown location. This is all done in a 2D grid.</p>\n\n<p>My program can call a method to get a distance measurement from the recharger. So using trilateration I should be able to locate the recharger by calling this method, re",
-        "score": 7.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
+        "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -615,14 +615,14 @@
       }
     ],
     "category_counts": {
-      "可靠性与质量": 5,
-      "集成与兼容": 3,
-      "其他": 2,
-      "隐私与合规": 2
+      "可靠性与质量": 4,
+      "集成与兼容": 5,
+      "易用性与流程": 1,
+      "其他": 2
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
       "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
