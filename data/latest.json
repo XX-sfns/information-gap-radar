@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-08 07:11 CST",
+  "generated_at": "2026-12-09 05:31 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI News",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -102,37 +135,26 @@
       "published": "Wed, 02 Dec 2026 01:05:00 GMT"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI News",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+      "published": "Tue, 08 Dec 2026 20:06:21 GMT"
     },
     {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI News",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI News",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+      "published": "Tue, 08 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "Harness Adapters for All, Now!",
@@ -166,17 +188,6 @@
         "AI/科技"
       ],
       "published": "Fri, 04 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 03 Dec 2026 15:55:32 GMT"
     },
     {
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -254,17 +265,6 @@
         "AI/科技"
       ],
       "published": "Mon, 30 Nov 2026 13:56:10 GMT"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 30 Nov 2026 11:16:32 GMT"
     }
   ],
   "github_trending": [
@@ -273,178 +273,178 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 492483,
+      "score": 493612,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-07T23:11:06Z"
+      "published": "2026-12-08T21:31:00Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395808,
+      "score": 395864,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-07T22:41:10Z"
+      "published": "2026-12-08T20:58:44Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 334427,
+      "score": 334991,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-07T23:09:11Z"
+      "published": "2026-12-08T21:30:13Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 318472,
+      "score": 319442,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-07T23:09:41Z"
+      "published": "2026-12-08T21:24:58Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 269011,
+      "score": 269302,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-07T23:09:15Z"
+      "published": "2026-12-08T21:31:07Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 269011,
+      "score": 269302,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-07T23:09:15Z"
+      "published": "2026-12-08T21:31:07Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 217982,
+      "score": 218347,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-07T23:11:03Z"
+      "published": "2026-12-08T21:30:34Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 217982,
+      "score": 218347,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-07T23:11:03Z"
+      "published": "2026-12-08T21:30:34Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213419,
+      "score": 213534,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-07T22:50:26Z"
+      "published": "2026-12-08T21:30:40Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 206607,
+      "score": 207223,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-07T23:11:10Z"
+      "published": "2026-12-08T21:28:20Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189509,
+      "score": 189634,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-07T23:07:43Z"
+      "published": "2026-12-08T21:29:20Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188340,
+      "score": 188371,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-07T22:30:25Z"
+      "published": "2026-12-08T21:30:40Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 130.87,
-      "change_percent": -5.72,
-      "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -5.72%；只作信息展示，不构成投资建议。"
+      "price": 129.86,
+      "change_percent": -0.77,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 -0.77%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
@@ -458,40 +458,14 @@
   "information_gap": {
     "items": [
       {
-        "title": "bug(ai): Anthropic WIF OAuth tokens fail with HTTP 400 on rejected Claude Code anthropic-beta values (tool-provenance-2026-10-26)",
-        "url": "https://github.com/can1357/oh-my-pi/issues/22197",
+        "title": "Migrate Tyr ecosystem to Tyr-Development organization and adopt native merge queues",
+        "url": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/135",
         "source": "GitHub Issues",
-        "summary": "## Summary\n\nRequests using Anthropic Workload Identity Federation (WIF) OAuth tokens (`sk-ant-oat01-*`) fail with HTTP 400 on `v19.4.3+` because `omp` unconditionally sends Claude Code 2.1.336 betas (`resumption-2026-10-08`, `tool-provenance-2026-10-26`) and only retries/disables `resumption-2026-10-08`.\n\n## Environment\n\n- `omp` version: `19.4.8` (regression introduced in `40201ec6` / `v19.4.3`)\n- Provider: custom `anthropic-messages` provider pointing to `https://api.anthropic.com` with a WIF-m",
-        "score": 2.0,
+        "summary": "## CURRENT EXECUTION PLAN — Human / Codex / Agents (2026-12-08)\nOwner agreed to native merge queue adoption before the remaining release-verifier repairs, using those repairs as useful production acceptance cases. This supersedes the earlier priority order and Library-first pilot suggestion. **Owner approval — 2026-12-08:** migration wave order and Human/Codex/Agents division approved; Codex preflight assigned and underway per owner. Prefab is the approved first-choice canary subject to prefligh",
+        "score": 8.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Workflow failure: pull_request_target startup_failure burst",
-        "url": "https://github.com/kubestellar/console-marketplace/issues/1185",
-        "source": "GitHub Issues",
-        "summary": "## pull_request_target startup_failure burst\n\nThis issue is the re-filed running count record for the correlated `pull_request_target` `startup_failure` burst class (the same record #1171 carried for the patrol's first covered window). It is filed with the patrol's exact dedup title so the patrol's next scheduled run (daily 08:13 UTC) comments on this issue instead of filing a duplicate: its dedup step searches open `workflow-failure`-labeled issues for the exact title `Workflow failure: pull_re",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "feat(automation): add 242[gate] for deterministic PR contract checks",
-        "url": "https://github.com/242places/242places/issues/79",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\nAdd `242[gate]`, a deterministic pull request check that verifies a PR against its linked issue and the repository PR contract, without an LLM and without secrets.\n\n## Context\n\n`.github/scripts/branch-policy.mjs` checks the base and head branches. `.github/pull_request_template.md` asks for Behavior, Validation and Compatibility, but nothing verifies that the sections exist, that the PR references an issue, or that paired English and French documentation changed together.\n\nThe result",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
+        "category": "易用性与流程",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 2 项"
@@ -510,30 +484,17 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "url": "https://news.ycombinator.com/item?id=50801887",
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "https://news.ycombinator.com/item?id=50806027",
         "source": "Hacker News",
-        "summary": "There&#x27;s a lot of skill involved, although it is not 10&#x27;000 hours of hard work on some huge block of knowledge, like most things, math and coding for example. It is simply observing and recognising patterns in agent behaviour, correcting flaws, setting up guardrails and defining scope, the latter being the most important. With a simple prompt like &quot;build X that does Y&quot;, an agent will likely default to writing the minimal version of something that fits your description. Not onl",
+        "summary": "This is the big &quot;revolution&quot; that agentic development (vibe coding) allows. We can let the domain experts build the first iteration(s) of the tool, instead of them having to play broken telephone with a sales person and a project manager and a UX designer until finally a developer with zero clue about the domain creates the result of the broken telephone chain based on assumptions. I&#x27;ve seen this being done multiple times at $dayjob. The tools weren&#x27;t anything massive, mostly",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "易用性与流程",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[Integrations] Distribute notifdex-mcp & SKILL.md across MCP Registry, Grok Build, Meta Muse Code, and major agent harnesses",
-        "url": "https://github.com/notifdex/notifdex/issues/220",
-        "source": "GitHub Issues",
-        "summary": "## Goal\n\nExpand distribution and first-class setup support for `notifdex-mcp` and `SKILL.md` across the broader MCP registry and local AI agent harness ecosystem—building on `#193` and PR `#210` once `v0.3.3` ships `notifdex` and `notifdex-mcp` on `PATH` via Homebrew.\n\n---\n\n## Prerequisite: MCP Registry & Scanner Compliance Audit\n\nBefore submitting to external directories or marketplaces, audit `notifdex-mcp` for common automated scanner checks:\n- [ ] **Tool annotations:** Confirm every exposed ",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -549,30 +510,43 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "Windows10User2-Feedback/Testing",
-        "url": "https://github.com/NathanNeurotic/Launchstation/issues/467",
+        "title": "program(windows): qualify pinned draw.io Electron path — native contracts, proof and security",
+        "url": "https://github.com/gyldlab/keld/issues/1182",
         "source": "GitHub Issues",
-        "summary": "Launchstation \"Extract to\" setting still only allows to extract PSUs to \"mc0:/\" and \"mc1:/\" (at least from the UDPFS server) when thanks to the Multitap I have PS2 MCs inserted on 2-B and 2-C and its \"Create PSU\" setting still doesn't appear when copying a PS2 game save from a MC to another (but it does if copying it to the UDPFS server).\n\nLaunchstation still hangs when clicking \"R1\" (when navigating the menu) but this time without any message (like when accessing \"Games\" and \"Files\"). I guess i",
-        "score": 37.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[设计待立] 任务目标的语义验收（接 ygl verify）",
-        "url": "https://github.com/NelsonLongxiang/workbench-market/issues/941",
-        "source": "GitHub Issues",
-        "summary": "## 由来\n\n从 #263 拆出来。#263 原来列了一项「目标深验」，统筹 11-21 定为**不是 P1 残项**：它要的是一个新功能，得先立设计。这张 issue 只登记现状和开工前要回答的问题，**不排期，不进第七次上线**，也不能当作实现授权。\n\n## 现状（对照 main `47f70dc5`）\n\n- #19 原设计：P1 录入模板里的 `target` 是「期望的目标 SOP 台 slug」。P2 是验收链，流程是：发布 → `verify submit`；构造方用 `verify prepare` 冻结 spec，经人工接口挂到任务上；交付走 `POST /api/tasks/:id/deliveries` → `verify run` → `archive`。验收结果写进任务状态（`accepted` / `returned`），对应元验证器的 M7。\n- 现在：录入发布那条路已经退役，任务只经「安排一件事」（`POST /api/work-items`）建。`target` 变成了「派给的团队」，建事项时核这个团队可派，不可派回 `team_not_assignab",
-        "score": 33.0,
+        "summary": "> **Planning/coordination issue; not implementation authorization or a compatibility claim.** Exact-head, read-only Windows audit dated 2026-10-25. Proposed owners below are *nominations*, not claims or assignments. This issue does not change any pre-existing owner's scope, spec status, or tracker.\n\n## Mission and evidence boundary\n\nQualify the **pinned Windows draw.io Desktop** application on KELD, reusing common Electron compatibility machinery and proving every Windows-only native/security bo",
+        "score": 157.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 5 项"
+      },
+      {
+        "title": "2d trilateration",
+        "url": "https://stackoverflow.com/questions/9747227/2d-trilateration",
+        "source": "Stack Overflow",
+        "summary": "<p>I am writing some code to participate in an AI challenge. The main objective for the AI challenge is to take a simulated robot and navigate it through a maze to a destination zone. The secondary objective which is optional is to find a recharger placed in the maze at an unknown location. This is all done in a 2D grid.</p>\n\n<p>My program can call a method to get a distance measurement from the recharger. So using trilateration I should be able to locate the recharger by calling this method, re",
+        "score": 7.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "3D 设计器·占位盒离地气泡出屏后输不回去＋气泡盖住 AI 输入框",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/1055",
+        "source": "GitHub Issues",
+        "summary": "**结论**：把柜子的离地高度调到很高（比如 2500）时，调高度的小面板可能整个跑到画面外消失，你就没法再把高度改回来；柜子拖到画面下方时，这个小面板还会压住底下的 AI 输入框。修完面板始终留在画面里、不挡输入框。\n\n**流程图**：\n\n```\n[离地气泡定位] --+--> [锚点在屏内]       → 贴着柜子显示\n                  +--> [锚点出屏]         → 夹回画布内, 仍可输入\n                  +--> [会压到底栏区域]   → 上移避让\n```\n\n**证据**（改前，真浏览器走查 #1021，`mall-project/logs/mall-e2e/benchmark-walkthrough-20261203/shots/`）：\n- 离地输 2500（2500＋2000＞层高 2800）回车：读回 2500，气泡消失（第二批 `P5-alt2500.png`）。第三批同一操作气泡还在（盒子位置不同，`P5b-2500-zoomed-out.png`）——只在盒子的位置让锚点出屏时发生。\n- 盒子拖到画面下方：气泡面",
+        "score": 5.0,
+        "tags": [],
+        "published": "",
+        "category": "易用性与流程",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -583,6 +557,32 @@
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "3D 设计器·距离线画在地面，默认视角下数字看不见",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/1057",
+        "source": "GitHub Issues",
+        "summary": "**结论**：给柜子量到墙的距离时，那几条线和数字是贴着地面画的。默认视角是近景，地面在画面外面，所以三条线的数字一个都看不见——要把柜子拖到画面中间、让盒底露出来才看得到。本单把线抬到柜顶那一圈的高度，不再贴地面。修完后，只要线的两端都在画面里，数字就看得见。空白户型里相机退不远，线的墙端还在画面外，数字要等 #1106 修完才看得到。\n\n**流程图**：\n\n```\n[距离线画在哪] --+--> [地面]       默认近景里地面在画面外 → 数字看不见 (现状)\n                 +--> [柜顶棱高度] 线两端在画面里 → 数字可见 (本单, 酷家乐同款)\n```\n\n线有一端在画面外就整条隐藏。空白户型里相机退不远、拉不进来，归 #1106。\n\n**证据**（改前，真浏览器走查 #1021，`mall-project/logs/mall-e2e/benchmark-walkthrough-20261203/shots/`）：\n- 默认机位添加占位盒：接口给的三条距离线 810／1090／1310 都在，数字框却是隐藏的（`P1-placeholder.png`",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "易用性与流程",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "画户型工作台·放大后点「适配画面」画布空白（算式没扣画布容器的滚动量）",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/1056",
+        "source": "GitHub Issues",
+        "summary": "**结论**：放大画布后，点过靠画面边的尺寸数字、或给房间改过名，浏览器会把画布悄悄挪动几十到几百像素；这时再点「适配画面」，画面可能整块空白、只剩网格，墙都找不到。修完点一下就把整张户型居中放进画面。\n\n**流程图**：\n\n```\n[放大后点尺寸数字 / 改名] --> [浏览器把输入框滚进视野, 画布容器被挪]\n                             --> [点「适配画面」: 算式没扣这段挪动]\n                             --> [画面整块空白]  --> 修后: 整图入画\n```\n\n**证据**（改前，真浏览器走查 #1021 第三批，`mall-project/logs/mall-e2e/benchmark-walkthrough-20261203/shots/`）：\n- 滚轮重缩放到 344% 后点一次「适配画面」：画布完全空白，右栏仍有数据（宽 3600／距右 0／套内 30.00 m²）（`E-wide.png`、`99h-fail-*.png`）。\n- 同一支探针里，改名那一步房间标签读在页面 (1030, 866)，",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "易用性与流程",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
@@ -615,14 +615,15 @@
       }
     ],
     "category_counts": {
-      "可靠性与质量": 4,
-      "集成与兼容": 5,
-      "易用性与流程": 1,
-      "其他": 2
+      "易用性与流程": 4,
+      "可靠性与质量": 3,
+      "其他": 2,
+      "集成与兼容": 2,
+      "隐私与合规": 1
     },
     "next_actions": [
-      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「易用性与流程」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
       "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
