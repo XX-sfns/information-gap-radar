@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-09 05:31 CST",
+  "generated_at": "2026-12-10 08:18 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT"
+    },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -102,37 +135,37 @@
       "published": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+      "published": "Wed, 09 Dec 2026 19:14:53 GMT"
     },
     {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI News",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+      "published": "Wed, 09 Dec 2026 17:04:49 GMT"
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI News",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Wed, 02 Dec 2026 01:05:00 GMT"
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -223,17 +256,6 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 01 Dec 2026 15:50:26 GMT"
-    },
-    {
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "source": "Hugging Face Blog",
@@ -243,28 +265,6 @@
         "AI/科技"
       ],
       "published": "Mon, 30 Nov 2026 22:15:02 GMT"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 30 Nov 2026 15:10:01 GMT"
-    },
-    {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 30 Nov 2026 13:56:10 GMT"
     }
   ],
   "github_trending": [
@@ -273,202 +273,215 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 493612,
+      "score": 494715,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-08T21:31:00Z"
+      "published": "2026-12-10T00:15:36Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395864,
+      "score": 395936,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-08T20:58:44Z"
+      "published": "2026-12-10T00:17:29Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 334991,
+      "score": 335490,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-08T21:30:13Z"
+      "published": "2026-12-10T00:13:44Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 319442,
+      "score": 320237,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-08T21:24:58Z"
+      "published": "2026-12-10T00:15:45Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 269302,
+      "score": 269674,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-08T21:31:07Z"
+      "published": "2026-12-10T00:17:13Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 269302,
+      "score": 269674,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-08T21:31:07Z"
+      "published": "2026-12-10T00:17:13Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 218347,
+      "score": 218682,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-08T21:30:34Z"
+      "published": "2026-12-10T00:18:06Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 218347,
+      "score": 218682,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-08T21:30:34Z"
+      "published": "2026-12-10T00:18:06Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213534,
+      "score": 213587,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-08T21:30:40Z"
+      "published": "2026-12-09T23:51:27Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 207223,
+      "score": 207882,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-08T21:28:20Z"
+      "published": "2026-12-10T00:17:57Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189634,
+      "score": 189754,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-08T21:29:20Z"
+      "published": "2026-12-10T00:12:36Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188371,
+      "score": 188396,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-08T21:30:40Z"
+      "published": "2026-12-10T00:11:02Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 129.86,
-      "change_percent": -0.77,
-      "signal": "观望",
-      "rationale": "近一交易日涨跌 -0.77%；只作信息展示，不构成投资建议。"
+      "price": 132.82,
+      "change_percent": 2.28,
+      "signal": "关注",
+      "rationale": "近一交易日涨跌 +2.28%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1532.88,
-      "change_percent": 1.31,
+      "price": 1523.0,
+      "change_percent": 1.4,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +1.31%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +1.40%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "Migrate Tyr ecosystem to Tyr-Development organization and adopt native merge queues",
-        "url": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/135",
+        "title": "Repair the entire Friday Android app alongside the active end-of-year delivery programme",
+        "url": "https://github.com/mhw77655-hue/Friday/issues/403",
         "source": "GitHub Issues",
-        "summary": "## CURRENT EXECUTION PLAN — Human / Codex / Agents (2026-12-08)\nOwner agreed to native merge queue adoption before the remaining release-verifier repairs, using those repairs as useful production acceptance cases. This supersedes the earlier priority order and Library-first pilot suggestion. **Owner approval — 2026-12-08:** migration wave order and Human/Codex/Agents division approved; Codex preflight assigned and underway per owner. Prefab is the approved first-choice canary subject to prefligh",
-        "score": 8.0,
+        "summary": "## Owner direction — 2026-12-09\n\nRepair the rest of the installed Android application in parallel with continuing the sole canonical end-of-year delivery plan. This is not a separate roadmap and must not pause Objectives A–G.\n\n## Scope\n\nAudit every user-visible destination, screen, action, setting, status, permission flow and navigation path against the actual production implementation. Remove obsolete, duplicated, inert or misleading settings and replace them with contextual controls attached t",
+        "score": 86.0,
         "tags": [],
         "published": "",
-        "category": "易用性与流程",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "ci: the hygiene ratchets run in no workflow, and the one that is green uses the classifier that caused #13838",
+        "url": "https://github.com/EffortlessMetrics/perl-lsp-swarm/issues/16260",
+        "source": "GitHub Issues",
+        "summary": "## Claim\n\nSeven `cargo xtask ci-hygiene` checkers exist. Two are wired into `.ci/gate-policy.yaml`. The other five run nowhere — not in Actions, not in the pre-push hook. Wiring them is a bounded four-file change, but it cannot be done yet: the one unwired checker that is currently green decides production scope with the same classifier whose blindness produced #13838's fourteen false positives.\n\nThis issue records the census and the order the work has to happen in, so the next session does not ",
+        "score": 5.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "Appium: A new session could not be created",
@@ -484,17 +497,30 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Ask HN: Is learning a waste of time?",
-        "url": "https://news.ycombinator.com/item?id=50806027",
-        "source": "Hacker News",
-        "summary": "This is the big &quot;revolution&quot; that agentic development (vibe coding) allows. We can let the domain experts build the first iteration(s) of the tool, instead of them having to play broken telephone with a sales person and a project manager and a UX designer until finally a developer with zero clue about the domain creates the result of the broken telephone chain based on assumptions. I&#x27;ve seen this being done multiple times at $dayjob. The tools weren&#x27;t anything massive, mostly",
+        "title": "Temporary workaround: anchor built-in overlays to the viewer under default CSS",
+        "url": "https://github.com/epam/miew/issues/727",
+        "source": "GitHub Issues",
+        "summary": "> *This was generated by AI during triage.*\n\nSplit out from #595.\n\n> **TEMPORARY WORKAROUND.** This fix is explicitly throw-away. The library should not render overlays at all; the redesign in #595 will remove them, and this work with them. Keep the change small and isolated, and do not extend the library's presentation responsibilities beyond what is needed.\n\nThe viewer always creates two overlay elements (`.mode-message` and `.atom-info`) as siblings of its canvas inside the host container. Un",
         "score": 0.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "[P1][Epic] WhatNow: all-class progression, routines and travel",
+        "url": "https://github.com/felipebarbosa4/whatnow/issues/2",
+        "source": "GitHub Issues",
+        "summary": "## Goal\nGive a WoW: Forever player a simple English answer to “What now?”: one direction/current-destination cue and one benefit or action phrase of at most three words, backed by a curated catalog and automatic planning.\n\n## Current scope and status\n**Status: In Progress — scoped M0–M5 candidate integrated and packaged. Authenticated client acceptance and broader product coverage remain open.**\n\nThe owner's latest direction authorizes end-to-end Codex delivery: research, implementation, testing",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 3 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -510,43 +536,17 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "program(windows): qualify pinned draw.io Electron path — native contracts, proof and security",
-        "url": "https://github.com/gyldlab/keld/issues/1182",
+        "title": "EPIC: Define text format (Markdown/HTML/plain) of abstract & description across schedule formats and C3VOC pipeline",
+        "url": "https://github.com/voc/schedule/issues/184",
         "source": "GitHub Issues",
-        "summary": "> **Planning/coordination issue; not implementation authorization or a compatibility claim.** Exact-head, read-only Windows audit dated 2026-10-25. Proposed owners below are *nominations*, not claims or assignments. This issue does not change any pre-existing owner's scope, spec status, or tracker.\n\n## Mission and evidence boundary\n\nQualify the **pinned Windows draw.io Desktop** application on KELD, reusing common Electron compatibility machinery and proving every Windows-only native/security bo",
-        "score": 157.0,
+        "summary": "## Summary\n\nThe the current specs in this repo never defined what markup `abstract` and `description` may contain, so every producer and consumer might interpret differently. \n\nTo document the existing C3VOC decision from a few years back, we added [ADR 0002](https://github.com/voc/schedule/blob/develop/docs/adr/0002-title-subtitle-and-abstract-are-plain-text.md): `title`, `subtitle` and `abstract` are plain text in all formats.  \n\nFor the `description` we decided to switch from HTML to Markdown",
+        "score": 6.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 5 项"
-      },
-      {
-        "title": "2d trilateration",
-        "url": "https://stackoverflow.com/questions/9747227/2d-trilateration",
-        "source": "Stack Overflow",
-        "summary": "<p>I am writing some code to participate in an AI challenge. The main objective for the AI challenge is to take a simulated robot and navigate it through a maze to a destination zone. The secondary objective which is optional is to find a recharger placed in the maze at an unknown location. This is all done in a 2D grid.</p>\n\n<p>My program can call a method to get a distance measurement from the recharger. So using trilateration I should be able to locate the recharger by calling this method, re",
-        "score": 7.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "3D 设计器·占位盒离地气泡出屏后输不回去＋气泡盖住 AI 输入框",
-        "url": "https://github.com/wzbzy/guoji-issues/issues/1055",
-        "source": "GitHub Issues",
-        "summary": "**结论**：把柜子的离地高度调到很高（比如 2500）时，调高度的小面板可能整个跑到画面外消失，你就没法再把高度改回来；柜子拖到画面下方时，这个小面板还会压住底下的 AI 输入框。修完面板始终留在画面里、不挡输入框。\n\n**流程图**：\n\n```\n[离地气泡定位] --+--> [锚点在屏内]       → 贴着柜子显示\n                  +--> [锚点出屏]         → 夹回画布内, 仍可输入\n                  +--> [会压到底栏区域]   → 上移避让\n```\n\n**证据**（改前，真浏览器走查 #1021，`mall-project/logs/mall-e2e/benchmark-walkthrough-20261203/shots/`）：\n- 离地输 2500（2500＋2000＞层高 2800）回车：读回 2500，气泡消失（第二批 `P5-alt2500.png`）。第三批同一操作气泡还在（盒子位置不同，`P5b-2500-zoomed-out.png`）——只在盒子的位置让锚点出屏时发生。\n- 盒子拖到画面下方：气泡面",
-        "score": 5.0,
-        "tags": [],
-        "published": "",
-        "category": "易用性与流程",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 4 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -562,27 +562,14 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "3D 设计器·距离线画在地面，默认视角下数字看不见",
-        "url": "https://github.com/wzbzy/guoji-issues/issues/1057",
+        "title": "feat: image generation within channels",
+        "url": "https://github.com/open-webui/open-webui/issues/35920",
         "source": "GitHub Issues",
-        "summary": "**结论**：给柜子量到墙的距离时，那几条线和数字是贴着地面画的。默认视角是近景，地面在画面外面，所以三条线的数字一个都看不见——要把柜子拖到画面中间、让盒底露出来才看得到。本单把线抬到柜顶那一圈的高度，不再贴地面。修完后，只要线的两端都在画面里，数字就看得见。空白户型里相机退不远，线的墙端还在画面外，数字要等 #1106 修完才看得到。\n\n**流程图**：\n\n```\n[距离线画在哪] --+--> [地面]       默认近景里地面在画面外 → 数字看不见 (现状)\n                 +--> [柜顶棱高度] 线两端在画面里 → 数字可见 (本单, 酷家乐同款)\n```\n\n线有一端在画面外就整条隐藏。空白户型里相机退不远、拉不进来，归 #1106。\n\n**证据**（改前，真浏览器走查 #1021，`mall-project/logs/mall-e2e/benchmark-walkthrough-20261203/shots/`）：\n- 默认机位添加占位盒：接口给的三条距离线 810／1090／1310 都在，数字框却是隐藏的（`P1-placeholder.png`",
+        "summary": "### Before Submitting\n\n- [x] I searched open and closed issues and discussions for an existing request.\n- [x] I checked whether this already exists on the `dev` branch or latest source.\n- [x] I understand that maintainers want a well-written issue or discussion before any code pull request.\n- [x] This request is not a security vulnerability.\n\n### Problem\n\nImage generation is not supported in channels. This is a defect making channels inferior to single-user chats without a strong underlying rati",
         "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "易用性与流程",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "画户型工作台·放大后点「适配画面」画布空白（算式没扣画布容器的滚动量）",
-        "url": "https://github.com/wzbzy/guoji-issues/issues/1056",
-        "source": "GitHub Issues",
-        "summary": "**结论**：放大画布后，点过靠画面边的尺寸数字、或给房间改过名，浏览器会把画布悄悄挪动几十到几百像素；这时再点「适配画面」，画面可能整块空白、只剩网格，墙都找不到。修完点一下就把整张户型居中放进画面。\n\n**流程图**：\n\n```\n[放大后点尺寸数字 / 改名] --> [浏览器把输入框滚进视野, 画布容器被挪]\n                             --> [点「适配画面」: 算式没扣这段挪动]\n                             --> [画面整块空白]  --> 修后: 整图入画\n```\n\n**证据**（改前，真浏览器走查 #1021 第三批，`mall-project/logs/mall-e2e/benchmark-walkthrough-20261203/shots/`）：\n- 滚轮重缩放到 344% 后点一次「适配画面」：画布完全空白，右栏仍有数据（宽 3600／距右 0／套内 30.00 m²）（`E-wide.png`、`99h-fail-*.png`）。\n- 同一支探针里，改名那一步房间标签读在页面 (1030, 866)，",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "易用性与流程",
+        "category": "隐私与合规",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
@@ -612,18 +599,31 @@
         "urgency": "低",
         "audience": "个人用户",
         "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Capture inherits the session model: on a quota-limited model every pass fails as capture_threw and the user is never told",
+        "url": "https://github.com/abogartz/opencode-self-improvement/issues/710",
+        "source": "GitHub Issues",
+        "summary": "## Summary\n\nWhen `captureModel` is omitted, capture resolves the session's model and falls back to the host default (`src/runtime/capture.ts:427-430`). Nothing in that path checks whether the model can serve a background call. On a free or quota-limited model every pass fails, the failure is recorded as `capture_threw` — the same bucket as an uncaught crash — and the plugin keeps retrying once per turn forever. The user gets no signal that capture is off, and the session accumulates unmined turn",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       }
     ],
     "category_counts": {
-      "易用性与流程": 4,
-      "可靠性与质量": 3,
+      "可靠性与质量": 5,
+      "价格与付费": 1,
+      "集成与兼容": 3,
       "其他": 2,
-      "集成与兼容": 2,
       "隐私与合规": 1
     },
     "next_actions": [
-      "优先验证「易用性与流程」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
       "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
