@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-10 08:18 CST",
+  "generated_at": "2026-12-11 10:49 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI News",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI News",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI News",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+    },
     {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -91,48 +135,70 @@
       "published": "Fri, 04 Dec 2026 16:00:00 GMT"
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 19:15:09 GMT"
     },
     {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI News",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 15:05:52 GMT"
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 09:18:08 GMT"
     },
     {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI News",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -168,17 +234,6 @@
       "published": "Wed, 09 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 08 Dec 2026 20:06:21 GMT"
-    },
-    {
       "title": "Post-quantum SSH on the Hub",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
       "source": "Hugging Face Blog",
@@ -210,61 +265,6 @@
         "AI/科技"
       ],
       "published": "Fri, 04 Dec 2026 15:30:06 GMT"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 03 Dec 2026 05:01:31 GMT"
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 02 Dec 2026 15:06:47 GMT"
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 30 Nov 2026 22:15:02 GMT"
     }
   ],
   "github_trending": [
@@ -273,215 +273,215 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 494715,
+      "score": 495828,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-10T00:15:36Z"
+      "published": "2026-12-11T02:48:50Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395936,
+      "score": 395986,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-10T00:17:29Z"
+      "published": "2026-12-11T02:37:36Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 335490,
+      "score": 336039,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-10T00:13:44Z"
+      "published": "2026-12-11T02:43:35Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 320237,
+      "score": 320924,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-10T00:15:45Z"
+      "published": "2026-12-11T02:49:26Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 269674,
+      "score": 270304,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-10T00:17:13Z"
+      "published": "2026-12-11T02:48:02Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 269674,
+      "score": 270304,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-10T00:17:13Z"
+      "published": "2026-12-11T02:48:02Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 218682,
+      "score": 219083,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-10T00:18:06Z"
+      "published": "2026-12-11T02:47:41Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 218682,
+      "score": 219083,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-10T00:18:06Z"
+      "published": "2026-12-11T02:47:41Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213587,
+      "score": 213785,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-09T23:51:27Z"
+      "published": "2026-12-11T02:39:55Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 207882,
+      "score": 208582,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-10T00:17:57Z"
+      "published": "2026-12-11T02:48:19Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189754,
+      "score": 189874,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-10T00:12:36Z"
+      "published": "2026-12-11T02:43:41Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188396,
+      "score": 188432,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-10T00:11:02Z"
+      "published": "2026-12-11T02:42:38Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 132.82,
-      "change_percent": 2.28,
-      "signal": "关注",
-      "rationale": "近一交易日涨跌 +2.28%；只作信息展示，不构成投资建议。"
+      "price": 125.57,
+      "change_percent": -5.46,
+      "signal": "谨慎",
+      "rationale": "近一交易日涨跌 -5.46%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1523.0,
-      "change_percent": 1.4,
+      "price": 1526.67,
+      "change_percent": 0.08,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +1.40%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +0.08%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "Repair the entire Friday Android app alongside the active end-of-year delivery programme",
-        "url": "https://github.com/mhw77655-hue/Friday/issues/403",
+        "title": "[P1][Epic] WhatNow: all-class progression, routines and travel",
+        "url": "https://github.com/felipebarbosa4/whatnow/issues/2",
         "source": "GitHub Issues",
-        "summary": "## Owner direction — 2026-12-09\n\nRepair the rest of the installed Android application in parallel with continuing the sole canonical end-of-year delivery plan. This is not a separate roadmap and must not pause Objectives A–G.\n\n## Scope\n\nAudit every user-visible destination, screen, action, setting, status, permission flow and navigation path against the actual production implementation. Remove obsolete, duplicated, inert or misleading settings and replace them with contextual controls attached t",
-        "score": 86.0,
+        "summary": "## Goal\nGive a WoW: Forever player a simple English answer to “What now?”: one direction/current-destination cue and one benefit or action phrase of at most three words, backed by a curated catalog and automatic planning.\n\n## Current scope and status\n**Status: In Progress — scoped M0–M5 candidate integrated and packaged. Authenticated client acceptance and broader product coverage remain open.**\n\nThe owner's latest direction authorizes end-to-end Codex delivery: research, implementation, testing",
+        "score": 17.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 3 项"
+      },
+      {
+        "title": "[CI Broken] Release Please failed on main (8e70d1d9edcd)",
+        "url": "https://github.com/sakura-del/Multi-agent-collaborative-automation-task-assistant/issues/182",
+        "source": "GitHub Issues",
+        "summary": "检测到 `main` 分支 CI 失败（指纹 `ci-fp:Release Please:8e70d1d9edcd`）\n- Workflow: `Release Please`\n- Commit: `e78cafab169b9530c22bbb87fa539ac1b5d22178`\n- Run URL: https://github.com/sakura-del/Multi-agent-collaborative-automation-task-assistant/actions/runs/48541083464\n\n### 失败日志尾部\n```\n\nRelease Please\tRun googleapis/release-please-action@v4\t2026-12-10T12:00:36.9407841Z ❯ Backfilling file list for commit: ef16290da5f09550864bb22d430db0f597e6c15f\nRelease Please\tRun googleapis/release-please-action@v4\t2026-12",
+        "score": 5.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "ci: the hygiene ratchets run in no workflow, and the one that is green uses the classifier that caused #13838",
-        "url": "https://github.com/EffortlessMetrics/perl-lsp-swarm/issues/16260",
-        "source": "GitHub Issues",
-        "summary": "## Claim\n\nSeven `cargo xtask ci-hygiene` checkers exist. Two are wired into `.ci/gate-policy.yaml`. The other five run nowhere — not in Actions, not in the pre-push hook. Wiring them is a bounded four-file change, but it cannot be done yet: the one unwired checker that is currently green decides production scope with the same classifier whose blindness produced #13838's fourteen false positives.\n\nThis issue records the census and the order the work has to happen in, so the next session does not ",
-        "score": 5.0,
-        "tags": [],
-        "published": "",
-        "category": "价格与付费",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
       },
       {
         "title": "Appium: A new session could not be created",
@@ -497,30 +497,17 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Temporary workaround: anchor built-in overlays to the viewer under default CSS",
-        "url": "https://github.com/epam/miew/issues/727",
-        "source": "GitHub Issues",
-        "summary": "> *This was generated by AI during triage.*\n\nSplit out from #595.\n\n> **TEMPORARY WORKAROUND.** This fix is explicitly throw-away. The library should not render overlays at all; the redesign in #595 will remove them, and this work with them. Keep the change small and isolated, and do not extend the library's presentation responsibilities beyond what is needed.\n\nThe viewer always creates two overlay elements (`.mode-message` and `.atom-info`) as siblings of its canvas inside the host container. Un",
+        "title": "Ask HN: Who wants to be hired? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50836420",
+        "source": "Hacker News",
+        "summary": "Location: Pakistan (UTC+5 · strong daily US East &amp; UK&#x2F;EU overlap)\nRemote: Yes (Remote worldwide, full-time or contract)\nWilling to relocate: Open to discussion\nTechnologies: AWS (VPC, EC2&#x2F;ASG, ALB, RDS, S3, CloudFront, WAF, Lambda, SQS, DynamoDB, IAM, SSM, Secrets Manager, CloudWatch), Terraform (IaC), GitHub Actions (Branch-Scoped OIDC), Docker, Python, Linux, Trivy, tfsec, Oracle Cloud (OCI)\nGitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;expertnafees-hub\" rel=\"nofollow\">https",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "易用性与流程",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "[P1][Epic] WhatNow: all-class progression, routines and travel",
-        "url": "https://github.com/felipebarbosa4/whatnow/issues/2",
-        "source": "GitHub Issues",
-        "summary": "## Goal\nGive a WoW: Forever player a simple English answer to “What now?”: one direction/current-destination cue and one benefit or action phrase of at most three words, backed by a curated catalog and automatic planning.\n\n## Current scope and status\n**Status: In Progress — scoped M0–M5 candidate integrated and packaged. Authenticated client acceptance and broader product coverage remain open.**\n\nThe owner's latest direction authorizes end-to-end Codex delivery: research, implementation, testing",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -536,17 +523,17 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "EPIC: Define text format (Markdown/HTML/plain) of abstract & description across schedule formats and C3VOC pipeline",
-        "url": "https://github.com/voc/schedule/issues/184",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\nThe the current specs in this repo never defined what markup `abstract` and `description` may contain, so every producer and consumer might interpret differently. \n\nTo document the existing C3VOC decision from a few years back, we added [ADR 0002](https://github.com/voc/schedule/blob/develop/docs/adr/0002-title-subtitle-and-abstract-are-plain-text.md): `title`, `subtitle` and `abstract` are plain text in all formats.  \n\nFor the `description` we decided to switch from HTML to Markdown",
-        "score": 6.0,
+        "title": "Upload file to SFTP using PowerShell",
+        "url": "https://stackoverflow.com/questions/38732025/upload-file-to-sftp-using-powershell",
+        "source": "Stack Overflow",
+        "summary": "<p>We were asked to set up an automated upload from one of our servers to an SFTP site. There will be a file that is exported from a database to a filer every Monday morning and they want the file to be uploaded to SFTP on Tuesday. The current authentication method we are using is username and password (I believe there was an option to have key file as well but username/password option was chosen).</p>\n\n<p>The way I am envisioning this is to have a script sitting on a server that will be trigger",
+        "score": 54.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 4 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -557,19 +544,6 @@
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "feat: image generation within channels",
-        "url": "https://github.com/open-webui/open-webui/issues/35920",
-        "source": "GitHub Issues",
-        "summary": "### Before Submitting\n\n- [x] I searched open and closed issues and discussions for an existing request.\n- [x] I checked whether this already exists on the `dev` branch or latest source.\n- [x] I understand that maintainers want a well-written issue or discussion before any code pull request.\n- [x] This request is not a security vulnerability.\n\n### Problem\n\nImage generation is not supported in channels. This is a defect making channels inferior to single-user chats without a strong underlying rati",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
@@ -588,11 +562,24 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "How to test a power bi report?",
-        "url": "https://stackoverflow.com/questions/75416856/how-to-test-a-power-bi-report",
-        "source": "Stack Overflow",
-        "summary": "<p>Is there any other way I can test a power bi report or any etl things ?</p>\n<p>I am a QA who does automation and quality testing for applications and bi reports. So i mostly use sql queries or sometimes python that almost match the dax to test the power bi reports. I am looking for some good resources to learn from too</p>\n",
-        "score": 2.0,
+        "title": "[KernelStdlibAux_core] Soundness: sys/socket.h and netdb.h recvmsg iovlen bound, accept missing *addrlen, getsockname truncation, recv MSG_TRUNC, getaddrinfo omits EAI_NONAME",
+        "url": "https://github.com/Harvester57/Frama-C-verification/issues/386",
+        "source": "GitHub Issues",
+        "summary": "## Summary\n\nDomain: `KernelStdlibAux_core` (Stage 47, `share/libc` POSIX socket and netdb headers/stubs)\nUpstream commit: `438c6df4c2` (`framac-dropin-src:local`, Frama-C `35.0~~dev`)\nFailure class: Soundness (false assertions proved by Eva and WP on valid POSIX socket/networking calls)\nUpstream tracking status: `upstream-pending` (not yet packaged or filed on GitLab)\n\nFive confirmed live soundness defects in `share/libc/sys/socket.h`, `share/libc/netdb.h`, and `share/libc/netdb.c` allow Frama-C",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "通知: Discord向けURLの角括弧が全角化されリンクが壊れる",
+        "url": "https://github.com/yusuketakuma/hermes-mcs/issues/884",
+        "source": "GitHub Issues",
+        "summary": "## 症状\n\nmain `64c0aa4c966c75f4cb6d54875d186e568a7c712d` で、Discord 向け本文に角括弧を含む有効な URL があると、URL の `[`・`]` が全角の `［`・`］` に置き換えられ、リンクとして利用できなくなります。\n\nv1.4.2 では URL をそのまま残す正規表現が次の形になりました。角括弧を URL の一部として認めないため、IPv6 アドレスや `a[]=1` のような配列クエリを含む URL は「URL」として保護されず、直後の Markdown エスケープで角括弧だけが全角化されます。\n\n```text\nhttps?://[^\\s<>\\[\\]|`\\\\]+\n```\n\n- `adapters/common/text.py:13-18`\n- `mcs/notify/presentation/present_discord.py:10-20`\n\n## 期待\n\nURL 全体は従来どおり文字を変えずに残すこと。少なくとも RFC 上 URL に使える `[`・`]`（IPv6 リテラルやクエリ内の角括弧）を全角化しない",
+        "score": 1.0,
         "tags": [],
         "published": "",
         "category": "其他",
@@ -601,30 +588,42 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "Capture inherits the session model: on a quota-limited model every pass fails as capture_threw and the user is never told",
-        "url": "https://github.com/abogartz/opencode-self-improvement/issues/710",
+        "title": "https:// DSN and TLS options are ignored on the http interface",
+        "url": "https://github.com/ClickHouse/clickhouse-connect/issues/1424",
         "source": "GitHub Issues",
-        "summary": "## Summary\n\nWhen `captureModel` is omitted, capture resolves the session's model and falls back to the host default (`src/runtime/capture.ts:427-430`). Nothing in that path checks whether the model can serve a background call. On a free or quota-limited model every pass fails, the failure is recorded as `capture_threw` — the same bucket as an uncaught crash — and the plugin keeps retrying once per turn forever. The user gets no signal that capture is off, and the session accumulates unmined turn",
+        "summary": "## Summary\n\nSome TLS settings have no effect when the client ends up on the http interface:\n\n* A DSN like `https://host/db` connects over HTTP unless the port is 443 or 8443.\n* `verify`, `ca_cert`, `client_cert`, `client_cert_key` and `tls_mode` are ignored without `secure`. Nothing is logged.\n* `interface=\"http\"` with `secure=True` connects over HTTP to port 8443.\n\nThe TCP interface already logs \"Ignoring arguments with no TCP meaning\" in the same case.\n\n## Evidence\n\n* `clickhouse_connect/drive",
         "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "[Feature]: Use jev to optimize the context handed to the llm",
+        "url": "https://github.com/openclaw/openclaw/issues/218110",
+        "source": "GitHub Issues",
+        "summary": "### Summary\n\nThe proposal is to add a decision model such as jev to the context-assembly step in order to optimize context length. Use jev to judge relevance. Strip out irrelevant conversations and files. The information passed to the large model should not include historical files; instead, leave it with its file-retrieval capability so it can look things up on its own when needed.\n\n### Problem to solve\n\nEvery conversation carries irrelevant context along with it, and when the goal is continuou",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
       }
     ],
     "category_counts": {
-      "可靠性与质量": 5,
-      "价格与付费": 1,
       "集成与兼容": 3,
-      "其他": 2,
-      "隐私与合规": 1
+      "可靠性与质量": 4,
+      "易用性与流程": 1,
+      "其他": 4
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
