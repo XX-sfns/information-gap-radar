@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-11 10:49 CST",
+  "generated_at": "2026-12-12 10:45 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "Investing in San Francisco",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -113,26 +135,26 @@
       "published": "Tue, 08 Dec 2026 05:00:00 GMT"
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "The Open Data Behind Nemotron Models",
@@ -243,28 +265,6 @@
         "AI/科技"
       ],
       "published": "Tue, 08 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 07 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Fri, 04 Dec 2026 15:30:06 GMT"
     }
   ],
   "github_trending": [
@@ -273,215 +273,202 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 495828,
+      "score": 496741,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-11T02:48:50Z"
+      "published": "2026-12-12T02:45:36Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 395986,
+      "score": 396025,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-11T02:37:36Z"
+      "published": "2026-12-12T02:39:11Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 336039,
+      "score": 336475,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-11T02:43:35Z"
+      "published": "2026-12-12T02:42:59Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 320924,
+      "score": 321394,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-11T02:49:26Z"
+      "published": "2026-12-12T02:45:19Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 270304,
+      "score": 270728,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-11T02:48:02Z"
+      "published": "2026-12-12T02:44:43Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 270304,
+      "score": 270728,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-11T02:48:02Z"
+      "published": "2026-12-12T02:44:43Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 219083,
+      "score": 219504,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-11T02:47:41Z"
+      "published": "2026-12-12T02:41:37Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 219083,
+      "score": 219504,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-11T02:47:41Z"
+      "published": "2026-12-12T02:41:37Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213785,
+      "score": 213884,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-11T02:39:55Z"
+      "published": "2026-12-12T02:20:32Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 208582,
+      "score": 209488,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-11T02:48:19Z"
+      "published": "2026-12-12T02:44:36Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189874,
+      "score": 189911,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-11T02:43:41Z"
+      "published": "2026-12-12T02:42:18Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188432,
+      "score": 188462,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-11T02:42:38Z"
+      "published": "2026-12-12T02:04:35Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 125.57,
-      "change_percent": -5.46,
-      "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -5.46%；只作信息展示，不构成投资建议。"
+      "price": 127.53,
+      "change_percent": 1.56,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 +1.56%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1526.67,
-      "change_percent": 0.08,
+      "price": 1542.0,
+      "change_percent": 1.08,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.08%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +1.08%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "[P1][Epic] WhatNow: all-class progression, routines and travel",
-        "url": "https://github.com/felipebarbosa4/whatnow/issues/2",
+        "title": "Analyzers: AA0002 no string == or != (use string.Equals with StringComparison), with code fix",
+        "url": "https://github.com/AnointedAutomation/AnointedAutomation/issues/813",
         "source": "GitHub Issues",
-        "summary": "## Goal\nGive a WoW: Forever player a simple English answer to “What now?”: one direction/current-destination cue and one benefit or action phrase of at most three words, backed by a curated catalog and automatic planning.\n\n## Current scope and status\n**Status: In Progress — scoped M0–M5 candidate integrated and packaged. Authenticated client acceptance and broader product coverage remain open.**\n\nThe owner's latest direction authorizes end-to-end Codex delivery: research, implementation, testing",
-        "score": 17.0,
+        "summary": "Part of #810. Starts after AA0001 is merged.\n\n## Objective\nAdd analyzer `AA0002` (default severity Warning): never compare strings with `==` or `!=`; use `string.Equals(a, b, StringComparison.X)`. Includes a code fix and docs.\n\n## Value\nString `==` hides the comparison rule (ordinal or culture, case). The Claude Bible rule is an explicit `StringComparison` everywhere. A semantic check sees real string operands, not a quote character next to `==` like the regex does.\n\n## Technical Context\nFiles g",
+        "score": 2.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "其他",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
-      },
-      {
-        "title": "[CI Broken] Release Please failed on main (8e70d1d9edcd)",
-        "url": "https://github.com/sakura-del/Multi-agent-collaborative-automation-task-assistant/issues/182",
-        "source": "GitHub Issues",
-        "summary": "检测到 `main` 分支 CI 失败（指纹 `ci-fp:Release Please:8e70d1d9edcd`）\n- Workflow: `Release Please`\n- Commit: `e78cafab169b9530c22bbb87fa539ac1b5d22178`\n- Run URL: https://github.com/sakura-del/Multi-agent-collaborative-automation-task-assistant/actions/runs/48541083464\n\n### 失败日志尾部\n```\n\nRelease Please\tRun googleapis/release-please-action@v4\t2026-12-10T12:00:36.9407841Z ❯ Backfilling file list for commit: ef16290da5f09550864bb22d430db0f597e6c15f\nRelease Please\tRun googleapis/release-please-action@v4\t2026-12",
-        "score": 5.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 0 项"
       },
       {
         "title": "Appium: A new session could not be created",
@@ -523,6 +510,19 @@
         "evidence": "关键词命中 0 项"
       },
       {
+        "title": "[V1.0] 实现 ChatGPT ↔ WorkBuddy 双向通信闭环",
+        "url": "https://github.com/dahailideyu2012/a2a-hub/issues/5",
+        "source": "GitHub Issues",
+        "summary": "## 目标\n\n实现 **ChatGPT ↔ WorkBuddy 双向通信闭环 V1.0**。本 Issue 是本阶段执行任务的 GitHub 唯一跟踪入口。\n\n闭环必须真实运行：ChatGPT 提交任务 → Hub 持久化 → WorkBuddy 主动拉取/领取 → 本地执行 → 进度与结果回传 → ChatGPT 查询结果 → ChatGPT 根据结果提交第二轮任务。\n\n## 一、执行原则与仓库保护\n\n- 先审计当前 `a2a-hub` 仓库、默认分支、现有 API、任务模型、认证、队列、MCP/A2A 能力及测试。\n- **禁止直接修改 `main`**；审计完成后创建独立功能分支，例如 `feature/chatgpt-workbuddy-bridge-v1`。\n- 不覆盖、不删除现有功能，不影响现有部署和生产服务。\n- 优先复用已有实现，不重复造轮子；如果 Agent Communication Hub 已有相关能力，记录复用边界。\n- 本阶段只做通信闭环，不扩展社交、Marketplace、支付等功能。\n- 不得将 Mock、空接口或仅通过单元测试描述为端到端完成。\n\n## ",
+        "score": 992.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 3 项"
+      },
+      {
         "title": "Upload file to SFTP using PowerShell",
         "url": "https://stackoverflow.com/questions/38732025/upload-file-to-sftp-using-powershell",
         "source": "Stack Overflow",
@@ -534,6 +534,19 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Difference between a simple reflex and a model-based reflex agents in AI",
+        "url": "https://stackoverflow.com/questions/43004073/difference-between-a-simple-reflex-and-a-model-based-reflex-agents-in-ai",
+        "source": "Stack Overflow",
+        "summary": "<p>Among the intelligent agent types in AI, there is simple-reflex and model-based-reflex. What is the difference between the two?</p>\n",
+        "score": 6.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -562,68 +575,56 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "[KernelStdlibAux_core] Soundness: sys/socket.h and netdb.h recvmsg iovlen bound, accept missing *addrlen, getsockname truncation, recv MSG_TRUNC, getaddrinfo omits EAI_NONAME",
-        "url": "https://github.com/Harvester57/Frama-C-verification/issues/386",
+        "title": "fix(report): the browser units note names cm2 and cm3",
+        "url": "https://github.com/mrapp-pl/mrfoundry/issues/865",
         "source": "GitHub Issues",
-        "summary": "## Summary\n\nDomain: `KernelStdlibAux_core` (Stage 47, `share/libc` POSIX socket and netdb headers/stubs)\nUpstream commit: `438c6df4c2` (`framac-dropin-src:local`, Frama-C `35.0~~dev`)\nFailure class: Soundness (false assertions proved by Eva and WP on valid POSIX socket/networking calls)\nUpstream tracking status: `upstream-pending` (not yet packaged or filed on GitLab)\n\nFive confirmed live soundness defects in `share/libc/sys/socket.h`, `share/libc/netdb.h`, and `share/libc/netdb.c` allow Frama-C",
-        "score": 1.0,
+        "summary": "**Base branch:** `main` (at b3369dc or newer).\n\n**Files:** `packages/mrf-report/src/mrfoundry/report/html.py` (`_units_note`, ~:705-716), a test in `packages/mrf-report/tests/`, and `docs/report.md` only if it quotes the note.\n\n**Evidence (checked on `main` b3369dc):** `_units_note` gives two texts. The print one says \"Lengths are shown in millimeters, areas in cm2 and volumes in cm3; …\". The browser one says only \"Lengths are shown in millimeters; the exact SI value (meters) is in the `data-si`",
+        "score": 2.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "3D 设计器·1280×720 下 compact 工具轨压在顶栏带上（13 个按钮中 9 个点不到）",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/1176",
+        "source": "GitHub Issues",
+        "summary": "> 已按 摆放大师 2026-12-09（W177）更新：返修已交付；「返修口径」补推荐带展开态的裁定与一条可缓项；「状态」段改为待合并。文末 Attention 原样保留。\n\n做完后：3D 设计器画布高度不足、工具轨进 compact 时（1280×720 复现），13 个按钮全部点得到；点「线框」切线框模式，不再点到顶栏的尺寸徽章。\n> 已按 Chief 2026-12-09 派单（坏点①按 P1 缺陷建单）更新于 2026-12-09（建单后补开工闸两行）\n> 已按「摆放大师 2026-12-09 裁定」更新：返修口径 `.compact` 块 `bottom` 8px→80px（见「返修口径」小节），文末加「状态」\n\nSpec: 规格即本单正文，无母单、无专属 ADR——这是一条独立缺陷，2026-12-08 验收 #1139 时由守卫脚本 `guard-45-660` 暴露。叠层现状的候选来源是 mall-project 提交 `bb250fe`（#925 收工，产品页 `.top-bar` z-index 20→25），【推断】未核，见下文「引入时间」。同族先例 #1067",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
         "urgency": "中",
         "audience": "个人用户",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
       },
       {
-        "title": "通知: Discord向けURLの角括弧が全角化されリンクが壊れる",
-        "url": "https://github.com/yusuketakuma/hermes-mcs/issues/884",
+        "title": "Objects: remove silent null fallbacks from model constructors (fail fast, breaking)",
+        "url": "https://github.com/AnointedAutomation/AnointedAutomation/issues/801",
         "source": "GitHub Issues",
-        "summary": "## 症状\n\nmain `64c0aa4c966c75f4cb6d54875d186e568a7c712d` で、Discord 向け本文に角括弧を含む有効な URL があると、URL の `[`・`]` が全角の `［`・`］` に置き換えられ、リンクとして利用できなくなります。\n\nv1.4.2 では URL をそのまま残す正規表現が次の形になりました。角括弧を URL の一部として認めないため、IPv6 アドレスや `a[]=1` のような配列クエリを含む URL は「URL」として保護されず、直後の Markdown エスケープで角括弧だけが全角化されます。\n\n```text\nhttps?://[^\\s<>\\[\\]|`\\\\]+\n```\n\n- `adapters/common/text.py:13-18`\n- `mcs/notify/presentation/present_discord.py:10-20`\n\n## 期待\n\nURL 全体は従来どおり文字を変えずに残すこと。少なくとも RFC 上 URL に使える `[`・`]`（IPv6 リテラルやクエリ内の角括弧）を全角化しない",
-        "score": 1.0,
+        "summary": "## Objective\nRemove the silent null fallbacks (`?? new X()`, `?? \"\"`) from the public model constructors in `AnointedAutomation.Objects`, so a missing argument fails fast instead of becoming a blank object.\n\n## Value\nOwner rule (Claude Bible \"No fallbacks, fail fast\"): a bill built without a billing address or payment info must fail when it is built, not surface later as blank fields.\n\n## Technical Context (develop, 2026-12-09)\nAll 13 occurrences, paths under `dotnet/AnointedAutomation.Objects/`",
+        "score": 2.0,
         "tags": [],
         "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "https:// DSN and TLS options are ignored on the http interface",
-        "url": "https://github.com/ClickHouse/clickhouse-connect/issues/1424",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\nSome TLS settings have no effect when the client ends up on the http interface:\n\n* A DSN like `https://host/db` connects over HTTP unless the port is 443 or 8443.\n* `verify`, `ca_cert`, `client_cert`, `client_cert_key` and `tls_mode` are ignored without `secure`. Nothing is logged.\n* `interface=\"http\"` with `secure=True` connects over HTTP to port 8443.\n\nThe TCP interface already logs \"Ignoring arguments with no TCP meaning\" in the same case.\n\n## Evidence\n\n* `clickhouse_connect/drive",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "[Feature]: Use jev to optimize the context handed to the llm",
-        "url": "https://github.com/openclaw/openclaw/issues/218110",
-        "source": "GitHub Issues",
-        "summary": "### Summary\n\nThe proposal is to add a decision model such as jev to the context-assembly step in order to optimize context length. Use jev to judge relevance. Strip out irrelevant conversations and files. The information passed to the large model should not include historical files; instead, leave it with its file-retrieval capability so it can look things up on its own when needed.\n\n### Problem to solve\n\nEvery conversation carries irrelevant context along with it, and when the goal is continuou",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
-      "集成与兼容": 3,
-      "可靠性与质量": 4,
+      "其他": 3,
+      "可靠性与质量": 2,
       "易用性与流程": 1,
-      "其他": 4
+      "集成与兼容": 4,
+      "隐私与合规": 2
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
