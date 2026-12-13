@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 10:45 CST",
+  "generated_at": "2026-12-13 09:25 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,168 +273,168 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 496741,
+      "score": 497497,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-12T02:45:36Z"
+      "published": "2026-12-13T01:25:02Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396025,
+      "score": 396076,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-12T02:39:11Z"
+      "published": "2026-12-13T00:38:41Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 336475,
+      "score": 336893,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-12T02:42:59Z"
+      "published": "2026-12-13T01:25:38Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 321394,
+      "score": 321861,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-12T02:45:19Z"
+      "published": "2026-12-13T01:25:21Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 270728,
+      "score": 271143,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-12T02:44:43Z"
+      "published": "2026-12-13T01:25:52Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 270728,
+      "score": 271143,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-12T02:44:43Z"
+      "published": "2026-12-13T01:25:52Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 219504,
+      "score": 219785,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-12T02:41:37Z"
+      "published": "2026-12-13T01:22:33Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 219504,
+      "score": 219785,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-12T02:41:37Z"
+      "published": "2026-12-13T01:22:33Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 213884,
+      "score": 213965,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-12T02:20:32Z"
+      "published": "2026-12-13T01:20:03Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 209488,
+      "score": 210638,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-12T02:44:36Z"
+      "published": "2026-12-13T01:23:46Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 189911,
+      "score": 190000,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-12T02:42:18Z"
+      "published": "2026-12-13T01:23:34Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188462,
+      "score": 188477,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-12T02:04:35Z"
+      "published": "2026-12-13T00:58:56Z"
     }
   ],
   "stocks": [
@@ -458,17 +458,43 @@
   "information_gap": {
     "items": [
       {
-        "title": "Analyzers: AA0002 no string == or != (use string.Equals with StringComparison), with code fix",
-        "url": "https://github.com/AnointedAutomation/AnointedAutomation/issues/813",
+        "title": "[P1][Epic] WhatNow: all-class progression, routines and travel",
+        "url": "https://github.com/felipebarbosa4/whatnow/issues/2",
         "source": "GitHub Issues",
-        "summary": "Part of #810. Starts after AA0001 is merged.\n\n## Objective\nAdd analyzer `AA0002` (default severity Warning): never compare strings with `==` or `!=`; use `string.Equals(a, b, StringComparison.X)`. Includes a code fix and docs.\n\n## Value\nString `==` hides the comparison rule (ordinal or culture, case). The Claude Bible rule is an explicit `StringComparison` everywhere. A semantic check sees real string operands, not a quote character next to `==` like the regex does.\n\n## Technical Context\nFiles g",
-        "score": 2.0,
+        "summary": "## Goal\nGive a WoW: Forever player a simple English answer to “What now?”: one direction/current-destination cue and one benefit or action phrase of at most three words, backed by a curated catalog and automatic planning.\n\n## Current scope and status\n**Status: In Progress — scoped M0–M5 candidate integrated and packaged. Authenticated client acceptance and broader product coverage remain open.**\n\nThe owner's latest direction authorizes end-to-end Codex delivery: research, implementation, testing",
+        "score": 128.0,
         "tags": [],
         "published": "",
-        "category": "其他",
+        "category": "集成与兼容",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 0 项"
+        "evidence": "关键词命中 3 项"
+      },
+      {
+        "title": "[性能] 消除 Rust 后台轮询冗余代理检测与密钥解密、多带单员价格表整表克隆及共享缓存并发击穿",
+        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/547",
+        "source": "GitHub Issues",
+        "summary": "### 问题描述\n\n围绕 Rust 后端后台轮询协程与共享缓存路径（`anomaly_worker.rs`、`strategy_worker.rs`、`copy_poller.rs`、`bcm-binance`）进行静态性能与并发审计（已排除 `#517` 已覆盖的同层 `JoinSet` 阻塞与 `strategy_op_lock` 锁粒度问题），发现 **4 处高频冗余开销与共享缓存并发击穿隐患**，在长期挂机与多标的多带单员场景下会持续浪费 CPU、阻塞池线程与外部 API 额度。\n\n---\n\n### 确凿证据与代码定位\n\n#### 1. `anomaly-derivatives-poller` 45s 周期必穿 12s 缓存，单轮重复 4 次系统代理检测与 3 次密钥解密\n- **位置**：\n  - `src-tauri/crates/bcm-app/src/anomaly_worker.rs:622-690`\n  - `src-tauri/crates/bcm-app/src/commands.rs:1906-1939, 2319-2334`\n- **机制**：\n  1. `",
+        "score": 43.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Isolate each LLM run with a single-repository GitHub App token and automatic renewal",
+        "url": "https://github.com/stSoftwareAU/VibeCoder/issues/5879",
+        "source": "GitHub Issues",
+        "summary": "## Owner direction — 9 December 2026\nUse the existing organisation-wide GitHub App for all fleet repositories. Do not create a GitHub App per repository. Before launching any LLM, issue a short-lived installation token for exactly the target repository and the minimum permissions required by the trusted role. The owner explicitly requires transparent refresh for long-running agents. This is an incremental credential-provisioning fix, not a new GitHub proxy or rewrite of the existing authenticati",
+        "score": 41.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "Appium: A new session could not be created",
@@ -497,37 +523,24 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
-        "url": "https://stackoverflow.com/questions/80009709/how-do-i-enforce-that-an-llm-only-cites-chunk-ids-from-the-retrieved-set-when-t",
-        "source": "Stack Overflow",
-        "summary": "<p>I'm building a RAG app with LangChain. Retrieval returns a list of chunks, each with an ID such as doc_3. The model answers with citations like [doc_3], but sometimes it cites an ID that was never retrieved. I already check every cited ID against the retrieved list in code and reject unknown IDs. That catches invented IDs, but it does not catch a real ID attached to a claim the chunk does not support, and it fails when the model paraphrases instead of quoting.</p>\n<p>What is the recommended w",
-        "score": -5.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "[V1.0] 实现 ChatGPT ↔ WorkBuddy 双向通信闭环",
-        "url": "https://github.com/dahailideyu2012/a2a-hub/issues/5",
-        "source": "GitHub Issues",
-        "summary": "## 目标\n\n实现 **ChatGPT ↔ WorkBuddy 双向通信闭环 V1.0**。本 Issue 是本阶段执行任务的 GitHub 唯一跟踪入口。\n\n闭环必须真实运行：ChatGPT 提交任务 → Hub 持久化 → WorkBuddy 主动拉取/领取 → 本地执行 → 进度与结果回传 → ChatGPT 查询结果 → ChatGPT 根据结果提交第二轮任务。\n\n## 一、执行原则与仓库保护\n\n- 先审计当前 `a2a-hub` 仓库、默认分支、现有 API、任务模型、认证、队列、MCP/A2A 能力及测试。\n- **禁止直接修改 `main`**；审计完成后创建独立功能分支，例如 `feature/chatgpt-workbuddy-bridge-v1`。\n- 不覆盖、不删除现有功能，不影响现有部署和生产服务。\n- 优先复用已有实现，不重复造轮子；如果 Agent Communication Hub 已有相关能力，记录复用边界。\n- 本阶段只做通信闭环，不扩展社交、Marketplace、支付等功能。\n- 不得将 Mock、空接口或仅通过单元测试描述为端到端完成。\n\n## ",
-        "score": 992.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 3 项"
-      },
-      {
         "title": "Upload file to SFTP using PowerShell",
         "url": "https://stackoverflow.com/questions/38732025/upload-file-to-sftp-using-powershell",
         "source": "Stack Overflow",
         "summary": "<p>We were asked to set up an automated upload from one of our servers to an SFTP site. There will be a file that is exported from a database to a filer every Monday morning and they want the file to be uploaded to SFTP on Tuesday. The current authentication method we are using is username and password (I believe there was an option to have key file as well but username/password option was chosen).</p>\n\n<p>The way I am envisioning this is to have a script sitting on a server that will be trigger",
         "score": 54.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Settings › Providers: a part unread in its own shape is never kept, the sign-ins and each Agent's settings draw without waiting on what they do not need, a stopped Engine is said, and the Models screen reads only what it shows",
+        "url": "https://github.com/growthmora/gtmworks/issues/2997",
+        "source": "GitHub Issues",
+        "summary": "This ticket gathers the five open findings of `area:providers` (#2997): four faults in how Settings › Providers and Subscription and models judge and keep a read (from the reviews of #2988 and #3021, and #3020), and the models part's slow first read measured on the pinned image after #3069. Each was checked against `main` at 758d244e5 and still holds. The `models:null` fault is also reported in the `area:agents` findings (#2983) for an Agent's thinking level and Fallback model; the fix here, in ",
+        "score": 6.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
@@ -575,51 +588,39 @@
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "fix(report): the browser units note names cm2 and cm3",
-        "url": "https://github.com/mrapp-pl/mrfoundry/issues/865",
+        "title": "The unreadable-as-empty cause is still live at seven sibling sites the spec does not name",
+        "url": "https://github.com/maj0rpain/orchestrator/issues/5439",
         "source": "GitHub Issues",
-        "summary": "**Base branch:** `main` (at b3369dc or newer).\n\n**Files:** `packages/mrf-report/src/mrfoundry/report/html.py` (`_units_note`, ~:705-716), a test in `packages/mrf-report/tests/`, and `docs/report.md` only if it quotes the note.\n\n**Evidence (checked on `main` b3369dc):** `_units_note` gives two texts. The print one says \"Lengths are shown in millimeters, areas in cm2 and volumes in cm3; …\". The browser one says only \"Lengths are shown in millimeters; the exact SI value (meters) is in the `data-si`",
-        "score": 2.0,
+        "summary": "`scripts/orch_py/orch/docs_lint/agents.py:262` - The cause this change fixes is still live at sibling sites that no Out of Scope bullet names. Each one passes an existence check (`os.path.isfile` or `files_present`) and then reads through a reader that treats an unreadable file as empty (`skill_description`, `step_section`, `file_lines`, `read_raw(path) or \"\"`). So a file that is gone or unreadable after the check gets a false content finding: the lens description \"does not name orch-flow\", an a",
+        "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "3D 设计器·1280×720 下 compact 工具轨压在顶栏带上（13 个按钮中 9 个点不到）",
-        "url": "https://github.com/wzbzy/guoji-issues/issues/1176",
-        "source": "GitHub Issues",
-        "summary": "> 已按 摆放大师 2026-12-09（W177）更新：返修已交付；「返修口径」补推荐带展开态的裁定与一条可缓项；「状态」段改为待合并。文末 Attention 原样保留。\n\n做完后：3D 设计器画布高度不足、工具轨进 compact 时（1280×720 复现），13 个按钮全部点得到；点「线框」切线框模式，不再点到顶栏的尺寸徽章。\n> 已按 Chief 2026-12-09 派单（坏点①按 P1 缺陷建单）更新于 2026-12-09（建单后补开工闸两行）\n> 已按「摆放大师 2026-12-09 裁定」更新：返修口径 `.compact` 块 `bottom` 8px→80px（见「返修口径」小节），文末加「状态」\n\nSpec: 规格即本单正文，无母单、无专属 ADR——这是一条独立缺陷，2026-12-08 验收 #1139 时由守卫脚本 `guard-45-660` 暴露。叠层现状的候选来源是 mall-project 提交 `bb250fe`（#925 收工，产品页 `.top-bar` z-index 20→25），【推断】未核，见下文「引入时间」。同族先例 #1067",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
+        "category": "其他",
+        "urgency": "低",
         "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 0 项"
       },
       {
-        "title": "Objects: remove silent null fallbacks from model constructors (fail fast, breaking)",
-        "url": "https://github.com/AnointedAutomation/AnointedAutomation/issues/801",
+        "title": "FailureCollector subtask failed task=AutoCollectWulingBlightedJadeleaf1Start",
+        "url": "https://github.com/MaaEnd/MaaEnd/issues/7882",
         "source": "GitHub Issues",
-        "summary": "## Objective\nRemove the silent null fallbacks (`?? new X()`, `?? \"\"`) from the public model constructors in `AnointedAutomation.Objects`, so a missing argument fails fast instead of becoming a blank object.\n\n## Value\nOwner rule (Claude Bible \"No fallbacks, fail fast\"): a bill built without a billing address or payment info must fail when it is built, not surface later as blank fields.\n\n## Technical Context (develop, 2026-12-09)\nAll 13 occurrences, paths under `dotnet/AnointedAutomation.Objects/`",
-        "score": 2.0,
+        "summary": "### 客户端类型\n\nMXU（Windows / macOS / Linux）\n\n### 问题描述及复现步骤\n\n2026-12-12T20:08:20-05:00 ERR github.com/MaaXYZ/MaaEnd/agent/go-service/common/failurecollector/action.go:60 > FailureCollector subtask failed task=AutoCollectWulingBlightedJadeleaf1Start\n导入滑索后运行自动采集就会跳出这个 不确定是不是哪出错了还是这是正常的\n\n### 日志文件\n\n[MaaEnd-logs-v3.6.0-beta.1-20261212-201109-part001.zip](https://github.com/user-attachments/files/36273035/MaaEnd-logs-v3.6.0-beta.1-20261212-201109-part001.zip)\n[MaaEnd-logs-v3.6.0-beta.1-20261212-201109-part",
+        "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "category": "其他",
+        "urgency": "低",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 0 项"
       }
     ],
     "category_counts": {
-      "其他": 3,
+      "集成与兼容": 4,
+      "价格与付费": 1,
+      "隐私与合规": 1,
       "可靠性与质量": 2,
       "易用性与流程": 1,
-      "集成与兼容": 4,
-      "隐私与合规": 2
+      "其他": 3
     },
     "next_actions": [
       "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
