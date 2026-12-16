@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-16 12:30 CST",
+  "generated_at": "2026-12-17 03:35 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI News",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI News",
+      "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -14,10 +36,10 @@
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -28,7 +50,7 @@
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "OpenAI News",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -39,7 +61,7 @@
       "title": "How Meesho lets AI clear low-risk pull requests",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "source": "OpenAI News",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -50,7 +72,7 @@
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI News",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -61,7 +83,7 @@
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "source": "OpenAI News",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -72,7 +94,7 @@
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
       "source": "OpenAI News",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -83,7 +105,7 @@
       "title": "Is insurance the answer?",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "source": "OpenAI News",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -94,18 +116,7 @@
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI News",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -116,7 +127,7 @@
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI News",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -124,15 +135,26 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+      "published": "Wed, 16 Dec 2026 12:20:44 GMT"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -243,28 +265,6 @@
         "AI/科技"
       ],
       "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
     }
   ],
   "github_trending": [
@@ -273,280 +273,241 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 500780,
+      "score": 501650,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-16T04:30:01Z"
+      "published": "2026-12-16T19:35:38Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396268,
+      "score": 396309,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-16T04:28:53Z"
+      "published": "2026-12-16T19:23:35Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 338648,
+      "score": 339135,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-16T04:30:11Z"
+      "published": "2026-12-16T19:34:23Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 323574,
+      "score": 323877,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-16T04:28:20Z"
+      "published": "2026-12-16T19:33:07Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 273120,
+      "score": 273489,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-16T04:29:53Z"
+      "published": "2026-12-16T19:35:30Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 273120,
+      "score": 273489,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-16T04:29:53Z"
+      "published": "2026-12-16T19:35:30Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 220807,
+      "score": 221054,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-16T04:27:29Z"
+      "published": "2026-12-16T19:35:22Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 220807,
+      "score": 221054,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-16T04:27:29Z"
-    },
-    {
-      "title": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "source": "GitHub",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 214274,
-      "tags": [
-        "AI/Agent",
-        "ai",
-        "apis",
-        "automation"
-      ],
-      "published": "2026-12-16T04:17:21Z"
+      "published": "2026-12-16T19:35:22Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 214061,
+      "score": 214585,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-16T04:23:36Z"
+      "published": "2026-12-16T19:29:24Z"
+    },
+    {
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "score": 214352,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "apis",
+        "automation"
+      ],
+      "published": "2026-12-16T19:34:56Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 190319,
+      "score": 190390,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-16T04:17:51Z"
+      "published": "2026-12-16T19:22:39Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188533,
+      "score": 188543,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-16T04:15:50Z"
+      "published": "2026-12-16T18:49:54Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 123.62,
-      "change_percent": -3.07,
-      "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -3.07%；只作信息展示，不构成投资建议。"
+      "price": 122.41,
+      "change_percent": 2.68,
+      "signal": "关注",
+      "rationale": "近一交易日涨跌 +2.68%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1508.98,
-      "change_percent": -1.05,
+      "price": 1525.0,
+      "change_percent": -0.96,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 -1.05%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -0.96%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "[体验] 补全算仓与策略风控核心参数人话解释，统一跨页面术语叫法与周期格式",
-        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/570",
+        "title": "【ERP·自动炸单】转人工单三方状态不一致致监控隐身（JDL26110057）",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/1325",
         "source": "GitHub Issues",
-        "summary": "### 问题描述\n\n从首次接触合约跟单与量化策略的新手视角审视界面文案、术语解释与跨页一致性，发现 **3 组容易误导新用户资金判断或增加理解负担的体验缺陷**：\n\n1. **等比算仓器核心参数缺人话解释，且「0 监控」时入口反被隐藏**：\n   - `src/features/futures/FuturesWorkspaceView.tsx:1626-1627` 的「止损幅度假设」没有任何 `HelpTip`，而 `src/features/futures/copySizing.ts:466` 的计算公式为 `stopLossRisk = suggestedNotional * (slPct / 100)`（即**标的价格波动幅度**，而非本金亏损百分比）。新手极易在 10x 杠杆下把“止损 2%”误以为“最多亏本金 2%”，实际本金会亏 20%；\n   - `FuturesWorkspaceView.tsx:1482, 1498, 1667, 1698, 1709` 同一窄栏出现 `全仓`（硬编码徽章）、`面板 Nx / 动态`、`全账户动态杠杆`、`本币等效杠杆`、`实开 Nx`",
-        "score": 94.0,
-        "tags": [],
-        "published": "",
-        "category": "需求缺口",
-        "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "[架构] 修复第 6 套策略动态选币与 OKX 跨所费率门禁闭环漏洞（连接池抖动/地区拦截退化/单接口连坐/静默扩池与状态膨胀）",
-        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/599",
-        "source": "GitHub Issues",
-        "summary": "### 问题背景\n\n近期合入的第 6 套「裸K结构 · 流动性扫损」策略（`LiquiditySweepStructure`）、全市场 300+ 动态选币雷达与 Binance/OKX 跨所费率共振门禁存在多处前后端与网络层断层，实际运行中会导致连接池频繁重建、地区封锁静默退化、单接口报错连坐整条风控以及无界状态膨胀。\n\n### 确凿代码证据\n\n1. **`AI_HTTP_POOL` 连接池在每次信号触发时抖动重建（TLS Keepalive 失效）**：\n   - `src-tauri/crates/bcm-strategy/src/ai_filter.rs:11` 共用全局单槽 `AI_HTTP_POOL: SharedProxyHttpClient`。\n   - `fetch_okx_swap_funding_rate_pct`（`ai_filter.rs:81-83`）传入 `Duration::from_secs(3)`（3000ms），紧接着 `evaluate_with_ai_full_context_with_proxy`（`ai_filter.rs:327-332`）",
-        "score": 60.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "Add prompt caching support for Mistral gateway endpoints",
-        "url": "https://github.com/mlflow/mlflow/issues/25630",
-        "source": "GitHub Issues",
-        "summary": "<!-- issue-warning -->\n> [!WARNING]\n> Before submitting a PR, please make sure that:\n> - A maintainer has triaged this issue and applied the `ready` label\n> - This issue has no assignee\n> - No duplicate PR exists\n>\n> PRs not meeting these requirements may be automatically closed.\n\n### Willingness to contribute\n\nYes. I can contribute this feature independently.\n\n### Proposal Summary\n\n1. Add `prompt_caching` boolean field to the gateway endpoint proto, entity, DB model, and store layer\n2. Add an A",
-        "score": 4.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "[FR] Congure HTTP Server Probe Parameters",
-        "url": "https://github.com/mlflow/mlflow/issues/24474",
-        "source": "GitHub Issues",
-        "summary": "<!-- issue-warning -->\n> [!WARNING]\n> Before submitting a PR, please make sure that:\n> - A maintainer has triaged this issue and applied the `ready` label\n> - This issue has no assignee\n> - No duplicate PR exists\n>\n> PRs not meeting these requirements may be automatically closed.\n\n### Willingness to contribute\n\nYes. I can contribute this feature independently.\n\n### Proposal Summary\n\nPresently hardcoded HTTP calls with a 3 second timeout and 0 retries should be configurable. This should either:\n\n",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "We call upon Congress to protect open source and open-weight A.I.",
-        "url": "https://news.ycombinator.com/item?id=50914529",
-        "source": "Hacker News",
-        "summary": "Even if there is, the frontier AI companies should not trusted with the capability. The same intelligence diffused in the open can defend against the frontier companies that insist on racing ahead with &quot;RSI&quot;. We cannot let the frontier AI companies&#x27; half-assed cybersecurity and &quot;safety&quot;&#x2F;&quot;alignment&quot; practices be the only thing separating us from disaster. The only disaster is the frontier companies themselves. They probably shouldn&#x27;t be building models",
-        "score": 0.0,
+        "summary": "> 来源：2026-12-14 用户排查（本地 127.0.0.1:3308 / guojierp 真库）\n\n## 现象\n\n`JDL26110057` 订单列表显示「拆单中(SPLITTING)」，但**监控失败清单里查不到它**（隐身）：\n\n- `erp_auto_nesting_order_sync`：`split_status=SPLITTING`，\n  `fail_reason=[需人工处理][missing_material]筑木 BOM 缺少基础物料…`，`update_time=2026-12-07 17:05:34`\n- `erp_order_status_task`：`failedStage=SPLIT_FAILED`，`update_time=2026-12-07 09:44:35`（旧）\n- `getRecentFailures` 修复前 53 行：含 `10065/10096/10100`，**不含 10057**\n\n```\n订单/台账: SPLITTING + [需人工处理][missing_material]   （17:05）\n        │\n    ",
+        "score": 11.0,
         "tags": [],
         "published": "",
         "category": "隐私与合规",
         "urgency": "高",
         "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
-        "title": "OpenPilot 1.0",
-        "url": "https://news.ycombinator.com/item?id=50913621",
-        "source": "Hacker News",
-        "summary": "Hey, I maintain a fork of openpilot optimised for the Mazda platform (but supports any other car too) I have two longitudinal methods for Mazda, one is a more tested method of disabling the radar via UDS  .the other method is more 1337 and lets you utilise the stock radar in longitudinal (radar AEB stays operational also). It keeps the PCM in a race condition where it cannot see the radar frames.\nThis method works on other platforms like Honda, Kia etc. \nMVL from the Honda community developed th",
-        "score": 0.0,
+        "title": "[CLI] Ephemeral flow:run swallows child process stderr on startup or compile crash",
+        "url": "https://github.com/genkit-ai/genkit/issues/7466",
+        "source": "GitHub Issues",
+        "summary": "### Summary\n\nWhen running `genkit flow:run <flow> '<input>' -- <cmd>` (or starting a runtime via MCP `start_runtime`) and the child runtime command fails to compile or crashes on import/startup (e.g., syntax error in TS/Python/Go/Dart or missing dependency), the CLI only prints:\n\n```text\nFailed to start manager Error: app process exited with code 1\n```\n\n*(Note: once #7674 merges, `runWithManager` surfaces startup failures via the `Command exited with an Error:` / `process.exitCode = 1` path inst",
+        "score": 2.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
+        "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       },
       {
-        "title": "feat(daemon,mcp): add QuickJS Code Mode for scripted agent control of Mako",
-        "url": "https://github.com/ironpark/mako/issues/231",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\nAdd a **Code Mode** capability to Mako's built-in agent MCP server so agents can inspect and control Mako programmatically via short JavaScript scripts executed in Mako's existing `qngg` (QuickJS-in-Wasm) runtime — similar to Cloudflare's Code Mode / Claude Code's programmatic tool calling.\n\n## Problem / Motivation\n\nThe built-in `mako` MCP server currently registers **22+ discrete tools** per session (`list_agents`, `list_agent_profiles`, `spawn_agent`, `send_message`, `read_messages",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://news.ycombinator.com/item?id=50924607",
+        "source": "Hacker News",
+        "summary": "-2 Do the 97% of businesses out there on the internet have access to these frontier AI cyber models and Mythos to defend themselves? Most of them cannot afford this access either. The new reality is that these attacks are <i>never going to stop</i> and the costs of defense with these cyber models will be too expensive for them even with access. My point is exactly true in this situation [0] where this company &quot;AllState&quot; is attacked on a constant basis and another one [1] suspected an a",
         "score": 0.0,
         "tags": [],
         "published": "",
         "category": "价格与付费",
         "urgency": "高",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "SpaceOps MEAI tools: tighten JSON schema for distance enum and flat-array shape contracts",
+        "url": "https://github.com/khurram-uworx/Nivara/issues/1932",
+        "source": "GitHub Issues",
+        "summary": "## Context\n\nPR #1929 (closing #1902) exposes four `SpaceOps` operations as MEAI `AIFunction` tools via `AIFunctionFactory.Create` in `samples/Nivara.Samples/SpaceOpsAIFunctions.cs`. The generated JSON schema currently only shows parameter CLR types:\n\n- `distance` is a plain `string` with default `\"cosine\"`; the parser accepts canonical values `cosine`, `dotProduct`, `squaredEuclidean` (case-insensitive after trim) plus aliases `dot`, `dot_product`, and `squared_euclidean`. The schema does not ad",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -562,19 +523,6 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "[安全] 修复 AI 过滤降级旁路静默丢弃 0-Token 减半风控，及带单详情辅助接口失败连坐主视图",
-        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/632",
-        "source": "GitHub Issues",
-        "summary": "### 问题描述\n\n针对近期策略风控闭环与带单详情子接口链路进行交叉核查（已核对 `#599`、`#575`，无重复），发现 **2 处局部降级与容错契约失效隐患**：\n\n---\n\n### 确凿代码证据\n\n#### 1. `ai_filter.rs` 在开启 AI 过滤后的全部 6 条降级放行路径上均静默丢弃了 0-Token `ReduceHalf` 减半风控\n- **代码定位**：\n  - `src-tauri/crates/bcm-strategy/src/ai_filter.rs:287-429`（`evaluate_with_ai_full_context_with_proxy`）\n  - `src-tauri/crates/bcm-app/src/strategy_worker.rs:1722-1779`\n- **机制与复现**：\n  1. 第 `287` 行先由衍生品微观结构计算确定性风控 `crowding_guard = micro.and_then(|m| evaluate_crowding_guard(signal.action, m))`。\n  2. 第 `28",
-        "score": 92.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
         "title": "Upload file to SFTP using PowerShell",
         "url": "https://stackoverflow.com/questions/38732025/upload-file-to-sftp-using-powershell",
         "source": "Stack Overflow",
@@ -585,6 +533,19 @@
         "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "【ERP·自动优化】失败批次未回填订单阶段：OPTIMIZING 存量卡单（JDL26110101/10104）＋缺对账兜底",
+        "url": "https://github.com/wzbzy/guoji-issues/issues/1324",
+        "source": "GitHub Issues",
+        "summary": "> 来源：2026-12-14 用户排查全屋家具卡单（本地 127.0.0.1:3308 / guojierp 真库）\n\n## 现象\n\n`JDL26110101 / JDL26110104` 订单列表长期显示「优化中(OPTIMIZING)」，但批次与生产单早已失败：\n\n- `erp_production_batch`：`26110013 / 26110014` → `status = OPTIMIZE_POST_PROCESS_FAILED`（2026-11-28）\n- `erp_production_order`：对应单 `scheduling_status = OPTIMIZE_POST_PROCESS_FAILED`\n- `mall_order.production_stage = OPTIMIZING`（卡 16 天，未变）\n- `erp_order_status_task` 已有 FAILED 行（`failedStage=OPTIMIZING_TIMEOUT`，2026-12-04 超时侦测落下，监控卡可见）\n\n## 根因\n\n1. 阶段同步修复已在 2026-12-03 ",
+        "score": 6.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "个人用户",
         "evidence": "关键词命中 1 项"
       },
       {
@@ -612,20 +573,58 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
+        "url": "https://stackoverflow.com/questions/79390210/does-ollama-guarantee-cross-platform-determinism-with-identical-quantization-se",
+        "source": "Stack Overflow",
+        "summary": "<p>I’m working on a project that requires fully deterministic outputs across different machines using Ollama. I’ve ensured the following parameters are identical:</p>\n<p>Model quantization (e.g., llama2:7b-q4_0).</p>\n<p>Seed and temperature=0.</p>\n<p>Ollama version (e.g., v0.1.25).</p>\n<p>However, the hardware/software environments differ in:</p>\n<p>GPU drivers (e.g., NVIDIA 535 vs. 545).</p>\n<p>CPU architecture (e.g., Intel x86 vs. AMD).</p>\n<p>OS (e.g., Windows vs. Linux).\nQuestion:</p>\n<p>The",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "How can i change node version for a systemctl service",
+        "url": "https://stackoverflow.com/questions/70892786/how-can-i-change-node-version-for-a-systemctl-service",
+        "source": "Stack Overflow",
+        "summary": "<p>I've created a systectl service to run a node application, but application uses discordJs (npm package) which only works with node v16.* and above (i guess).</p>\n<p>Now problem is, this service is using node v10.21.0 &amp; that's why my application is crashing as soon it starts!</p>\n<p>I can't find a way to change node version for this service.</p>\n<hr />\n<p>node version of system is <strong>v16.13.1</strong></p>\n<p>animeland.service config:</p>\n<pre><code>[Unit]\nDescription=bot for animeland",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "[v1.0.3 Toolchain Standardization] Migrate Pinned Rust Toolchain from 1.99.1 to Current Stable 1.100.1 (#10749)",
+        "url": "https://github.com/alphaonedev/ai-memory-mcp/issues/10757",
+        "source": "GitHub Issues",
+        "summary": "## Executive Summary\n\nFull-spectrum engineering specification, blast-radius inventory, risk register, execution runbook, and verification gate for standardizing **`ai-memory-mcp`** on **Rust `1.100.1`** ([official release notes](https://releases.rs/docs/1.100.1/), released November 27, 2026) — moving the project's pinned development, CI, container, and release toolchain from **`1.99.1` → `1.100.1`**, in coordination with the `#10749` `v1.0.x` refactoring epic (and following the `#8473` two-tier ",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 3 项"
       }
     ],
     "category_counts": {
-      "需求缺口": 1,
-      "集成与兼容": 5,
       "隐私与合规": 2,
+      "可靠性与质量": 3,
       "价格与付费": 1,
-      "其他": 2,
-      "可靠性与质量": 1
+      "集成与兼容": 4,
+      "其他": 2
     },
     "next_actions": [
-      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
