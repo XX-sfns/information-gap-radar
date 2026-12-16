@@ -1,0 +1,632 @@
+{
+  "generated_at": "2026-12-16 12:30 CST",
+  "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
+  "ai_news": [
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI News",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI News",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI News",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI News",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI News",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 18:00:53 GMT"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 15:05:52 GMT"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 09:18:08 GMT"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "source": "GitHub",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "score": 500780,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai",
+        "android"
+      ],
+      "published": "2026-12-16T04:30:01Z"
+    },
+    {
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "source": "GitHub",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "score": 396268,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "assistant",
+        "crustacean"
+      ],
+      "published": "2026-12-16T04:28:53Z"
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "score": 338648,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "brainstorming",
+        "coding"
+      ],
+      "published": "2026-12-16T04:30:11Z"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "GitHub",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "score": 323574,
+      "tags": [
+        "AI/Agent",
+        "ai-agents",
+        "anthropic",
+        "claude"
+      ],
+      "published": "2026-12-16T04:28:20Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 273120,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2026-12-16T04:29:53Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 273120,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2026-12-16T04:29:53Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 220807,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-12-16T04:27:29Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 220807,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-12-16T04:27:29Z"
+    },
+    {
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "score": 214274,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "apis",
+        "automation"
+      ],
+      "published": "2026-12-16T04:17:21Z"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "score": 214061,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai-agents",
+        "claude"
+      ],
+      "published": "2026-12-16T04:23:36Z"
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "source": "GitHub",
+      "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "score": 190319,
+      "tags": [
+        "AI/Agent",
+        "deepseek",
+        "gemma",
+        "glm"
+      ],
+      "published": "2026-12-16T04:17:51Z"
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "source": "GitHub",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "score": 188533,
+      "tags": [
+        "AI/Agent",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents"
+      ],
+      "published": "2026-12-16T04:15:50Z"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 123.62,
+      "change_percent": -3.07,
+      "signal": "谨慎",
+      "rationale": "近一交易日涨跌 -3.07%；只作信息展示，不构成投资建议。"
+    },
+    {
+      "symbol": "600519.SS",
+      "name": "贵州茅台",
+      "price": 1508.98,
+      "change_percent": -1.05,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 -1.05%；只作信息展示，不构成投资建议。"
+    }
+  ],
+  "information_gap": {
+    "items": [
+      {
+        "title": "[体验] 补全算仓与策略风控核心参数人话解释，统一跨页面术语叫法与周期格式",
+        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/570",
+        "source": "GitHub Issues",
+        "summary": "### 问题描述\n\n从首次接触合约跟单与量化策略的新手视角审视界面文案、术语解释与跨页一致性，发现 **3 组容易误导新用户资金判断或增加理解负担的体验缺陷**：\n\n1. **等比算仓器核心参数缺人话解释，且「0 监控」时入口反被隐藏**：\n   - `src/features/futures/FuturesWorkspaceView.tsx:1626-1627` 的「止损幅度假设」没有任何 `HelpTip`，而 `src/features/futures/copySizing.ts:466` 的计算公式为 `stopLossRisk = suggestedNotional * (slPct / 100)`（即**标的价格波动幅度**，而非本金亏损百分比）。新手极易在 10x 杠杆下把“止损 2%”误以为“最多亏本金 2%”，实际本金会亏 20%；\n   - `FuturesWorkspaceView.tsx:1482, 1498, 1667, 1698, 1709` 同一窄栏出现 `全仓`（硬编码徽章）、`面板 Nx / 动态`、`全账户动态杠杆`、`本币等效杠杆`、`实开 Nx`",
+        "score": 94.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "[架构] 修复第 6 套策略动态选币与 OKX 跨所费率门禁闭环漏洞（连接池抖动/地区拦截退化/单接口连坐/静默扩池与状态膨胀）",
+        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/599",
+        "source": "GitHub Issues",
+        "summary": "### 问题背景\n\n近期合入的第 6 套「裸K结构 · 流动性扫损」策略（`LiquiditySweepStructure`）、全市场 300+ 动态选币雷达与 Binance/OKX 跨所费率共振门禁存在多处前后端与网络层断层，实际运行中会导致连接池频繁重建、地区封锁静默退化、单接口报错连坐整条风控以及无界状态膨胀。\n\n### 确凿代码证据\n\n1. **`AI_HTTP_POOL` 连接池在每次信号触发时抖动重建（TLS Keepalive 失效）**：\n   - `src-tauri/crates/bcm-strategy/src/ai_filter.rs:11` 共用全局单槽 `AI_HTTP_POOL: SharedProxyHttpClient`。\n   - `fetch_okx_swap_funding_rate_pct`（`ai_filter.rs:81-83`）传入 `Duration::from_secs(3)`（3000ms），紧接着 `evaluate_with_ai_full_context_with_proxy`（`ai_filter.rs:327-332`）",
+        "score": 60.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Add prompt caching support for Mistral gateway endpoints",
+        "url": "https://github.com/mlflow/mlflow/issues/25630",
+        "source": "GitHub Issues",
+        "summary": "<!-- issue-warning -->\n> [!WARNING]\n> Before submitting a PR, please make sure that:\n> - A maintainer has triaged this issue and applied the `ready` label\n> - This issue has no assignee\n> - No duplicate PR exists\n>\n> PRs not meeting these requirements may be automatically closed.\n\n### Willingness to contribute\n\nYes. I can contribute this feature independently.\n\n### Proposal Summary\n\n1. Add `prompt_caching` boolean field to the gateway endpoint proto, entity, DB model, and store layer\n2. Add an A",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "[FR] Congure HTTP Server Probe Parameters",
+        "url": "https://github.com/mlflow/mlflow/issues/24474",
+        "source": "GitHub Issues",
+        "summary": "<!-- issue-warning -->\n> [!WARNING]\n> Before submitting a PR, please make sure that:\n> - A maintainer has triaged this issue and applied the `ready` label\n> - This issue has no assignee\n> - No duplicate PR exists\n>\n> PRs not meeting these requirements may be automatically closed.\n\n### Willingness to contribute\n\nYes. I can contribute this feature independently.\n\n### Proposal Summary\n\nPresently hardcoded HTTP calls with a 3 second timeout and 0 retries should be configurable. This should either:\n\n",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://news.ycombinator.com/item?id=50914529",
+        "source": "Hacker News",
+        "summary": "Even if there is, the frontier AI companies should not trusted with the capability. The same intelligence diffused in the open can defend against the frontier companies that insist on racing ahead with &quot;RSI&quot;. We cannot let the frontier AI companies&#x27; half-assed cybersecurity and &quot;safety&quot;&#x2F;&quot;alignment&quot; practices be the only thing separating us from disaster. The only disaster is the frontier companies themselves. They probably shouldn&#x27;t be building models",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "OpenPilot 1.0",
+        "url": "https://news.ycombinator.com/item?id=50913621",
+        "source": "Hacker News",
+        "summary": "Hey, I maintain a fork of openpilot optimised for the Mazda platform (but supports any other car too) I have two longitudinal methods for Mazda, one is a more tested method of disabling the radar via UDS  .the other method is more 1337 and lets you utilise the stock radar in longitudinal (radar AEB stays operational also). It keeps the PCM in a race condition where it cannot see the radar frames.\nThis method works on other platforms like Honda, Kia etc. \nMVL from the Honda community developed th",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "feat(daemon,mcp): add QuickJS Code Mode for scripted agent control of Mako",
+        "url": "https://github.com/ironpark/mako/issues/231",
+        "source": "GitHub Issues",
+        "summary": "## Summary\n\nAdd a **Code Mode** capability to Mako's built-in agent MCP server so agents can inspect and control Mako programmatically via short JavaScript scripts executed in Mako's existing `qngg` (QuickJS-in-Wasm) runtime — similar to Cloudflare's Code Mode / Claude Code's programmatic tool calling.\n\n## Problem / Motivation\n\nThe built-in `mako` MCP server currently registers **22+ discrete tools** per session (`list_agents`, `list_agent_profiles`, `spawn_agent`, `send_message`, `read_messages",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
+        "url": "https://stackoverflow.com/questions/80009709/how-do-i-enforce-that-an-llm-only-cites-chunk-ids-from-the-retrieved-set-when-t",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm building a RAG app with LangChain. Retrieval returns a list of chunks, each with an ID such as doc_3. The model answers with citations like [doc_3], but sometimes it cites an ID that was never retrieved. I already check every cited ID against the retrieved list in code and reject unknown IDs. That catches invented IDs, but it does not catch a real ID attached to a claim the chunk does not support, and it fails when the model paraphrases instead of quoting.</p>\n<p>What is the recommended w",
+        "score": -5.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "[安全] 修复 AI 过滤降级旁路静默丢弃 0-Token 减半风控，及带单详情辅助接口失败连坐主视图",
+        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/632",
+        "source": "GitHub Issues",
+        "summary": "### 问题描述\n\n针对近期策略风控闭环与带单详情子接口链路进行交叉核查（已核对 `#599`、`#575`，无重复），发现 **2 处局部降级与容错契约失效隐患**：\n\n---\n\n### 确凿代码证据\n\n#### 1. `ai_filter.rs` 在开启 AI 过滤后的全部 6 条降级放行路径上均静默丢弃了 0-Token `ReduceHalf` 减半风控\n- **代码定位**：\n  - `src-tauri/crates/bcm-strategy/src/ai_filter.rs:287-429`（`evaluate_with_ai_full_context_with_proxy`）\n  - `src-tauri/crates/bcm-app/src/strategy_worker.rs:1722-1779`\n- **机制与复现**：\n  1. 第 `287` 行先由衍生品微观结构计算确定性风控 `crowding_guard = micro.and_then(|m| evaluate_crowding_guard(signal.action, m))`。\n  2. 第 `28",
+        "score": 92.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Upload file to SFTP using PowerShell",
+        "url": "https://stackoverflow.com/questions/38732025/upload-file-to-sftp-using-powershell",
+        "source": "Stack Overflow",
+        "summary": "<p>We were asked to set up an automated upload from one of our servers to an SFTP site. There will be a file that is exported from a database to a filer every Monday morning and they want the file to be uploaded to SFTP on Tuesday. The current authentication method we are using is username and password (I believe there was an option to have key file as well but username/password option was chosen).</p>\n\n<p>The way I am envisioning this is to have a script sitting on a server that will be trigger",
+        "score": 54.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Difference between a simple reflex and a model-based reflex agents in AI",
+        "url": "https://stackoverflow.com/questions/43004073/difference-between-a-simple-reflex-and-a-model-based-reflex-agents-in-ai",
+        "source": "Stack Overflow",
+        "summary": "<p>Among the intelligent agent types in AI, there is simple-reflex and model-based-reflex. What is the difference between the two?</p>\n",
+        "score": 6.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "BFloat16 is not supported on MPS (macOS)",
+        "url": "https://stackoverflow.com/questions/77359161/bfloat16-is-not-supported-on-mps-macos",
+        "source": "Stack Overflow",
+        "summary": "<p>I accessed a Llama-based model on Huggingface named: &quot;LeoLM/leo-hessianai-7b-chat&quot;.\nI downloaded the model on my Mac with the device set as 'MPS'. The download worked, however when I want to test the model I get following error:</p>\n<pre><code>TypeError: BFloat16 is not supported on MPS\n</code></pre>\n<p>Above I see the hint:</p>\n<pre><code>FP4 quantization state not initialized. Please call .cuda() or .to(device) on the LinearFP4 layer first.\n</code></pre>\n<p>Here is my code:</p>\n<p",
+        "score": 5.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      }
+    ],
+    "category_counts": {
+      "需求缺口": 1,
+      "集成与兼容": 5,
+      "隐私与合规": 2,
+      "价格与付费": 1,
+      "其他": 2,
+      "可靠性与质量": 1
+    },
+    "next_actions": [
+      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+    ],
+    "llm_status": "规则分类（LLM 未启用）"
+  }
+}

@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-15 14:56 CST",
+  "generated_at": "2026-12-16 12:30 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI News",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI News",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -47,10 +91,10 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI News",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -69,10 +113,10 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI News",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -91,59 +135,59 @@
       "published": "Fri, 11 Dec 2026 19:00:00 GMT"
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI News",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
       "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Mon, 14 Dec 2026 21:49:44 GMT"
+      "published": "Tue, 15 Dec 2026 18:00:53 GMT"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -166,17 +210,6 @@
         "AI/科技"
       ],
       "published": "Fri, 11 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 19:15:09 GMT"
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -232,39 +265,6 @@
         "AI/科技"
       ],
       "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 09 Dec 2026 19:14:53 GMT"
-    },
-    {
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Wed, 09 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 08 Dec 2026 00:00:00 GMT"
     }
   ],
   "github_trending": [
@@ -273,168 +273,168 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 499822,
+      "score": 500780,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-15T06:56:46Z"
+      "published": "2026-12-16T04:30:01Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396190,
+      "score": 396268,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-15T06:56:05Z"
+      "published": "2026-12-16T04:28:53Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 337998,
+      "score": 338648,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-15T06:55:35Z"
+      "published": "2026-12-16T04:30:11Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 323029,
+      "score": 323574,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-15T06:56:44Z"
+      "published": "2026-12-16T04:28:20Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 272447,
+      "score": 273120,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-15T06:53:49Z"
+      "published": "2026-12-16T04:29:53Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 272447,
+      "score": 273120,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-15T06:53:49Z"
+      "published": "2026-12-16T04:29:53Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 220493,
+      "score": 220807,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-15T06:56:11Z"
+      "published": "2026-12-16T04:27:29Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 220493,
+      "score": 220807,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-15T06:56:11Z"
+      "published": "2026-12-16T04:27:29Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 214185,
+      "score": 214274,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-15T06:52:53Z"
+      "published": "2026-12-16T04:17:21Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 213359,
+      "score": 214061,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-15T06:56:46Z"
+      "published": "2026-12-16T04:23:36Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 190193,
+      "score": 190319,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-15T06:50:44Z"
+      "published": "2026-12-16T04:17:51Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188511,
+      "score": 188533,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-15T06:55:29Z"
+      "published": "2026-12-16T04:15:50Z"
     }
   ],
   "stocks": [
@@ -449,10 +449,10 @@
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1525.99,
-      "change_percent": -0.9,
+      "price": 1508.98,
+      "change_percent": -1.05,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 -0.90%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -1.05%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
@@ -462,13 +462,91 @@
         "url": "https://github.com/Aw999Lab/bcm-terminal/issues/570",
         "source": "GitHub Issues",
         "summary": "### 问题描述\n\n从首次接触合约跟单与量化策略的新手视角审视界面文案、术语解释与跨页一致性，发现 **3 组容易误导新用户资金判断或增加理解负担的体验缺陷**：\n\n1. **等比算仓器核心参数缺人话解释，且「0 监控」时入口反被隐藏**：\n   - `src/features/futures/FuturesWorkspaceView.tsx:1626-1627` 的「止损幅度假设」没有任何 `HelpTip`，而 `src/features/futures/copySizing.ts:466` 的计算公式为 `stopLossRisk = suggestedNotional * (slPct / 100)`（即**标的价格波动幅度**，而非本金亏损百分比）。新手极易在 10x 杠杆下把“止损 2%”误以为“最多亏本金 2%”，实际本金会亏 20%；\n   - `FuturesWorkspaceView.tsx:1482, 1498, 1667, 1698, 1709` 同一窄栏出现 `全仓`（硬编码徽章）、`面板 Nx / 动态`、`全账户动态杠杆`、`本币等效杠杆`、`实开 Nx`",
-        "score": 85.0,
+        "score": 94.0,
         "tags": [],
         "published": "",
         "category": "需求缺口",
         "urgency": "高",
         "audience": "个人用户",
         "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "[架构] 修复第 6 套策略动态选币与 OKX 跨所费率门禁闭环漏洞（连接池抖动/地区拦截退化/单接口连坐/静默扩池与状态膨胀）",
+        "url": "https://github.com/Aw999Lab/bcm-terminal/issues/599",
+        "source": "GitHub Issues",
+        "summary": "### 问题背景\n\n近期合入的第 6 套「裸K结构 · 流动性扫损」策略（`LiquiditySweepStructure`）、全市场 300+ 动态选币雷达与 Binance/OKX 跨所费率共振门禁存在多处前后端与网络层断层，实际运行中会导致连接池频繁重建、地区封锁静默退化、单接口报错连坐整条风控以及无界状态膨胀。\n\n### 确凿代码证据\n\n1. **`AI_HTTP_POOL` 连接池在每次信号触发时抖动重建（TLS Keepalive 失效）**：\n   - `src-tauri/crates/bcm-strategy/src/ai_filter.rs:11` 共用全局单槽 `AI_HTTP_POOL: SharedProxyHttpClient`。\n   - `fetch_okx_swap_funding_rate_pct`（`ai_filter.rs:81-83`）传入 `Duration::from_secs(3)`（3000ms），紧接着 `evaluate_with_ai_full_context_with_proxy`（`ai_filter.rs:327-332`）",
+        "score": 60.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Add prompt caching support for Mistral gateway endpoints",
+        "url": "https://github.com/mlflow/mlflow/issues/25630",
+        "source": "GitHub Issues",
+        "summary": "<!-- issue-warning -->\n> [!WARNING]\n> Before submitting a PR, please make sure that:\n> - A maintainer has triaged this issue and applied the `ready` label\n> - This issue has no assignee\n> - No duplicate PR exists\n>\n> PRs not meeting these requirements may be automatically closed.\n\n### Willingness to contribute\n\nYes. I can contribute this feature independently.\n\n### Proposal Summary\n\n1. Add `prompt_caching` boolean field to the gateway endpoint proto, entity, DB model, and store layer\n2. Add an A",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "[FR] Congure HTTP Server Probe Parameters",
+        "url": "https://github.com/mlflow/mlflow/issues/24474",
+        "source": "GitHub Issues",
+        "summary": "<!-- issue-warning -->\n> [!WARNING]\n> Before submitting a PR, please make sure that:\n> - A maintainer has triaged this issue and applied the `ready` label\n> - This issue has no assignee\n> - No duplicate PR exists\n>\n> PRs not meeting these requirements may be automatically closed.\n\n### Willingness to contribute\n\nYes. I can contribute this feature independently.\n\n### Proposal Summary\n\nPresently hardcoded HTTP calls with a 3 second timeout and 0 retries should be configurable. This should either:\n\n",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://news.ycombinator.com/item?id=50914529",
+        "source": "Hacker News",
+        "summary": "Even if there is, the frontier AI companies should not trusted with the capability. The same intelligence diffused in the open can defend against the frontier companies that insist on racing ahead with &quot;RSI&quot;. We cannot let the frontier AI companies&#x27; half-assed cybersecurity and &quot;safety&quot;&#x2F;&quot;alignment&quot; practices be the only thing separating us from disaster. The only disaster is the frontier companies themselves. They probably shouldn&#x27;t be building models",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "OpenPilot 1.0",
+        "url": "https://news.ycombinator.com/item?id=50913621",
+        "source": "Hacker News",
+        "summary": "Hey, I maintain a fork of openpilot optimised for the Mazda platform (but supports any other car too) I have two longitudinal methods for Mazda, one is a more tested method of disabling the radar via UDS  .the other method is more 1337 and lets you utilise the stock radar in longitudinal (radar AEB stays operational also). It keeps the PCM in a race condition where it cannot see the radar frames.\nThis method works on other platforms like Honda, Kia etc. \nMVL from the Honda community developed th",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "feat(daemon,mcp): add QuickJS Code Mode for scripted agent control of Mako",
+        "url": "https://github.com/ironpark/mako/issues/231",
+        "source": "GitHub Issues",
+        "summary": "## Summary\n\nAdd a **Code Mode** capability to Mako's built-in agent MCP server so agents can inspect and control Mako programmatically via short JavaScript scripts executed in Mako's existing `qngg` (QuickJS-in-Wasm) runtime — similar to Cloudflare's Code Mode / Claude Code's programmatic tool calling.\n\n## Problem / Motivation\n\nThe built-in `mako` MCP server currently registers **22+ discrete tools** per session (`list_agents`, `list_agent_profiles`, `spawn_agent`, `send_message`, `read_messages",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -488,7 +566,7 @@
         "url": "https://github.com/Aw999Lab/bcm-terminal/issues/632",
         "source": "GitHub Issues",
         "summary": "### 问题描述\n\n针对近期策略风控闭环与带单详情子接口链路进行交叉核查（已核对 `#599`、`#575`，无重复），发现 **2 处局部降级与容错契约失效隐患**：\n\n---\n\n### 确凿代码证据\n\n#### 1. `ai_filter.rs` 在开启 AI 过滤后的全部 6 条降级放行路径上均静默丢弃了 0-Token `ReduceHalf` 减半风控\n- **代码定位**：\n  - `src-tauri/crates/bcm-strategy/src/ai_filter.rs:287-429`（`evaluate_with_ai_full_context_with_proxy`）\n  - `src-tauri/crates/bcm-app/src/strategy_worker.rs:1722-1779`\n- **机制与复现**：\n  1. 第 `287` 行先由衍生品微观结构计算确定性风控 `crowding_guard = micro.and_then(|m| evaluate_crowding_guard(signal.action, m))`。\n  2. 第 `28",
-        "score": 83.0,
+        "score": 92.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
@@ -505,19 +583,6 @@
         "tags": [],
         "published": "",
         "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[reviews] Примените лимиты политики техлида к файлам и PR на входе пайплайна",
-        "url": "https://github.com/larchanka-training/dmc-268-api-t6/issues/314",
-        "source": "GitHub Issues",
-        "summary": "## Background\n\nРоль спринта 4: Инженер 3 (Backend — Incremental Engine & Semantic Caching), предохранители входного пайплайна. Лектор: лимиты — это и ответ на PR, сделанный, чтобы положить сервис (бинарные и «безразмерные» изменения); пропускать можно отдельные файлы или всё ревью PR. Уже есть в main и не переделывается: файл больше 1 MiB и патч больше 20 000 строк или 1 MiB — `too_large` (`app/modules/reviews/application/vcs_diff.py:29-31`, :230, :259); бинарник по NUL или magic-префиксу — `bin",
-        "score": 6.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
@@ -547,83 +612,19 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
-        "url": "https://stackoverflow.com/questions/79390210/does-ollama-guarantee-cross-platform-determinism-with-identical-quantization-se",
-        "source": "Stack Overflow",
-        "summary": "<p>I’m working on a project that requires fully deterministic outputs across different machines using Ollama. I’ve ensured the following parameters are identical:</p>\n<p>Model quantization (e.g., llama2:7b-q4_0).</p>\n<p>Seed and temperature=0.</p>\n<p>Ollama version (e.g., v0.1.25).</p>\n<p>However, the hardware/software environments differ in:</p>\n<p>GPU drivers (e.g., NVIDIA 535 vs. 545).</p>\n<p>CPU architecture (e.g., Intel x86 vs. AMD).</p>\n<p>OS (e.g., Windows vs. Linux).\nQuestion:</p>\n<p>The",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "How can i change node version for a systemctl service",
-        "url": "https://stackoverflow.com/questions/70892786/how-can-i-change-node-version-for-a-systemctl-service",
-        "source": "Stack Overflow",
-        "summary": "<p>I've created a systectl service to run a node application, but application uses discordJs (npm package) which only works with node v16.* and above (i guess).</p>\n<p>Now problem is, this service is using node v10.21.0 &amp; that's why my application is crashing as soon it starts!</p>\n<p>I can't find a way to change node version for this service.</p>\n<hr />\n<p>node version of system is <strong>v16.13.1</strong></p>\n<p>animeland.service config:</p>\n<pre><code>[Unit]\nDescription=bot for animeland",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "host: gate the webhook connector on the write scope when it lands (ADR-0187 D4a)",
-        "url": "https://github.com/restact/restactd/issues/1851",
-        "source": "GitHub Issues",
-        "summary": "### Problem\n\nADR-0187 D4a and the Connectors draft refuse a typed connector call through another principal's connector in a scoped tree. The host implements that gate for `llm` only, because it has no `webhook` typed connector. When `webhook-connector` is built, its send path must call the same owner gate (`TreeWriteScope::admits_owner` in `host/src/llm.rs`'s pattern) before anything is sent, or a scoped tree can send the caller's data through a stranger's webhook.\n\n### Proposed change\n\nWhen the",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[BMG] test_after_aot_cpu_runtime_error: AssertionError unexpectedly None (pass on PVC)",
-        "url": "https://github.com/intel/torch-xpu-ops/issues/5821",
-        "source": "GitHub Issues",
-        "summary": "# [BMG] test_after_aot_cpu_runtime_error: AssertionError unexpectedly None (pass on PVC)\n\n## Summary\n\nXPU unit-test failure on BMG (passes on PVC). Source: 2026WW42 BMG-vs-PVC gap report.\n\n## Branch\n\nhttps://github.com/daisyden/pytorch/tree/daisyden/any_gate\n\n## Representative error\n\n```\nAssertionError: unexpectedly None\n```\n\n## Affected tests\n\n- `inductor/test_minifier_isolate.py::MinifierIsolateTests::test_after_aot_cpu_runtime_error`\n\n## Agent details\n\n> This issue draft was generated by an A",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "IANA Considerations: complete the media type and registry requests",
-        "url": "https://github.com/restact/restact/issues/9",
-        "source": "GitHub Issues",
-        "summary": "@cognitivegears, could you look at this when you have time? It collects the IANA work both drafts still need before either can be submitted.\n\nThe drafts ask IANA for a media type and several registries, but the requests aren't complete yet:\n\n- [ ] #6: add the RFC 6838 registration template for `application/vnd.restact.ui+json` to the Presentation Verbs draft's IANA Considerations. A vendor-tree registration needs the full template (type/subtype, parameters, encoding, security, interoperability, ",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
       "需求缺口": 1,
+      "集成与兼容": 5,
+      "隐私与合规": 2,
+      "价格与付费": 1,
       "其他": 2,
-      "集成与兼容": 3,
-      "可靠性与质量": 4,
-      "隐私与合规": 2
+      "可靠性与质量": 1
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
       "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
