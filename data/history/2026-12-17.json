@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-17 03:35 CST",
+  "generated_at": "2026-12-17 23:58 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -25,10 +36,10 @@
       "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
-      "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+      "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -36,10 +47,10 @@
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI News",
-      "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+      "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -113,10 +124,10 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI News",
-      "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
+      "summary": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
       "score": 0.0,
       "tags": [
         "AI/科技"
@@ -124,15 +135,15 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI News",
-      "summary": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "summary": "",
       "score": 0.0,
       "tags": [
         "AI/科技"
       ],
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "Hugging Face Memo Series",
@@ -254,17 +265,6 @@
         "AI/科技"
       ],
       "published": "Thu, 10 Dec 2026 09:18:08 GMT"
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
     }
   ],
   "github_trending": [
@@ -273,241 +273,215 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 501650,
+      "score": 502606,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-16T19:35:38Z"
+      "published": "2026-12-17T15:58:02Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396309,
+      "score": 396351,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-16T19:23:35Z"
+      "published": "2026-12-17T15:55:50Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 339135,
+      "score": 339578,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-16T19:34:23Z"
+      "published": "2026-12-17T15:53:33Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 323877,
+      "score": 324219,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-16T19:33:07Z"
+      "published": "2026-12-17T15:57:53Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 273489,
+      "score": 273820,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-16T19:35:30Z"
+      "published": "2026-12-17T15:55:00Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 273489,
+      "score": 273820,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-16T19:35:30Z"
+      "published": "2026-12-17T15:55:00Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 221054,
+      "score": 221302,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-16T19:35:22Z"
+      "published": "2026-12-17T15:55:45Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 221054,
+      "score": 221302,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-16T19:35:22Z"
+      "published": "2026-12-17T15:55:45Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 214585,
+      "score": 215205,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-16T19:29:24Z"
+      "published": "2026-12-17T15:56:23Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 214352,
+      "score": 214444,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-16T19:34:56Z"
+      "published": "2026-12-17T15:57:28Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 190390,
+      "score": 190488,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-16T19:22:39Z"
+      "published": "2026-12-17T15:58:12Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188543,
+      "score": 188569,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-16T18:49:54Z"
+      "published": "2026-12-17T15:51:18Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 122.41,
-      "change_percent": 2.68,
+      "price": 134.03,
+      "change_percent": 8.72,
       "signal": "关注",
-      "rationale": "近一交易日涨跌 +2.68%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +8.72%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1525.0,
-      "change_percent": -0.96,
+      "price": 1512.0,
+      "change_percent": -0.13,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 -0.96%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -0.13%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "【ERP·自动炸单】转人工单三方状态不一致致监控隐身（JDL26110057）",
-        "url": "https://github.com/wzbzy/guoji-issues/issues/1325",
+        "title": "[P0][ICS-AFFILIATE-001] 15-day commercial vertical slice & Jan 2 readiness",
+        "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51",
         "source": "GitHub Issues",
-        "summary": "> 来源：2026-12-14 用户排查（本地 127.0.0.1:3308 / guojierp 真库）\n\n## 现象\n\n`JDL26110057` 订单列表显示「拆单中(SPLITTING)」，但**监控失败清单里查不到它**（隐身）：\n\n- `erp_auto_nesting_order_sync`：`split_status=SPLITTING`，\n  `fail_reason=[需人工处理][missing_material]筑木 BOM 缺少基础物料…`，`update_time=2026-12-07 17:05:34`\n- `erp_order_status_task`：`failedStage=SPLIT_FAILED`，`update_time=2026-12-07 09:44:35`（旧）\n- `getRecentFailures` 修复前 53 行：含 `10065/10096/10100`，**不含 10057**\n\n```\n订单/台账: SPLITTING + [需人工处理][missing_material]   （17:05）\n        │\n    ",
-        "score": 11.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "[CLI] Ephemeral flow:run swallows child process stderr on startup or compile crash",
-        "url": "https://github.com/genkit-ai/genkit/issues/7466",
-        "source": "GitHub Issues",
-        "summary": "### Summary\n\nWhen running `genkit flow:run <flow> '<input>' -- <cmd>` (or starting a runtime via MCP `start_runtime`) and the child runtime command fails to compile or crashes on import/startup (e.g., syntax error in TS/Python/Go/Dart or missing dependency), the CLI only prints:\n\n```text\nFailed to start manager Error: app process exited with code 1\n```\n\n*(Note: once #7674 merges, `runWithManager` surfaces startup failures via the `Command exited with an Error:` / `process.exitCode = 1` path inst",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "Dynamic Weird Machine Programming",
-        "url": "https://news.ycombinator.com/item?id=50924607",
-        "source": "Hacker News",
-        "summary": "-2 Do the 97% of businesses out there on the internet have access to these frontier AI cyber models and Mythos to defend themselves? Most of them cannot afford this access either. The new reality is that these attacks are <i>never going to stop</i> and the costs of defense with these cyber models will be too expensive for them even with access. My point is exactly true in this situation [0] where this company &quot;AllState&quot; is attacked on a constant basis and another one [1] suspected an a",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "价格与付费",
-        "urgency": "高",
-        "audience": "团队/企业",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "SpaceOps MEAI tools: tighten JSON schema for distance enum and flat-array shape contracts",
-        "url": "https://github.com/khurram-uworx/Nivara/issues/1932",
-        "source": "GitHub Issues",
-        "summary": "## Context\n\nPR #1929 (closing #1902) exposes four `SpaceOps` operations as MEAI `AIFunction` tools via `AIFunctionFactory.Create` in `samples/Nivara.Samples/SpaceOpsAIFunctions.cs`. The generated JSON schema currently only shows parameter CLR types:\n\n- `distance` is a plain `string` with default `\"cosine\"`; the parser accepts canonical values `cosine`, `dotProduct`, `squaredEuclidean` (case-insensitive after trim) plus aliases `dot`, `dot_product`, and `squared_euclidean`. The schema does not ad",
-        "score": 0.0,
+        "summary": "# CURRENT EXECUTION CONTROL — 2026-12-17 BRT (Day 2 of 15) — owner review UI in CI\n\n**This section supersedes earlier execution-control summaries below.** Canonical delivery remains ICS-AFFILIATE-001. Execution window: 2026-12-16 through 2026-12-30. Operational readiness target: 2027-01-02. Incremental budget: R$ 0.\n\n## Mainline and merged evidence workflow\n- PR #168 merged as `dcf7d6928dffa4d12d59a5b1d208f618c5b5c6b9`.\n- PR #169 merged as `df342df88ec8f8e632008c88e675de29531dc424`; all 6 exact-",
+        "score": 194.0,
         "tags": [],
         "published": "",
         "category": "集成与兼容",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 5 项"
+      },
+      {
+        "title": "Bifrost Groups: language model on the group, overridden by the user's own setup",
+        "url": "https://github.com/businesscentralal/bc-origo-bifrost-language-models/issues/207",
+        "source": "GitHub Issues",
+        "summary": "## Gunnar's decision (17.12.2026, in chat, relayed by the Architect)\n\"For Bifrost Groups, please add the language code support and the user setup language code will overwrite as in other group behaviours.\"\n\nThe Architect reads \"language code\" as **Language Model Code**: it is the only such field on Bifrost User Setup, and `Group Resolver ori` in Foundation already has public procedures meant for this fallback.\n\n## Goal\nA language model can be set once on a Bifrost Group. A code on the user's own",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How do I enforce that an LLM only cites chunk IDs from the retrieved set, when the IDs come back as free text?",
@@ -523,6 +497,19 @@
         "evidence": "关键词命中 0 项"
       },
       {
+        "title": "Coordination Merge Ledger (CML)",
+        "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
+        "source": "GitHub Issues",
+        "summary": "This issue coordinates concurrent work on Nexus TatarusGate. \n\nRead it before claiming a workstream, pushing to a shared branch, or merging a pull request.\n\nSeveral agents are reviewing, updating, and merging open pull requests simultaneously (Claude Code, Codex, Cursor, Antigravity, Muse, Perplexity), at the maintainer's request.\n\nThis issue is the shared coordination ledger, so two agents don't resolve the same conflict twice, merge a superseded pull request, or ship a defect a review already ",
+        "score": 1802.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
         "title": "Upload file to SFTP using PowerShell",
         "url": "https://stackoverflow.com/questions/38732025/upload-file-to-sftp-using-powershell",
         "source": "Stack Overflow",
@@ -533,19 +520,6 @@
         "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "【ERP·自动优化】失败批次未回填订单阶段：OPTIMIZING 存量卡单（JDL26110101/10104）＋缺对账兜底",
-        "url": "https://github.com/wzbzy/guoji-issues/issues/1324",
-        "source": "GitHub Issues",
-        "summary": "> 来源：2026-12-14 用户排查全屋家具卡单（本地 127.0.0.1:3308 / guojierp 真库）\n\n## 现象\n\n`JDL26110101 / JDL26110104` 订单列表长期显示「优化中(OPTIMIZING)」，但批次与生产单早已失败：\n\n- `erp_production_batch`：`26110013 / 26110014` → `status = OPTIMIZE_POST_PROCESS_FAILED`（2026-11-28）\n- `erp_production_order`：对应单 `scheduling_status = OPTIMIZE_POST_PROCESS_FAILED`\n- `mall_order.production_stage = OPTIMIZING`（卡 16 天，未变）\n- `erp_order_status_task` 已有 FAILED 行（`failedStage=OPTIMIZING_TIMEOUT`，2026-12-04 超时侦测落下，监控卡可见）\n\n## 根因\n\n1. 阶段同步修复已在 2026-12-03 ",
-        "score": 6.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "个人用户",
         "evidence": "关键词命中 1 项"
       },
       {
@@ -575,6 +549,32 @@
         "evidence": "关键词命中 1 项"
       },
       {
+        "title": "[Bug] Dictaphone recording stops playing after the initial phrase (German)",
+        "url": "https://github.com/nayo186/TheNewNightmareClassicReborn/issues/7",
+        "source": "GitHub Issues",
+        "summary": "Operating system: Windows 10\nGame language: German\nLocation: Alan Morton's bedroom\nItem: Dictaphone\n\n## Description\n\nWhen picking up the Dictaphone in Alan Morton's bedroom and pressing Play, the recording only plays its initial phrase and then goes silent.\n\nThe only audible part is Edenshaw saying:\n\n\"O Goul'ai. Hypor. Harnis. Korna\"\n\nAfter that, the recording stops producing sound, even though it should continue playing.\n\n## Steps to reproduce\n1. Start the game with the German language installe",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "release gate at v3.9.6: three release tests red on master (module size, runtime analyzer test, TDD backfill)",
+        "url": "https://github.com/arrrrny/zorphy/issues/1173",
+        "source": "GitHub Issues",
+        "summary": "The release gate run for `v3.9.6` (on master) failed three `test/release/` tests, so `scripts/publish.sh 3.9.6` aborted before publishing. The packages were then published manually (3.9.6 is live on pub.dev) so downstream consumers are unblocked, but master is base-red for the gate:\n\n- `test/release/module_size_test.dart`: every module of the nine monoliths is <= 350 LOC\n- `test/release/mutation_scope_guard_test.dart`: fast mutation scope (issue #392) `dart test test/runtime/` exits non-zero\n  -",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
         "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
         "url": "https://stackoverflow.com/questions/79390210/does-ollama-guarantee-cross-platform-determinism-with-identical-quantization-se",
         "source": "Stack Overflow",
@@ -601,30 +601,29 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[v1.0.3 Toolchain Standardization] Migrate Pinned Rust Toolchain from 1.99.1 to Current Stable 1.100.1 (#10749)",
-        "url": "https://github.com/alphaonedev/ai-memory-mcp/issues/10757",
-        "source": "GitHub Issues",
-        "summary": "## Executive Summary\n\nFull-spectrum engineering specification, blast-radius inventory, risk register, execution runbook, and verification gate for standardizing **`ai-memory-mcp`** on **Rust `1.100.1`** ([official release notes](https://releases.rs/docs/1.100.1/), released November 27, 2026) — moving the project's pinned development, CI, container, and release toolchain from **`1.99.1` → `1.100.1`**, in coordination with the `#10749` `v1.0.x` refactoring epic (and following the `#8473` two-tier ",
+        "title": "Input validation error: &#39;1.57&#39; is not of type &#39;number&#39; from langchain_mcp_adapter",
+        "url": "https://stackoverflow.com/questions/79935672/input-validation-error-1-57-is-not-of-type-number-from-langchain-mcp-adapte",
+        "source": "Stack Overflow",
+        "summary": "<p>I am getting the following error:</p>\n<pre><code>An error occurred: Input validation error: '1.57' is not of type 'number'\n</code></pre>\n<p>From what I understand, this happens before the MCP server is called: LangChain’s MCP adapter is validating the tool call arguments against the JSON Schema and the model is emitting <code>&quot;1.57&quot;</code> as a string instead of <code>1.57</code> as a number, so the validation fails.</p>\n<p>Is that understanding correct? And what’s the recommended w",
         "score": 2.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "evidence": "关键词命中 2 项"
       }
     ],
     "category_counts": {
-      "隐私与合规": 2,
-      "可靠性与质量": 3,
-      "价格与付费": 1,
-      "集成与兼容": 4,
-      "其他": 2
+      "集成与兼容": 3,
+      "可靠性与质量": 5,
+      "其他": 2,
+      "需求缺口": 2
     },
     "next_actions": [
-      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
