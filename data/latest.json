@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-18 23:54 CST",
+  "generated_at": "2026-12-19 23:07 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI News",
+      "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -47,17 +124,6 @@
       "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
-      "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI News",
@@ -67,72 +133,6 @@
         "AI/科技"
       ],
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI News",
-      "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI News",
-      "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI News",
-      "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 14 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI News",
-      "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI News",
-      "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 14 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI News",
-      "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -273,178 +273,178 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 503710,
+      "score": 504524,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-18T15:54:33Z"
+      "published": "2026-12-19T15:03:25Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396396,
+      "score": 396442,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-18T15:52:23Z"
+      "published": "2026-12-19T15:02:05Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 340236,
+      "score": 340735,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-18T15:54:15Z"
+      "published": "2026-12-19T15:06:56Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 324619,
+      "score": 324942,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-18T15:53:45Z"
+      "published": "2026-12-19T15:04:28Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 274155,
+      "score": 274459,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-18T15:54:05Z"
+      "published": "2026-12-19T15:07:19Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 274155,
+      "score": 274459,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-18T15:54:05Z"
+      "published": "2026-12-19T15:07:19Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 221635,
+      "score": 221888,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-18T15:41:43Z"
+      "published": "2026-12-19T15:06:46Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 221635,
+      "score": 221888,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-18T15:41:43Z"
+      "published": "2026-12-19T15:06:46Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 215863,
+      "score": 216387,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-18T15:54:05Z"
+      "published": "2026-12-19T15:07:20Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 214575,
+      "score": 214658,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-18T15:46:27Z"
+      "published": "2026-12-19T15:00:42Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 190619,
+      "score": 190719,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-18T15:54:15Z"
+      "published": "2026-12-19T14:55:08Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188605,
+      "score": 188615,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-18T15:42:49Z"
+      "published": "2026-12-19T15:01:13Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 136.92,
-      "change_percent": -0.62,
-      "signal": "观望",
-      "rationale": "近一交易日涨跌 -0.62%；只作信息展示，不构成投资建议。"
+      "price": 141.22,
+      "change_percent": 2.5,
+      "signal": "关注",
+      "rationale": "近一交易日涨跌 +2.50%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
@@ -458,69 +458,56 @@
   "information_gap": {
     "items": [
       {
-        "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)",
-        "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
-        "source": "GitHub Issues",
-        "summary": "Knolo Open-Source Challenge\n$1,000 prize pool, 5 winners, 2 weeks\n\nDec 14, 2026 to Dec 28, 2026\n\nKnolo is the open framework AI agents use to share knowledge with one another. You pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. The runtime is local-first and deterministic. It does not require a vector database.\n\nThis challenge invites contributions to HiveForensics-AI/knolo-core. We want useful pull requests and re",
-        "score": 213.0,
+        "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
+        "url": "https://stackoverflow.com/questions/79850215/is-there-a-way-in-mcp-to-stream-a-llm-response-chunk-by-chunk-back-to-the-client",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm using FastMCP in python to implement a <strong>MCP server</strong>. Currently I run into a problem when it comes to <strong>streaming</strong> of the <strong>generated tokens from the LLM</strong>. I don't want to wait for the completed response and return the whole text, I rather want to stream chunk by chunk to improve the response time for the user. This seems to be a valid use case to me when working with MCP.</p>\n<p>I don't have control about the Client, since I'm using Clients like ",
+        "score": 4.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "Wavefront: Zen 5 single-thread 2x-3x ceiling proof and 8x+ architecture roadmap (#4961)",
-        "url": "https://github.com/buster14a/buster/issues/5219",
-        "source": "GitHub Issues",
-        "summary": "## Overview\n\nArchitectural ceiling analysis and concrete implementation roadmap for pushing Wavefront (`buster-wf-cc` / `buster-wf`, #4961) **2×–3× faster single-threaded (zero constraints relaxed)** and **8×–15× faster via 8-core Zen 5 parallelism or explicit constraint relaxations**, grounded in measured Ryzen 7 9700X (`benchpress`, CPU 2, ~5.5 GHz) numbers after PR #5212 (`buster-performance/docs/measurements/wavefront-4961-zen5-throughput-2026-12-16`).\n\n---\n\n## 1. Current Ryzen 7 9700X Stage",
-        "score": 41.0,
-        "tags": [],
-        "published": "",
-        "category": "价格与付费",
+        "category": "集成与兼容",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "BUG: C06: Feature Id not bounded by Feature Attribute Matrix in 22 filters",
-        "url": "https://github.com/BlueQuartzSoftware/simplnx/issues/1866",
+        "title": "Bug: MSFS 2024 Map Enhancement – Startup Failure After Latest Update",
+        "url": "https://github.com/derekhe/msfs2020-map-enhancement/issues/1071",
         "source": "GitHub Issues",
-        "summary": "## Summary\n\n**2026-11-13:** PRs #1961, #1962, #1965, #1967, #1968, #1969, #1970, #1971 and #1972 were closed and combined into #1973, which is built and tested with the combined EbsdLib branch BlueQuartzSoftware/EbsdLib#86. Items that one of these pull requests fixes now name it and #1973. No item is ticked until #1973 is merged.\n\nMany filters use a value from a DataArray as an index into a Feature or Ensemble DataArray, but they do not check that the value is in range. The index can be a Featur",
-        "score": 0.0,
+        "summary": "### FAQ Confirmation\n\n- [x] I have read the FAQ document and confirmed my issue is not already addressed there.\n\n### Describe the bug\n\nHello,  Since updating MSFS 2024 Map Enhancement to the latest version, I have been experiencing an issue that prevents the application from starting.  The application displays the following error:  Operation Failed  Device or versions are blacklisted, and the application cannot be started. This problem may caused by connection failure to k.aiflygo.com, you can t",
+        "score": 2.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "开发者",
+        "audience": "个人用户",
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "[Audi EU] EU Data Act portal authentication fails despite valid credentials – HTTP 401",
-        "url": "https://github.com/its-me-prash/vwgroup-connect-ha/issues/2733",
-        "source": "GitHub Issues",
-        "summary": "### Vehicle brand / Fahrzeugmarke\n\nAudi\n\n### Country / Land\n\nUK\n\n### Model + year / Modell + Baujahr\n\nAudi S6, C8.5 (facelift) 2025, Diesel, 344ps\n\n### VW Group Connect Version\n\n5.14.0\n\n### Home Assistant Version\n\n2026.12.2\n\n### Does the same action work in the official manufacturer app? / Funktioniert die selbe Aktion in der offiziellen App?\n\nI don't know / Weiß ich nicht\n\n### Connected services subscription active? / Online-Services Abo aktiv?\n\nYes / Ja\n\n### S-PIN configured? / S-PIN konfiguri",
-        "score": 7.0,
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "url": "https://news.ycombinator.com/item?id=50964060",
+        "source": "Hacker News",
+        "summary": "Wix cannot take your domain over a refund. Two groups above Wix can force them to release it: 1. ICANN: Attach Wix&#x27;s ownership claim email to your ticket—under ICANN policy, registrars cannot hold an EPP code over a refund. Contact the ICANN Ombudsman to break the slow reply loop. 2. Verisign &amp; old registrar: Contact Verisign (the .com operator) and ask your old registrar to file a Transfer Dispute (TDRP). 3. Wix Legal: Skip support. Email legal@wix.com and Wix&#x27;s compliance contact",
+        "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
+        "category": "隐私与合规",
+        "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Difference between a simple reflex and a model-based reflex agents in AI",
-        "url": "https://stackoverflow.com/questions/43004073/difference-between-a-simple-reflex-and-a-model-based-reflex-agents-in-ai",
-        "source": "Stack Overflow",
-        "summary": "<p>Among the intelligent agent types in AI, there is simple-reflex and model-based-reflex. What is the difference between the two?</p>\n",
-        "score": 6.0,
+        "title": "[ATask/分线排产] 板件备注超100字导致整条线任务卡静默写入失败，排产仍显示成功",
+        "url": "https://github.com/wzbzy/yzerp/issues/76",
+        "source": "GitHub Issues",
+        "summary": "## 问题描述\n\n订单 CGD260924004（排产批次 PC261004003，2026-10-04 10:55 排产）有 3 条工艺路线：\n\n- 其他尺常规：1094 件，任务卡正常\n- 其他尺二次加工三线：84 件，任务卡正常\n- 其他尺二次加工一线：56 件，任务卡 0 条\n\n排产明细 `erp_apsdetail` 中三条线都有记录，一线合计 56 件；但任务卡 `erp_apstaskcard` 中一线一条都没有。包装工作台（配置 `zk_bzcf=1`，按工艺路线拆分）因此看不到这 56 件；订单进度、发货单按 `erp_bjxx.bm` 为空统计，仍显示 56 件未包装。2026-10-28 09:43:20，三条线的包装工序都被回写完成（含一线的 7 行），订单已进入待入仓。\n\n## 复现步骤\n\n1. 准备一块备注超过 100 个字符的板件。本次为 id=1507607，条码 `CGD2609240040021z`，名称「副套板铣板」，remark 长度 106。\n2. 在 ATask 中对含该板件的订单执行分线/排产。\n3. 保存任务卡时，该路线整条多行 INSE",
+        "score": 8.0,
         "tags": [],
         "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -536,17 +523,30 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Does Ollama guarantee cross-platform determinism with identical quantization, seed, temperature, and version but differing hardware?",
-        "url": "https://stackoverflow.com/questions/79390210/does-ollama-guarantee-cross-platform-determinism-with-identical-quantization-se",
-        "source": "Stack Overflow",
-        "summary": "<p>I’m working on a project that requires fully deterministic outputs across different machines using Ollama. I’ve ensured the following parameters are identical:</p>\n<p>Model quantization (e.g., llama2:7b-q4_0).</p>\n<p>Seed and temperature=0.</p>\n<p>Ollama version (e.g., v0.1.25).</p>\n<p>However, the hardware/software environments differ in:</p>\n<p>GPU drivers (e.g., NVIDIA 535 vs. 545).</p>\n<p>CPU architecture (e.g., Intel x86 vs. AMD).</p>\n<p>OS (e.g., Windows vs. Linux).\nQuestion:</p>\n<p>The",
+        "title": "Studio permission matrix: a stored field row without readable is drawn with Read unchecked, and re-saving it can write the row back without readable",
+        "url": "https://github.com/objectstack-ai/objectstack/issues/41989",
+        "source": "GitHub Issues",
+        "summary": "repo:objectstack@os-tesla · os-tesla · session_01L9qibvXh3NayDq6TDxX263\n\nFiling gate: ① (product defect, named location) · Source: fleet (PR #41956 for #41837: os-dev-report 7834524541 out-of-scope finding, recorded in the PR's Acceptance notes; L1-a and the seat asked the zone to file it before landing)\nType: Bug · area:data · Grade: p3 — Impeded × org admins in Studio: the matrix shows Read unchecked on a field whose stored row omits `readable`, which disagrees with what the runtime grants onc",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "让 Antigravity 选择并调用 NyxID 已授权的平台模型",
+        "url": "https://github.com/ChronoAIProject/nyx-llm-cli/issues/66",
+        "source": "GitHub Issues",
+        "summary": "当已有 Google 连接的供应商分组失效时，用户仍希望使用账号已有的平台模型。#63 实测个人连接 403，平台目录提供三款仅支持 openai_chat 的 Gemini。最低价型号直接调用已返回 HTTP 200 和 OK。参考 [平台契约](https://github.com/ChronoAIProject/NyxID/blob/dev/docs/PLATFORM_MODELS.md)。延续 #61 的 job-stories、test-scenarios、systematic-debugging 与 TDD。\n\n```text\n[agy CLI / TUI] --> [explicit platform option] --> [/llm/models] --> [persist chosen model]\n[agy native settings] --> [loopback relay: validate path, key and model]\n                                  | text / tool messages --> [",
         "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How can i change node version for a systemctl service",
@@ -560,19 +560,6 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "# [Bug] Škoda EU Data Act authentication fails with anonymous portal session (#1340) – v5.14.0",
-        "url": "https://github.com/its-me-prash/vwgroup-connect-ha/issues/2741",
-        "source": "GitHub Issues",
-        "summary": "### Vehicle brand / Fahrzeugmarke\n\nŠkoda\n\n### Country / Land\n\nGermany\n\n### Model + year / Modell + Baujahr\n\nOctavia Sportline 2026/2027\n\n### VW Group Connect Version\n\n5.14.0\n\n### Home Assistant Version\n\n2026.12.2 bzw. 2026.12.4\n\n### Does the same action work in the official manufacturer app? / Funktioniert die selbe Aktion in der offiziellen App?\n\nYes / Ja\n\n### Connected services subscription active? / Online-Services Abo aktiv?\n\nYes / Ja\n\n### S-PIN configured? / S-PIN konfiguriert?\n\nYes / Ja\n\n#",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 4 项"
       },
       {
         "title": "Input validation error: &#39;1.57&#39; is not of type &#39;number&#39; from langchain_mcp_adapter",
@@ -601,29 +588,41 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Makar Sankranti / Pongal: unsourced Thai-month, identity and custom wording remains in the registry, its expected-dates file and the host page",
-        "url": "https://github.com/mahAnuj/astro-ai/issues/1953",
+        "title": "Figures: mine pictures and diagrams from sources and place them in generated text with credits",
+        "url": "https://github.com/seslab-muni/AutoGenBook/issues/187",
         "source": "GitHub Issues",
-        "summary": "Follow-up to #1934 (PR #1952), which removed the identity claim from the Makar Sankranti 2027 body paragraph and FAQ and left these out of scope.\n\nStill present on `main` after #1952:\n- `src/astro_ai/festival_registry.py:175` `rule=\"solar — first day of Thai, the month that opens at Makar Sankranti\"`; `:152` (\"the same festival ... Magh Bihu in Assam\") and `:189` (Pongalo Pongal, pot, family customs) in the registry notes, which `/festivals` renders.\n- `tests/festival_dates_expected.json:44` and",
+        "summary": "Students and teachers asked for pictures and diagrams in the generated books. Users upload their own images as sources, and figures (photos, charts, vector diagrams, slide graphics) are mined from uploaded PDF/PPTX/DOCX. The engine places relevant figures into sections, refers to them in the prose, numbers and captions them, and credits each through the citation system. Figures show in the editor preview and Write view and survive Markdown (zip with `figures/`) and LaTeX/PDF export.\n\nDesign (app",
         "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "集成与兼容",
         "urgency": "中",
-        "audience": "个人用户",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Given a dictionary and a list of letters, make a program learn to generate valid words | Javascript",
+        "url": "https://stackoverflow.com/questions/43405081/given-a-dictionary-and-a-list-of-letters-make-a-program-learn-to-generate-valid",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm working on a big machine learning/nlp project and I'm stuck at a small part of it. (PM me, if you want to know what I'm working on exactly.)</p>\n\n<p>I try to code a program in Javascript that learns to generate valid words, only by using all letters of the alphabet.</p>\n\n<p>What I have is a database of 500K different words. It's a big JS object, structured like this (the words are german):</p>\n\n<pre><code>database = {\n    \"um\": {id: 1, word: \"um\", freq: 10938},\n    \"oder\": {id: 2, word: \"",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
         "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
-      "可靠性与质量": 6,
-      "价格与付费": 1,
       "集成与兼容": 4,
-      "其他": 1
+      "可靠性与质量": 6,
+      "隐私与合规": 2
     },
     "next_actions": [
       "优先验证「可靠性与质量」：今天出现 6 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
       "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「价格与付费」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
