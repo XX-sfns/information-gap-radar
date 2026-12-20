@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 23:07 CST",
+  "generated_at": "2026-12-20 23:23 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,168 +273,168 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 504524,
+      "score": 505361,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-19T15:03:25Z"
+      "published": "2026-12-20T15:23:40Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396442,
+      "score": 396519,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-19T15:02:05Z"
+      "published": "2026-12-20T15:22:41Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 340735,
+      "score": 341164,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-19T15:06:56Z"
+      "published": "2026-12-20T15:17:06Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 324942,
+      "score": 325537,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-19T15:04:28Z"
+      "published": "2026-12-20T15:20:11Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 274459,
+      "score": 274762,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-19T15:07:19Z"
+      "published": "2026-12-20T15:23:39Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 274459,
+      "score": 274762,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-19T15:07:19Z"
+      "published": "2026-12-20T15:23:39Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 221888,
+      "score": 222213,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-19T15:06:46Z"
+      "published": "2026-12-20T15:20:21Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 221888,
+      "score": 222213,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-19T15:06:46Z"
+      "published": "2026-12-20T15:20:21Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 216387,
+      "score": 217017,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-19T15:07:20Z"
+      "published": "2026-12-20T15:23:40Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 214658,
+      "score": 214756,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-19T15:00:42Z"
+      "published": "2026-12-20T15:22:49Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 190719,
+      "score": 190839,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-19T14:55:08Z"
+      "published": "2026-12-20T15:22:54Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188615,
+      "score": 188644,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-19T15:01:13Z"
+      "published": "2026-12-20T14:36:12Z"
     }
   ],
   "stocks": [
@@ -458,6 +458,32 @@
   "information_gap": {
     "items": [
       {
+        "title": "Edge runtime: `new URL(asset, import.meta.url)` blob/asset imports fail to fetch",
+        "url": "https://github.com/cloudflare/vinext/issues/1824",
+        "source": "GitHub Issues",
+        "summary": "> *This issue was created by an agent auditing CI failures from the [Next.js Deploy Suite](https://github.com/cloudflare/vinext/actions/runs/27113612207) (vinext `main` vs Next.js `v16.2.6`, 2026-06-08).*\n\n## Problem\n\nThe edge compiler cannot import static/blob assets via `new URL('./asset', import.meta.url)` and fetch them at runtime. The entire `edge-compiler-can-import-blob-assets` suite fails (0 passing), so asset-as-URL resolution in the edge build is effectively unimplemented.\n\n## Affected",
+        "score": 6.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "init --platform cloudflare: generated `deploy:vinext` points at `dist/server/wrangler.json`, but the build emits `dist/<worker-name>/wrangler.json`",
+        "url": "https://github.com/cloudflare/vinext/issues/2965",
+        "source": "GitHub Issues",
+        "summary": "## Problem\n\n`vinext init --platform cloudflare` adds a deploy script pointing at a path the Cloudflare build never produces:\n\n```json\n\"deploy:vinext\": \"vinext-cloudflare deploy --config dist/server/wrangler.json\"\n```\n\nWith `@cloudflare/vite-plugin`, `vinext build` emits the Worker (and its generated `wrangler.json`) into `dist/<worker-name>/`, following the plugin's own output convention. For a Worker named `my-app` in `wrangler.jsonc`, the build produces:\n\n```\ndist/\n├── client/\n└── my-app/\n    ",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
         "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
         "url": "https://stackoverflow.com/questions/79850215/is-there-a-way-in-mcp-to-stream-a-llm-response-chunk-by-chunk-back-to-the-client",
         "source": "Stack Overflow",
@@ -471,43 +497,43 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Bug: MSFS 2024 Map Enhancement – Startup Failure After Latest Update",
-        "url": "https://github.com/derekhe/msfs2020-map-enhancement/issues/1071",
+        "title": "[ui] 修复 AI 助手回车失效/保存清态、终端隐身工具栏与冻结右键菜单及 Build/Console/Testing/Hvigor/C++ 缺陷",
+        "url": "https://github.com/harmony-contrib/open-deveco/issues/210",
         "source": "GitHub Issues",
-        "summary": "### FAQ Confirmation\n\n- [x] I have read the FAQ document and confirmed my issue is not already addressed there.\n\n### Describe the bug\n\nHello,  Since updating MSFS 2024 Map Enhancement to the latest version, I have been experiencing an issue that prevents the application from starting.  The application displays the following error:  Operation Failed  Device or versions are blacklisted, and the application cannot be started. This problem may caused by connection failure to k.aiflygo.com, you can t",
-        "score": 2.0,
+        "summary": "## 1. 问题背景与代码核查结果（对标 DevEco Studio）\n\n对底部高频开发工具面板与 AI 助手（`origin/main @ 806a59a`）审计发现多处键盘/上下文菜单/状态阻塞问题：\n\n1. **AI 助手多行输入框默认阻止回车发送、保存配置清态及 `@` 提及不关闭**（`crates/ui/src/panels/assistant.rs:156-383, 455-636`、`assistant/mentions.rs:58-100`、`assistant/history.rs:37-135`、`assistant/settings.rs:188-445`、`assistant/agent.rs:13-92`、`store/ai.rs:94-117, 190-193`）：\n   - `composer()` 使用 `inline_input().multiline(true)` 且未显式指定 `.submit_behavior(SubmitBehavior::Submit)`。在 `nsh-core`/`nsh-platform-gpui` 中，`multili",
+        "score": 0.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "个人用户",
+        "audience": "开发者",
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-        "url": "https://news.ycombinator.com/item?id=50964060",
-        "source": "Hacker News",
-        "summary": "Wix cannot take your domain over a refund. Two groups above Wix can force them to release it: 1. ICANN: Attach Wix&#x27;s ownership claim email to your ticket—under ICANN policy, registrars cannot hold an EPP code over a refund. Contact the ICANN Ombudsman to break the slow reply loop. 2. Verisign &amp; old registrar: Contact Verisign (the .com operator) and ask your old registrar to file a Transfer Dispute (TDRP). 3. Wix Legal: Skip support. Email legal@wix.com and Wix&#x27;s compliance contact",
+        "title": "[CVM-CE-S1] spec(review,calibration): zero-context median critic with spread tiebreaker, additive user calibration_offset, measured-vs-eyeballed tagging & best-round revert guard",
+        "url": "https://github.com/AutomatestHQ/chaos-engine/issues/1102",
+        "source": "GitHub Issues",
+        "summary": "<!-- program-key: [CVM-CE-S1] -->\n> **Parent Epic:** [`AutomatestHQ/chaos-engine#1101`](https://github.com/AutomatestHQ/chaos-engine/issues/1101) (ChaosEngine Calibrated Critics, Seek-Safe GSAP Lint & Sprite/Color QC Wave 2) | **Baseline:** `0553e6ded6b6` (Tracking-only; zero code modified)\n\n## Objective\nUpgrade ChaosEngine's L2 review & long-running design/media convergence protocol (`pre-done-self-review` & `harness/references/design-loop.md`) with anti-inflation critic calibration and `ROUNDS",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
+        "category": "其他",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 0 项"
       },
       {
-        "title": "[ATask/分线排产] 板件备注超100字导致整条线任务卡静默写入失败，排产仍显示成功",
-        "url": "https://github.com/wzbzy/yzerp/issues/76",
+        "title": "docs(readme): replayable README rebuild brief — experience voice, kernel vs third-party apps (#1981), packages/SDK/plugin, link-not-explain",
+        "url": "https://github.com/ima-jin/imajin-ai/issues/2028",
         "source": "GitHub Issues",
-        "summary": "## 问题描述\n\n订单 CGD260924004（排产批次 PC261004003，2026-10-04 10:55 排产）有 3 条工艺路线：\n\n- 其他尺常规：1094 件，任务卡正常\n- 其他尺二次加工三线：84 件，任务卡正常\n- 其他尺二次加工一线：56 件，任务卡 0 条\n\n排产明细 `erp_apsdetail` 中三条线都有记录，一线合计 56 件；但任务卡 `erp_apstaskcard` 中一线一条都没有。包装工作台（配置 `zk_bzcf=1`，按工艺路线拆分）因此看不到这 56 件；订单进度、发货单按 `erp_bjxx.bm` 为空统计，仍显示 56 件未包装。2026-10-28 09:43:20，三条线的包装工序都被回写完成（含一线的 7 行），订单已进入待入仓。\n\n## 复现步骤\n\n1. 准备一块备注超过 100 个字符的板件。本次为 id=1507607，条码 `CGD2609240040021z`，名称「副套板铣板」，remark 长度 106。\n2. 在 ATask 中对含该板件的订单执行分线/排产。\n3. 保存任务卡时，该路线整条多行 INSE",
-        "score": 8.0,
+        "summary": "## What this is\nA **replayable brief** for regenerating the root `README.md` — not a one-shot rewrite. The README is the front door of the repo and it drifts every time positioning, the kernel/app boundary, or the package set moves. This issue holds the *inputs, skeleton, and rules*; each replay regenerates the README from them, opens a PR, and posts a run-log comment here. **Keep this issue open.** Re-run whenever a trigger below fires.\n\n## Why now\nThe current README is written in the frame we'",
+        "score": 59.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
+        "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -515,32 +541,6 @@
         "source": "Stack Overflow",
         "summary": "<p>I accessed a Llama-based model on Huggingface named: &quot;LeoLM/leo-hessianai-7b-chat&quot;.\nI downloaded the model on my Mac with the device set as 'MPS'. The download worked, however when I want to test the model I get following error:</p>\n<pre><code>TypeError: BFloat16 is not supported on MPS\n</code></pre>\n<p>Above I see the hint:</p>\n<pre><code>FP4 quantization state not initialized. Please call .cuda() or .to(device) on the LinearFP4 layer first.\n</code></pre>\n<p>Here is my code:</p>\n<p",
         "score": 5.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Studio permission matrix: a stored field row without readable is drawn with Read unchecked, and re-saving it can write the row back without readable",
-        "url": "https://github.com/objectstack-ai/objectstack/issues/41989",
-        "source": "GitHub Issues",
-        "summary": "repo:objectstack@os-tesla · os-tesla · session_01L9qibvXh3NayDq6TDxX263\n\nFiling gate: ① (product defect, named location) · Source: fleet (PR #41956 for #41837: os-dev-report 7834524541 out-of-scope finding, recorded in the PR's Acceptance notes; L1-a and the seat asked the zone to file it before landing)\nType: Bug · area:data · Grade: p3 — Impeded × org admins in Studio: the matrix shows Read unchecked on a field whose stored row omits `readable`, which disagrees with what the runtime grants onc",
-        "score": 4.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "让 Antigravity 选择并调用 NyxID 已授权的平台模型",
-        "url": "https://github.com/ChronoAIProject/nyx-llm-cli/issues/66",
-        "source": "GitHub Issues",
-        "summary": "当已有 Google 连接的供应商分组失效时，用户仍希望使用账号已有的平台模型。#63 实测个人连接 403，平台目录提供三款仅支持 openai_chat 的 Gemini。最低价型号直接调用已返回 HTTP 200 和 OK。参考 [平台契约](https://github.com/ChronoAIProject/NyxID/blob/dev/docs/PLATFORM_MODELS.md)。延续 #61 的 job-stories、test-scenarios、systematic-debugging 与 TDD。\n\n```text\n[agy CLI / TUI] --> [explicit platform option] --> [/llm/models] --> [persist chosen model]\n[agy native settings] --> [loopback relay: validate path, key and model]\n                                  | text / tool messages --> [",
-        "score": 3.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
@@ -588,19 +588,6 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Figures: mine pictures and diagrams from sources and place them in generated text with credits",
-        "url": "https://github.com/seslab-muni/AutoGenBook/issues/187",
-        "source": "GitHub Issues",
-        "summary": "Students and teachers asked for pictures and diagrams in the generated books. Users upload their own images as sources, and figures (photos, charts, vector diagrams, slide graphics) are mined from uploaded PDF/PPTX/DOCX. The engine places relevant figures into sections, refers to them in the prose, numbers and captions them, and credits each through the citation system. Figures show in the editor preview and Write view and survive Markdown (zip with `figures/`) and LaTeX/PDF export.\n\nDesign (app",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
         "title": "Given a dictionary and a list of letters, make a program learn to generate valid words | Javascript",
         "url": "https://stackoverflow.com/questions/43405081/given-a-dictionary-and-a-list-of-letters-make-a-program-learn-to-generate-valid",
         "source": "Stack Overflow",
@@ -612,17 +599,30 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://news.ycombinator.com/item?id=50977748",
+        "source": "Hacker News",
+        "summary": "Are they misbehaving though? I&#x27;ve read the repository&#x27;s readme and it doesn&#x27;t say what you should do to get on the author&#x27;s naughty list. No telling if they should be blocked or not The presentation pdf download (great, have to clean that file up later) mentions ignoring robots.txt, and perhaps not having a user agent string that identifies the crawler as such, but on the next slide says it aims to block <i>all</i> &quot;AI crawlers&quot; (so also the behaved ones?). Oh and t",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
       }
     ],
     "category_counts": {
-      "集成与兼容": 4,
-      "可靠性与质量": 6,
-      "隐私与合规": 2
+      "集成与兼容": 5,
+      "其他": 3,
+      "可靠性与质量": 4
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 6 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「集成与兼容」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
