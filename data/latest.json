@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-24 00:49 CST",
+  "generated_at": "2026-12-25 00:45 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -111,28 +133,6 @@
         "AI/科技"
       ],
       "published": "Fri, 18 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News",
-      "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI News",
-      "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
-      "score": 0.0,
-      "tags": [
-        "AI/科技"
-      ],
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -273,186 +273,186 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 508699,
+      "score": 509688,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-23T16:48:26Z"
+      "published": "2026-12-24T16:40:07Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396661,
+      "score": 396731,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-23T16:44:43Z"
+      "published": "2026-12-24T16:40:16Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 342772,
+      "score": 343215,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-23T16:43:31Z"
+      "published": "2026-12-24T16:43:07Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 327326,
+      "score": 327774,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-23T16:47:54Z"
+      "published": "2026-12-24T16:42:21Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 275679,
+      "score": 275908,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-23T16:33:35Z"
+      "published": "2026-12-24T16:14:35Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 275679,
+      "score": 275908,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-23T16:33:35Z"
+      "published": "2026-12-24T16:14:35Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 223376,
+      "score": 223678,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-23T16:48:59Z"
+      "published": "2026-12-24T16:37:05Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 223376,
+      "score": 223678,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-23T16:48:59Z"
+      "published": "2026-12-24T16:37:05Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 218706,
+      "score": 219203,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-23T16:47:48Z"
+      "published": "2026-12-24T16:44:25Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 215061,
+      "score": 215373,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-23T16:43:23Z"
+      "published": "2026-12-24T16:42:15Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 191181,
+      "score": 191282,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-23T16:25:06Z"
+      "published": "2026-12-24T16:24:39Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188689,
+      "score": 188712,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-23T16:38:52Z"
+      "published": "2026-12-24T15:53:56Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 135.76,
-      "change_percent": -4.01,
-      "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -4.01%；只作信息展示，不构成投资建议。"
+      "price": 142.26,
+      "change_percent": 1.03,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 +1.03%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1530.0,
-      "change_percent": 1.94,
+      "price": 1535.84,
+      "change_percent": 0.38,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +1.94%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +0.38%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
@@ -471,55 +471,55 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Desktop packages: the Arch and Flatpak jobs fail when public.ecr.aws refuses their image (\"Data limit exceeded\")",
-        "url": "https://github.com/Till-und-Scholler-AI-slop/Gelabber/issues/2095",
+        "title": "Add llms.txt, llms-full.txt, and AGENTS.md for AI agents",
+        "url": "https://github.com/josh-wong/josh-wong.github.io/issues/325",
         "source": "GitHub Issues",
-        "summary": "## Problem\n\nLeft over from Till-und-Scholler-AI-slop/Gelabber#2083 (Till-und-Scholler-AI-slop/Gelabber#2085). `desktop-arch-repo.yml` and `desktop-flatpak.yml` name an image of `public.ecr.aws` in `container:`. When the registry's limit for anonymous pulls is reached, the job ends with \"error from registry: Data limit exceeded\" before it builds anything. On 23 December 2026 this made CI on the development line red (run 51360928192, \"Arch package and repository\"). It can also stop a release, beca",
+        "summary": "## Description\n\nAI agents and LLM-based tools increasingly read the site instead of people: coding assistants, search and answer engines, and recruiter or research tools that summarize pages. Today the site gives them no map. Pages are rendered by a Docusaurus single-page app, content is spread across the Portfolio, projects, and blog, and there's no machine-readable entry point that says what the site contains or how to use it.\n\nMake the site friendly to LLMs and AI agents by publishing three r",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "集成与兼容",
         "urgency": "高",
         "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
-        "title": "cmux-next perf regression",
-        "url": "https://github.com/manaflow-ai/cmux/issues/24569",
+        "title": "How to create a new gym environment in OpenAI?",
+        "url": "https://stackoverflow.com/questions/45068568/how-to-create-a-new-gym-environment-in-openai",
+        "source": "Stack Overflow",
+        "summary": "<p>I have an assignment to make an AI Agent that will learn to play a video game using ML. I want to create a new environment using OpenAI Gym because I don't want to use an existing environment. How can I create a new, custom Environment?</p>\n<p>Also, is there any other way I can start to develop making AI Agent to play a specific video game without the help of OpenAI Gym?</p>\n",
+        "score": 100.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "fix(mas): gate ProBadge, holiday promo, and UpgradeProDialog on license.loaded",
+        "url": "https://github.com/ThienNg65/ferry/issues/518",
         "source": "GitHub Issues",
-        "summary": "<!-- cmux-next-perf-cron -->\n\n**198 row(s) regressed.** Last good [`6a691d9e3bc`](https://github.com/manaflow-ai/cmux/commit/6a691d9e3bc071e5f3518296f4145e9d54274b10) ([run](https://github.com/manaflow-ai/cmux/actions/runs/39973339306)).\n- Culprit range of diff.sidecar.read_ms_per_gib@cmux-need-quiet-m: [`53f79be8428...78a3f7a91f0`](https://github.com/manaflow-ai/cmux/compare/53f79be84285e41a39b5c4f4f0788de2b4cc2724...78a3f7a91f0dd7b45bac6ba1a4a5c0fd47c1c922) (1 bisect step(s)); first bad tip me",
-        "score": 97.0,
-        "tags": [],
-        "published": "",
-        "category": "价格与付费",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "BFloat16 is not supported on MPS (macOS)",
-        "url": "https://stackoverflow.com/questions/77359161/bfloat16-is-not-supported-on-mps-macos",
-        "source": "Stack Overflow",
-        "summary": "<p>I accessed a Llama-based model on Huggingface named: &quot;LeoLM/leo-hessianai-7b-chat&quot;.\nI downloaded the model on my Mac with the device set as 'MPS'. The download worked, however when I want to test the model I get following error:</p>\n<pre><code>TypeError: BFloat16 is not supported on MPS\n</code></pre>\n<p>Above I see the hint:</p>\n<pre><code>FP4 quantization state not initialized. Please call .cuda() or .to(device) on the LinearFP4 layer first.\n</code></pre>\n<p>Here is my code:</p>\n<p",
-        "score": 5.0,
+        "summary": "<!-- thienlabs-section:story:start -->\n## Story & Context\n- **Sprint:** `26.12.C`\n- **Target Repo:** `ThienNg65/ferry`\n- **Priority / Severity:** Low (`bug`, Licensing / UI)\n- **User Value:** As a Ferry user on Mac App Store builds or Pro accounts with slow sidecar startup, I want Pro crown badges, holiday promo banners, and the upgrade dialog suppressed until `license.loaded` is true so that unavailable or ineligible upgrade UI never flashes before `license:getStatus` resolves.\n- **Context / Re",
+        "score": 6.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Invalid JSON error using n8n to create a leadscraper",
-        "url": "https://stackoverflow.com/questions/79677814/invalid-json-error-using-n8n-to-create-a-leadscraper",
-        "source": "Stack Overflow",
-        "summary": "<p>I have attached my two JSON files for the main workflow and subworkflow. My error is happening in the JSON node in the subworkflow. It gives the error message:</p>\n<blockquote>\n<p>The 'JSON Output' in item 0 contains invalid JSON.</p>\n</blockquote>\n<p>I am not sure where to go from here. I am trying to make it return leads into my google sheet using the apollo scraper within n8n:</p>\n<pre><code>{\n  &quot;name&quot;: &quot;leadscraper&quot;,\n  &quot;nodes&quot;: [\n    {\n      &quot;parameters&",
-        "score": 2.0,
+        "title": "【親】自律生活で成果の停滞を検出し、方針を切り替えて通常ワールドの生活を前進させる",
+        "url": "https://github.com/stillshore-chirp/mc-bot-egent-practice-2/issues/473",
+        "source": "GitHub Issues",
+        "summary": "## 利用者が求める成果\n\nBot自身が、実行した行動によって生活上の目標にどれだけ近づいたかを評価する。同じ手順を続けても成果が見込めない場合は原因を切り分け、別の方法を選び、途中の仕事に戻る。今回の4時間を改善前の基準とし、通常ワールドで実際の改善が続くまで追跡する。\n\n## 背景と観測事実\n\n#206 で反復推論を抑え、#432 で探索休止中の代替作業を扱い、#457 で岩壁の試掘を確認した。その後も鉄の調達と防具着用（#282）が進まない。単独の制御や移動が成功したときに、次の遠征に同じ時間を使う価値まで見直せるかが今回の課題。\n\n[探索の休止と直近18地点の管理](https://github.com/stillshore-chirp/mc-bot-egent-practice-2/blob/89974b7757a4a6dc6dc34ec90d3a04f5d279a2eb/src/control/prospect.ts#L686-L735)と[代替作業の探索](https://github.com/stillshore-chirp/mc-bot-egent-practice-",
+        "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "隐私与合规",
         "urgency": "中",
-        "audience": "开发者",
+        "audience": "个人用户",
         "evidence": "关键词命中 1 项"
       },
       {
@@ -536,6 +536,58 @@
         "evidence": "关键词命中 0 项"
       },
       {
+        "title": "[BUG][CLAUDE-MACHINE] roosync_config collect scope:user — masquage par NOM de clé : un credential sous un nom hors liste reste en clair",
+        "url": "https://github.com/jsboige/roo-extensions/issues/5751",
+        "source": "GitHub Issues",
+        "summary": "## Constat\n\n`roosync_config(collect)` masque les valeurs sensibles **par NOM de clé** seulement.\n\n`mcps/internal/servers/roo-state-manager/src/services/ConfigNormalizationService.ts:20`\n\n```ts\nprivate readonly SENSITIVE_KEYS = ['apiKey', 'token', 'password', 'secret', 'key', 'auth'];\n```\n\net `isSensitiveKey()` fait un `includes` sur ces six chaînes (l.257-259). Une valeur qui est un\n**credential** mais dont le **nom** ne contient aucun de ces mots n'est **jamais masquée** : elle\nsort **en clair*",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "[Bug] 振动测量输入通道选择器漏绑通道类型过滤，下拉列表放行声学/电压/Other 等非振动 Math 通道（B100168）",
+        "url": "https://github.com/crysound/OpenTest/issues/1844",
+        "source": "GitHub Issues",
+        "summary": "## 缺陷现象\n在 17 机全量自动化回归（基线 `OpenTest@c7e61cbce` / `OpenTest-Plugins-Internal@56a95bc4`）执行 `B100168`（“振动测量 · 输入候选按类型区分同名单位”，主机 `i3-10`）时：\n1. 在工程中基于振动物理输入 `Ch1(X)` 新建 4 条 Math 通道：\n   - `Math1(A)`：声学类型（`channelType=2`）\n   - `Math2(E)`：电压类型（`channelType=1`）\n   - `Math3(V)`：振动类型（`channelType=0`）\n   - `Math4(O)`：Other 类型（`channelType=5`）\n2. 打开振动测量设置的输入通道下拉选择器（`data-testid=\"vibration-input-settings\"`），下拉候选返回了全部 6 条通道：\n   `X`、`Ch2`、`A`（声学）、`E`（电压）、`V`（振动）、`O`（Other），均为 `disabled: false` 可选态，未按振动通道类型过滤。\n\n#",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "The \"Remove this watch?\" dialog opens in the top-left corner",
+        "url": "https://github.com/chrisbanes/cab/issues/2335",
+        "source": "GitHub Issues",
+        "summary": "## Problem\n\nThe \"Remove this watch?\" confirmation opens in the top-left corner instead of the centre. `.watch-confirm` (`assistant/web/src/assistant.css:510`, at 79336a16d) sets no margin, so the dialog's default centring is likely lost. Reported by the #2304 task lead; not reproduced separately.\n\n## Acceptance criteria\n\n- The dialog opens centred on desktop and phone widths.\n\n## Current status\n\nNot started.\n\n<!-- orchestrate-follow-up: cab-2304/f1 depth 1 -->",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Other agent providers: OpenRouter, local Ollama or an OpenAI-compatible URL for new sessions",
+        "url": "https://github.com/cvillarr23/devbox/issues/415",
+        "source": "GitHub Issues",
+        "summary": "Parent epic: #339 (harness-neutral agents; moved from #367, structured notes). Design (#398 spike, v4): https://claude.ai/artifact/Aof4ZC8pzNt7y46iShD89n. Related: #379 (assist LLM provider).\n\n**Objective:** the New session form offers Agent = Claude | Codex | Other. Other covers OpenRouter, a local Ollama, or any OpenAI-compatible URL. Keys come from the secret store (OpenBao/Vault, #365/#366), and the model is picked in a combobox filled from the provider's model list.\n\n**Needs:** a runtime pa",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
         "title": "Error: Could not start a new session in Selenium",
         "url": "https://stackoverflow.com/questions/76807867/error-could-not-start-a-new-session-in-selenium",
         "source": "Stack Overflow",
@@ -549,83 +601,30 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Tell HN: Claude Is Stopping My Everything",
-        "url": "https://news.ycombinator.com/item?id=51025519",
+        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+        "url": "https://news.ycombinator.com/item?id=51039438",
         "source": "Hacker News",
-        "summary": "I meet the same issue. Really hate what claude prevent doing following my instruction at now. I just simply want to summarize content of a website but content of that web including a text that &quot;doesn&#x27;t allow AI agent to read&quot; to claude reject read that web. Day by day disappointed",
+        "summary": "&gt; What am I missing? Welp, Glimmer is sort of dumb for the price of ~230$&#x2F;month. I&#x27;ve checked <a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;articles&#x2F;muse-glimmer\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;articles&#x2F;muse-glimmer</a>. As a result, agents will require way more handholding, setting guardrails and all other sorts of llm-ops activities. Tbh that&#x27;s quite tiresome On the bright side, 3K$ in 3 years will cost less in than 3K$ now :)",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "url": "https://news.ycombinator.com/item?id=51025373",
-        "source": "Hacker News",
-        "summary": "This is a pattern of Anthropic&#x27;s vibe engineering that is coming to roost. As anyone who has vibed anything can tell you: it works until it doesn&#x27;t. And the farther you go, the deeper the mess. You can see this in the token efficiency difference between Anthropic and OpenAI - going in opposite directions. The safeguard nonsense makes everything worse, as Claude arbitrarily triggers some internal block or doesn&#x27;t; it produces useful output or noise. Anthropic have long been token m",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
+        "category": "价格与付费",
         "urgency": "中",
         "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "The Great AI Freakout Is Coming",
-        "url": "https://news.ycombinator.com/item?id=51025308",
-        "source": "Hacker News",
-        "summary": "It’s more that large enterprises aren’t just going to fire 50% and flip to AI. Smaller startups that are struggling will and are. But yes they’ll kill backfill and ask for AI to replace labor slowly this way.",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "团队/企业",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-        "url": "https://news.ycombinator.com/item?id=51024889",
-        "source": "Hacker News",
-        "summary": "just because it&#x27;s run by AI doesn&#x27;t mean you don&#x27;t get agency the world today is run by other people. what if those people were dedicated to helping you to achieve your goals?",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "Ask HN: What is your experience with DeepSeek harness?",
-        "url": "https://news.ycombinator.com/item?id=51024500",
-        "source": "Hacker News",
-        "summary": "I run one instance in a VM in a k8s cluster (kubevirt) where it runs automations (it’s a feature, same as many chatbots have to run workflows regularly) and has access to all the local skills and code. This instance is available to me on my phone, computers etc. via Cloudflare tunnel. Another instance, available via Tailscale, is running on one of my laptops. This one has more access to more developer tools, local cluster etc. Two instances for different kinds of work and they have different kin",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "易用性与流程",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       }
     ],
     "category_counts": {
-      "集成与兼容": 1,
+      "集成与兼容": 3,
+      "其他": 3,
       "可靠性与质量": 4,
-      "价格与付费": 1,
-      "其他": 4,
       "隐私与合规": 1,
-      "易用性与流程": 1
+      "价格与付费": 1
     },
     "next_actions": [
       "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
