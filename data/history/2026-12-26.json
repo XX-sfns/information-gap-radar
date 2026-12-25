@@ -1,0 +1,631 @@
+{
+  "generated_at": "2026-12-26 00:46 CST",
+  "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
+  "ai_news": [
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 18:12:39 GMT"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 17:08:49 GMT"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 19:24:18 GMT"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 17:52:43 GMT"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 12:20:44 GMT"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "source": "GitHub",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "score": 510581,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai",
+        "android"
+      ],
+      "published": "2026-12-25T16:44:12Z"
+    },
+    {
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "source": "GitHub",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "score": 396790,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "assistant",
+        "crustacean"
+      ],
+      "published": "2026-12-25T16:43:05Z"
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "score": 343608,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "brainstorming",
+        "coding"
+      ],
+      "published": "2026-12-25T16:44:10Z"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "GitHub",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "score": 328642,
+      "tags": [
+        "AI/Agent",
+        "ai-agents",
+        "anthropic",
+        "claude"
+      ],
+      "published": "2026-12-25T16:46:24Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 276161,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2026-12-25T16:40:47Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 276161,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2026-12-25T16:40:47Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 223939,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-12-25T16:45:51Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 223939,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2026-12-25T16:45:51Z"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "score": 219602,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai-agents",
+        "claude"
+      ],
+      "published": "2026-12-25T16:42:28Z"
+    },
+    {
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "score": 215515,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "apis",
+        "automation"
+      ],
+      "published": "2026-12-25T16:36:32Z"
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "source": "GitHub",
+      "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "score": 191372,
+      "tags": [
+        "AI/Agent",
+        "deepseek",
+        "gemma",
+        "glm"
+      ],
+      "published": "2026-12-25T16:41:51Z"
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "source": "GitHub",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "score": 188725,
+      "tags": [
+        "AI/Agent",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents"
+      ],
+      "published": "2026-12-25T16:43:56Z"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "change_percent": 0.72,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 +0.72%；只作信息展示，不构成投资建议。"
+    },
+    {
+      "symbol": "600519.SS",
+      "name": "贵州茅台",
+      "price": 1526.75,
+      "change_percent": -0.59,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 -0.59%；只作信息展示，不构成投资建议。"
+    }
+  ],
+  "information_gap": {
+    "items": [
+      {
+        "title": "Feature (design first): a planner that can change the architecture, the schedule and the data",
+        "url": "https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/751",
+        "source": "GitHub Issues",
+        "summary": "The roadmap (#421) lists this item as **coming soon** under **Search and planning**, with size **L**. This is a first draft of the design, posted so maintainers and contributors can shape it before any code is written. Maintainers: please edit, split or rename this as you see fit.\n\nPart of the roadmap in #421. **Please post a design comment before writing any code** (see the end).\n\n### Problem\n\nThe experiment loop calls itself a closed loop, but the space it can close over is small. Once the arc",
+        "score": 23.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
+        "url": "https://stackoverflow.com/questions/79850215/is-there-a-way-in-mcp-to-stream-a-llm-response-chunk-by-chunk-back-to-the-client",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm using FastMCP in python to implement a <strong>MCP server</strong>. Currently I run into a problem when it comes to <strong>streaming</strong> of the <strong>generated tokens from the LLM</strong>. I don't want to wait for the completed response and return the whole text, I rather want to stream chunk by chunk to improve the response time for the user. This seems to be a valid use case to me when working with MCP.</p>\n<p>I don't have control about the Client, since I'm using Clients like ",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "A removal refused because the account is archived gives a false reason",
+        "url": "https://github.com/folioneer/folioneer/issues/1411",
+        "source": "GitHub Issues",
+        "summary": "### Context\n\nFound by the sweep of batch 2026-12-24.3 (#1405), read in the code, not reproduced in the running application.\n\nAn AI agent may ask to remove a transaction the owner typed in an account archived since. The owner says yes, the deletion is refused because the account is archived, and `refusalKey` in `src/features/shell/agent_connection/useAgentConnections.ts` falls back to the sentence saying a later transaction depends on it. The agent receives the right reason. Rules: AGT-080, AGT-0",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "How to create a new gym environment in OpenAI?",
+        "url": "https://stackoverflow.com/questions/45068568/how-to-create-a-new-gym-environment-in-openai",
+        "source": "Stack Overflow",
+        "summary": "<p>I have an assignment to make an AI Agent that will learn to play a video game using ML. I want to create a new environment using OpenAI Gym because I don't want to use an existing environment. How can I create a new, custom Environment?</p>\n<p>Also, is there any other way I can start to develop making AI Agent to play a specific video game without the help of OpenAI Gym?</p>\n",
+        "score": 100.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "MARIO KART: the place chip inverts for the whole first lap — a kart past the start line ranks BELOW karts behind it",
+        "url": "https://github.com/jalfern/retrogames/issues/11184",
+        "source": "GitHub Issues",
+        "summary": "## MARIO KART: the place chip inverts for the whole first lap — a kart past the start line ranks BELOW karts behind it\n\nFound while proving the starman (#11179) in the browser on 2026-12-25: at ~1.4 s into a fresh race the place chip showed the crossing karts as last and the player (who had not moved off the back row) as ahead. Node data at tick 254 of a staged race: `PLAYER:pl4 | DAISY:pl5 | YOSHI:pl1 | PEACH:pl2 | BOWSER:pl3` — Daisy, visually leading, ranked 5th because she crossed the line 5",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Air UI: [эталон] компактный Confirm / MessageBox — единая композиция, отступы, действия и адаптив",
+        "url": "https://github.com/bx-shef/b24-ui/issues/582",
+        "source": "GitHub Issues",
+        "summary": "## Цель и границы\n**Air UI · эталон оформления диалогов подтверждения (canonical reference, desktop).** Владелец указал штатное окно подтверждения удаления интеграции как референс эргономики и композиции. Не копировать проприетарный интерфейс/исходники пиксель в пиксель: разработать собственный визуально отличимый стиль B24 UI на едином токенном контракте, перенять полезную функциональность, иерархию, ритм, равномерную группу действий и поведение. Не создавать второй независимый набор модалок, н",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Can anybody suggest another method to split a large Excel file into multiple files in any tool other than VBA?",
+        "url": "https://stackoverflow.com/questions/80004398/can-anybody-suggest-another-method-to-split-a-large-excel-file-into-multiple-fil",
+        "source": "Stack Overflow",
+        "summary": "<p>I need to split a large Excel file into multiple small files based on the first five digits of the values in a column.</p>\n<p>For example, I have values 1396A0001A,1396A0002A to split based on the first five digits, 1396A, into a separate sheet.</p>\n<p>I have VBA code to do this, but it is taking too much time - 3 hours to split the entire file of 15000 records in a file. Can you suggest any other method to split the file?</p>\n<pre><code>Sub SplitSheetIntoMultipleWorkbooksBasedOnColumn()\n    ",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Rekonsiliasi Bank dan Bukti Potong: centang hilang tanpa ditanya, fokus lepas sesudah Selesai, kotak centang tidak menyebut barisnya",
+        "url": "https://github.com/ekoyuliawan/ERP-JSM/issues/333",
+        "source": "GitHub Issues",
+        "summary": "> *Dibuat oleh AI dari review `/implement #286`.*\n\nSpec: Antarmuka F2 tahap 1 (#262). Ketiganya sudah ada sebelum #286. Butir 2 dibaca dari kode, belum direproduksi.\n\n1. **Meninggalkan detail Rekonsiliasi Bank membuang centang dan saldo rekening koran yang belum disimpan, tanpa pertanyaan** (cerita 41). Halaman memberi tahu \"belum disimpan\", tetapi tidak memakai `useUnsavedChanges`. Berdampingan dengan #305, yang hanya menyebut dialog dan dua form pengaturan.\n2. **Fokus lepas sesudah Selesai dan",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Bagan Akun: tombol buka-tutup pohon tidak menyebut Akunnya",
+        "url": "https://github.com/ekoyuliawan/ERP-JSM/issues/346",
+        "source": "GitHub Issues",
+        "summary": "> *Dibuat oleh AI dari review `/implement #285`.*\n\nSpec: Antarmuka F2 tahap 1 (#262).\n\nDi `/finance/accounts`, tombol buka-tutup tiap Akun Header memakai nama bawaan AntD, sama di semua baris. Pembaca layar tidak bisa membedakan cabang mana yang dibuka atau ditutup (`coding-standards.md` §3 Penilaian UI butir 8). #285 baru menamai tombol Ubah per Akun.\n\nSudah ada sebelum #285. Dibaca dari kode, belum direproduksi dengan pembaca layar.",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Error: Could not start a new session in Selenium",
+        "url": "https://stackoverflow.com/questions/76807867/error-could-not-start-a-new-session-in-selenium",
+        "source": "Stack Overflow",
+        "summary": "<p>I seem to be getting the following error in my Eclipse when running my testcase via my Step Definition in my Automation Framework:</p>\n<pre><code>    org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. \nHost info: host: '192.168.1.104', ip: '2a01:4b00:9f00:8d00:f548:778e:6ba3:875d%en0'\n    at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:549)\n    at org.op",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://news.ycombinator.com/item?id=51051189",
+        "source": "Hacker News",
+        "summary": "I&#x27;m sad that your story didn&#x27;t have another AI agent place the call and argue for you as I feel like that one&#x27;s next.",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51051008",
+        "source": "Hacker News",
+        "summary": "You have a lot of faith in these companies. It’s like Microsoft where everyone was like “well they’re a huge conglomerate and handle super sensitive data so their internal practices must be good” when essentially they stored their master keys in plaintext somewhere for years. And at the same time they sell cloud HSM! So let’s not jump to conclusions, whenever I read how people at Anthropic apparently work internally with AI agents (like “oh I can’t even keep up with what my agents are doing all ",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 3 项"
+      }
+    ],
+    "category_counts": {
+      "价格与付费": 1,
+      "集成与兼容": 2,
+      "隐私与合规": 2,
+      "其他": 4,
+      "可靠性与质量": 3
+    },
+    "next_actions": [
+      "优先验证「其他」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+    ],
+    "llm_status": "规则分类（LLM 未启用）"
+  }
+}

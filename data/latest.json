@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 00:45 CST",
+  "generated_at": "2026-12-26 00:46 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,190 +273,203 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 509688,
+      "score": 510581,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-24T16:40:07Z"
+      "published": "2026-12-25T16:44:12Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396731,
+      "score": 396790,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-24T16:40:16Z"
+      "published": "2026-12-25T16:43:05Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 343215,
+      "score": 343608,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-24T16:43:07Z"
+      "published": "2026-12-25T16:44:10Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 327774,
+      "score": 328642,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-24T16:42:21Z"
+      "published": "2026-12-25T16:46:24Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 275908,
+      "score": 276161,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-24T16:14:35Z"
+      "published": "2026-12-25T16:40:47Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 275908,
+      "score": 276161,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-24T16:14:35Z"
+      "published": "2026-12-25T16:40:47Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 223678,
+      "score": 223939,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-24T16:37:05Z"
+      "published": "2026-12-25T16:45:51Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 223678,
+      "score": 223939,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-24T16:37:05Z"
+      "published": "2026-12-25T16:45:51Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 219203,
+      "score": 219602,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-24T16:44:25Z"
+      "published": "2026-12-25T16:42:28Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 215373,
+      "score": 215515,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-24T16:42:15Z"
+      "published": "2026-12-25T16:36:32Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 191282,
+      "score": 191372,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-24T16:24:39Z"
+      "published": "2026-12-25T16:41:51Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188712,
+      "score": 188725,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-24T15:53:56Z"
+      "published": "2026-12-25T16:43:56Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 142.26,
-      "change_percent": 1.03,
+      "price": 141.83,
+      "change_percent": 0.72,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +1.03%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +0.72%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1535.84,
-      "change_percent": 0.38,
+      "price": 1526.75,
+      "change_percent": -0.59,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.38%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -0.59%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
+      {
+        "title": "Feature (design first): a planner that can change the architecture, the schedule and the data",
+        "url": "https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/751",
+        "source": "GitHub Issues",
+        "summary": "The roadmap (#421) lists this item as **coming soon** under **Search and planning**, with size **L**. This is a first draft of the design, posted so maintainers and contributors can shape it before any code is written. Maintainers: please edit, split or rename this as you see fit.\n\nPart of the roadmap in #421. **Please post a design comment before writing any code** (see the end).\n\n### Problem\n\nThe experiment loop calls itself a closed loop, but the space it can close over is small. Once the arc",
+        "score": 23.0,
+        "tags": [],
+        "published": "",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
       {
         "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
         "url": "https://stackoverflow.com/questions/79850215/is-there-a-way-in-mcp-to-stream-a-llm-response-chunk-by-chunk-back-to-the-client",
@@ -471,17 +484,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Add llms.txt, llms-full.txt, and AGENTS.md for AI agents",
-        "url": "https://github.com/josh-wong/josh-wong.github.io/issues/325",
+        "title": "A removal refused because the account is archived gives a false reason",
+        "url": "https://github.com/folioneer/folioneer/issues/1411",
         "source": "GitHub Issues",
-        "summary": "## Description\n\nAI agents and LLM-based tools increasingly read the site instead of people: coding assistants, search and answer engines, and recruiter or research tools that summarize pages. Today the site gives them no map. Pages are rendered by a Docusaurus single-page app, content is spread across the Portfolio, projects, and blog, and there's no machine-readable entry point that says what the site contains or how to use it.\n\nMake the site friendly to LLMs and AI agents by publishing three r",
-        "score": 0.0,
+        "summary": "### Context\n\nFound by the sweep of batch 2026-12-24.3 (#1405), read in the code, not reproduced in the running application.\n\nAn AI agent may ask to remove a transaction the owner typed in an account archived since. The owner says yes, the deletion is refused because the account is archived, and `refusalKey` in `src/features/shell/agent_connection/useAgentConnections.ts` falls back to the sentence saying a later transaction depends on it. The agent receives the right reason. Rules: AGT-080, AGT-0",
+        "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "隐私与合规",
         "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 2 项"
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How to create a new gym environment in OpenAI?",
@@ -497,29 +510,29 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "fix(mas): gate ProBadge, holiday promo, and UpgradeProDialog on license.loaded",
-        "url": "https://github.com/ThienNg65/ferry/issues/518",
+        "title": "MARIO KART: the place chip inverts for the whole first lap — a kart past the start line ranks BELOW karts behind it",
+        "url": "https://github.com/jalfern/retrogames/issues/11184",
         "source": "GitHub Issues",
-        "summary": "<!-- thienlabs-section:story:start -->\n## Story & Context\n- **Sprint:** `26.12.C`\n- **Target Repo:** `ThienNg65/ferry`\n- **Priority / Severity:** Low (`bug`, Licensing / UI)\n- **User Value:** As a Ferry user on Mac App Store builds or Pro accounts with slow sidecar startup, I want Pro crown badges, holiday promo banners, and the upgrade dialog suppressed until `license.loaded` is true so that unavailable or ineligible upgrade UI never flashes before `license:getStatus` resolves.\n- **Context / Re",
-        "score": 6.0,
+        "summary": "## MARIO KART: the place chip inverts for the whole first lap — a kart past the start line ranks BELOW karts behind it\n\nFound while proving the starman (#11179) in the browser on 2026-12-25: at ~1.4 s into a fresh race the place chip showed the crossing karts as last and the player (who had not moved off the back row) as ahead. Node data at tick 254 of a staged race: `PLAYER:pl4 | DAISY:pl5 | YOSHI:pl1 | PEACH:pl2 | BOWSER:pl3` — Daisy, visually leading, ranked 5th because she crossed the line 5",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Air UI: [эталон] компактный Confirm / MessageBox — единая композиция, отступы, действия и адаптив",
+        "url": "https://github.com/bx-shef/b24-ui/issues/582",
+        "source": "GitHub Issues",
+        "summary": "## Цель и границы\n**Air UI · эталон оформления диалогов подтверждения (canonical reference, desktop).** Владелец указал штатное окно подтверждения удаления интеграции как референс эргономики и композиции. Не копировать проприетарный интерфейс/исходники пиксель в пиксель: разработать собственный визуально отличимый стиль B24 UI на едином токенном контракте, перенять полезную функциональность, иерархию, ритм, равномерную группу действий и поведение. Не создавать второй независимый набор модалок, н",
+        "score": 2.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
-      },
-      {
-        "title": "【親】自律生活で成果の停滞を検出し、方針を切り替えて通常ワールドの生活を前進させる",
-        "url": "https://github.com/stillshore-chirp/mc-bot-egent-practice-2/issues/473",
-        "source": "GitHub Issues",
-        "summary": "## 利用者が求める成果\n\nBot自身が、実行した行動によって生活上の目標にどれだけ近づいたかを評価する。同じ手順を続けても成果が見込めない場合は原因を切り分け、別の方法を選び、途中の仕事に戻る。今回の4時間を改善前の基準とし、通常ワールドで実際の改善が続くまで追跡する。\n\n## 背景と観測事実\n\n#206 で反復推論を抑え、#432 で探索休止中の代替作業を扱い、#457 で岩壁の試掘を確認した。その後も鉄の調達と防具着用（#282）が進まない。単独の制御や移動が成功したときに、次の遠征に同じ時間を使う価値まで見直せるかが今回の課題。\n\n[探索の休止と直近18地点の管理](https://github.com/stillshore-chirp/mc-bot-egent-practice-2/blob/89974b7757a4a6dc6dc34ec90d3a04f5d279a2eb/src/control/prospect.ts#L686-L735)と[代替作業の探索](https://github.com/stillshore-chirp/mc-bot-egent-practice-",
-        "score": 3.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
-        "urgency": "中",
-        "audience": "个人用户",
         "evidence": "关键词命中 1 项"
       },
       {
@@ -536,49 +549,10 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "[BUG][CLAUDE-MACHINE] roosync_config collect scope:user — masquage par NOM de clé : un credential sous un nom hors liste reste en clair",
-        "url": "https://github.com/jsboige/roo-extensions/issues/5751",
+        "title": "Rekonsiliasi Bank dan Bukti Potong: centang hilang tanpa ditanya, fokus lepas sesudah Selesai, kotak centang tidak menyebut barisnya",
+        "url": "https://github.com/ekoyuliawan/ERP-JSM/issues/333",
         "source": "GitHub Issues",
-        "summary": "## Constat\n\n`roosync_config(collect)` masque les valeurs sensibles **par NOM de clé** seulement.\n\n`mcps/internal/servers/roo-state-manager/src/services/ConfigNormalizationService.ts:20`\n\n```ts\nprivate readonly SENSITIVE_KEYS = ['apiKey', 'token', 'password', 'secret', 'key', 'auth'];\n```\n\net `isSensitiveKey()` fait un `includes` sur ces six chaînes (l.257-259). Une valeur qui est un\n**credential** mais dont le **nom** ne contient aucun de ces mots n'est **jamais masquée** : elle\nsort **en clair*",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[Bug] 振动测量输入通道选择器漏绑通道类型过滤，下拉列表放行声学/电压/Other 等非振动 Math 通道（B100168）",
-        "url": "https://github.com/crysound/OpenTest/issues/1844",
-        "source": "GitHub Issues",
-        "summary": "## 缺陷现象\n在 17 机全量自动化回归（基线 `OpenTest@c7e61cbce` / `OpenTest-Plugins-Internal@56a95bc4`）执行 `B100168`（“振动测量 · 输入候选按类型区分同名单位”，主机 `i3-10`）时：\n1. 在工程中基于振动物理输入 `Ch1(X)` 新建 4 条 Math 通道：\n   - `Math1(A)`：声学类型（`channelType=2`）\n   - `Math2(E)`：电压类型（`channelType=1`）\n   - `Math3(V)`：振动类型（`channelType=0`）\n   - `Math4(O)`：Other 类型（`channelType=5`）\n2. 打开振动测量设置的输入通道下拉选择器（`data-testid=\"vibration-input-settings\"`），下拉候选返回了全部 6 条通道：\n   `X`、`Ch2`、`A`（声学）、`E`（电压）、`V`（振动）、`O`（Other），均为 `disabled: false` 可选态，未按振动通道类型过滤。\n\n#",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "The \"Remove this watch?\" dialog opens in the top-left corner",
-        "url": "https://github.com/chrisbanes/cab/issues/2335",
-        "source": "GitHub Issues",
-        "summary": "## Problem\n\nThe \"Remove this watch?\" confirmation opens in the top-left corner instead of the centre. `.watch-confirm` (`assistant/web/src/assistant.css:510`, at 79336a16d) sets no margin, so the dialog's default centring is likely lost. Reported by the #2304 task lead; not reproduced separately.\n\n## Acceptance criteria\n\n- The dialog opens centred on desktop and phone widths.\n\n## Current status\n\nNot started.\n\n<!-- orchestrate-follow-up: cab-2304/f1 depth 1 -->",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "Other agent providers: OpenRouter, local Ollama or an OpenAI-compatible URL for new sessions",
-        "url": "https://github.com/cvillarr23/devbox/issues/415",
-        "source": "GitHub Issues",
-        "summary": "Parent epic: #339 (harness-neutral agents; moved from #367, structured notes). Design (#398 spike, v4): https://claude.ai/artifact/Aof4ZC8pzNt7y46iShD89n. Related: #379 (assist LLM provider).\n\n**Objective:** the New session form offers Agent = Claude | Codex | Other. Other covers OpenRouter, a local Ollama, or any OpenAI-compatible URL. Keys come from the secret store (OpenBao/Vault, #365/#366), and the model is picked in a combobox filled from the provider's model list.\n\n**Needs:** a runtime pa",
+        "summary": "> *Dibuat oleh AI dari review `/implement #286`.*\n\nSpec: Antarmuka F2 tahap 1 (#262). Ketiganya sudah ada sebelum #286. Butir 2 dibaca dari kode, belum direproduksi.\n\n1. **Meninggalkan detail Rekonsiliasi Bank membuang centang dan saldo rekening koran yang belum disimpan, tanpa pertanyaan** (cerita 41). Halaman memberi tahu \"belum disimpan\", tetapi tidak memakai `useUnsavedChanges`. Berdampingan dengan #305, yang hanya menyebut dialog dan dua form pengaturan.\n2. **Fokus lepas sesudah Selesai dan",
         "score": 1.0,
         "tags": [],
         "published": "",
@@ -586,6 +560,19 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Bagan Akun: tombol buka-tutup pohon tidak menyebut Akunnya",
+        "url": "https://github.com/ekoyuliawan/ERP-JSM/issues/346",
+        "source": "GitHub Issues",
+        "summary": "> *Dibuat oleh AI dari review `/implement #285`.*\n\nSpec: Antarmuka F2 tahap 1 (#262).\n\nDi `/finance/accounts`, tombol buka-tutup tiap Akun Header memakai nama bawaan AntD, sama di semua baris. Pembaca layar tidak bisa membedakan cabang mana yang dibuka atau ditutup (`coding-standards.md` §3 Penilaian UI butir 8). #285 baru menamai tombol Ubah per Akun.\n\nSudah ada sebelum #285. Dibaca dari kode, belum direproduksi dengan pembaca layar.",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
       },
       {
         "title": "Error: Could not start a new session in Selenium",
@@ -601,30 +588,43 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-        "url": "https://news.ycombinator.com/item?id=51039438",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://news.ycombinator.com/item?id=51051189",
         "source": "Hacker News",
-        "summary": "&gt; What am I missing? Welp, Glimmer is sort of dumb for the price of ~230$&#x2F;month. I&#x27;ve checked <a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;articles&#x2F;muse-glimmer\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;articles&#x2F;muse-glimmer</a>. As a result, agents will require way more handholding, setting guardrails and all other sorts of llm-ops activities. Tbh that&#x27;s quite tiresome On the bright side, 3K$ in 3 years will cost less in than 3K$ now :)",
+        "summary": "I&#x27;m sad that your story didn&#x27;t have another AI agent place the call and argue for you as I feel like that one&#x27;s next.",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "价格与付费",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51051008",
+        "source": "Hacker News",
+        "summary": "You have a lot of faith in these companies. It’s like Microsoft where everyone was like “well they’re a huge conglomerate and handle super sensitive data so their internal practices must be good” when essentially they stored their master keys in plaintext somewhere for years. And at the same time they sell cloud HSM! So let’s not jump to conclusions, whenever I read how people at Anthropic apparently work internally with AI agents (like “oh I can’t even keep up with what my agents are doing all ",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
         "urgency": "中",
         "audience": "个人用户",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 3 项"
       }
     ],
     "category_counts": {
-      "集成与兼容": 3,
-      "其他": 3,
-      "可靠性与质量": 4,
-      "隐私与合规": 1,
-      "价格与付费": 1
+      "价格与付费": 1,
+      "集成与兼容": 2,
+      "隐私与合规": 2,
+      "其他": 4,
+      "可靠性与质量": 3
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「其他」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「可靠性与质量」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
