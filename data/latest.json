@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 23:49 CST",
+  "generated_at": "2026-12-28 00:29 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,168 +273,168 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 511432,
+      "score": 512428,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-26T15:49:37Z"
+      "published": "2026-12-27T16:29:37Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396850,
+      "score": 396912,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-26T15:49:43Z"
+      "published": "2026-12-27T16:17:09Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 343996,
+      "score": 344412,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-26T15:48:45Z"
+      "published": "2026-12-27T16:28:39Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 329452,
+      "score": 330218,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-26T15:47:56Z"
+      "published": "2026-12-27T16:29:23Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 276389,
+      "score": 276617,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-26T15:46:03Z"
+      "published": "2026-12-27T16:29:41Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 276389,
+      "score": 276617,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-26T15:46:03Z"
+      "published": "2026-12-27T16:29:41Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 224209,
+      "score": 224517,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-26T15:43:20Z"
+      "published": "2026-12-27T16:24:20Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 224209,
+      "score": 224517,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-26T15:43:20Z"
+      "published": "2026-12-27T16:24:20Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 219973,
+      "score": 220413,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-26T15:48:10Z"
+      "published": "2026-12-27T16:22:52Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 215621,
+      "score": 215724,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-26T15:40:13Z"
+      "published": "2026-12-27T16:17:56Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 191490,
+      "score": 191595,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-26T15:48:32Z"
+      "published": "2026-12-27T16:19:52Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188739,
+      "score": 188761,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-26T15:48:36Z"
+      "published": "2026-12-27T15:32:01Z"
     }
   ],
   "stocks": [
@@ -458,19 +458,6 @@
   "information_gap": {
     "items": [
       {
-        "title": "feat(host,models): 支持接入专用决策模型（Google createDecision / 各厂商 Decision & Guardrail 接口）",
-        "url": "https://github.com/hongfaqiu/rokbot/issues/366",
-        "source": "GitHub Issues",
-        "summary": "## 背景与需求\n\n随着各模型厂商陆续推出专门面向分类、风控、审核与快速路由的**专用决策模型（Decision / Guardrail / Moderation / Classifier Models）**，例如：\n\n- **Google AI Studio**：`gemini-decision-1`、`gemini-decision-2`（`input_token_limit: 262144`、`output_token_limit: 1`、`supported_generation_methods: [\"createDecision\"]`）\n- **OpenAI**：`/v1/moderations`（`omni-moderation-latest`）\n- **其他厂商**：Cohere / Jina `/v1/rerank`、Guardrails / Content Safety 等专用决策接口\n\n在 Agent / 多 Bot 运维与自动化场景下，这类模型在**安全审核初筛、高危工具放行门控、主动提醒/静默判断、意图与路由分流**等高频低延迟决策点上有显著的速度与成本优势，后",
-        "score": 4.0,
-        "tags": [],
-        "published": "",
-        "category": "集成与兼容",
-        "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 3 项"
-      },
-      {
         "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
         "url": "https://stackoverflow.com/questions/79850215/is-there-a-way-in-mcp-to-stream-a-llm-response-chunk-by-chunk-back-to-the-client",
         "source": "Stack Overflow",
@@ -484,11 +471,24 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Add --help and unknown-argument handling to the verification CLI",
-        "url": "https://github.com/AuraPPH/aurapph-triveni-backend/issues/8",
+        "title": "[Feature]: RFC: Unified Embodied Tools Runtime & Composable Robot Adapters",
+        "url": "https://github.com/RLinf/RPent/issues/550",
         "source": "GitHub Issues",
-        "summary": "## Context\nThe harness CLI (`src/harness/cli.ts`) only accepts an optional sessions number. `--help` currently fails as an invalid number and unknown flags give a confusing error. Contributors running the suite for the first time need clear usage.\n\n## Files to look at\n- `src/harness/cli.ts`\n- `README.md` (running-it section)\n\n## Acceptance criteria\n- `npx tsx src/harness/cli.ts --help` and `-h` print usage, the sessions argument meaning, exit codes, and exit 0 without running the suite.\n- Unknow",
-        "score": 1.0,
+        "summary": "# [Feature]: RFC: Unified Embodied Tools Runtime & Composable Robot Adapters\n\n> **Baseline**: `origin/main@ed2f68d` (2026-12-26) · **Revision**: v5 (Final — 100% aligned with clean zero-deletion PR #551 rebuilt directly on `origin/main@ed2f68d`)\n> **Related PRs & Ecosystem RFCs**:\n> - RPent #530 (Decoupled stateless `ToolSpec` from `Toolkit` and dropped `pydantic_ai` from `rpent/tools/`)\n> - RPent #507 (Preserved `CameraMetadata` across robot observations)\n> - RPent #535 (Added pure-NumPy `rpent",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 8 项"
+      },
+      {
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51075427",
+        "source": "Hacker News",
+        "summary": "I know one that&#x27;s local models (so not to harm GDPR by releasing data) and uses it for AI assisted rather agentic coding, with the idea of speeding up rather than writing code, ie professional. I know another that&#x27;s re-written loads of projects in Next, which are now broken and the Next never patched. Sloptastic.",
+        "score": 0.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
@@ -497,29 +497,29 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Opus 5.6 and Sonnet 5.6",
-        "url": "https://news.ycombinator.com/item?id=50999520",
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "url": "https://news.ycombinator.com/item?id=51075295",
         "source": "Hacker News",
-        "summary": "I would like to see them share AI safety research to the world as a way of unblocking global progress in AI rather than having them be the only ones self evaluated as responsible enough to handle the frontier. They could possibly turn AI safety into a product they sell to labs and businesses running AI automation workflows. The OpenAI poetry daughter goal drift incident for example, they could sell tools that prevent that from happening through deep harness and inference safety integrations.",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "易用性与流程",
-        "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-        "url": "https://news.ycombinator.com/item?id=51061671",
-        "source": "Hacker News",
-        "summary": "This is a problem of their own creation so Blizzard deserves zero sympathy here. They decided to keep the game locked down with online requirements. For the past few years the SC2 ladder has become increasingly broken and Blizzard is wholly uninterested in moderation. They could allow third party ladders for the community to self organize and to keep the game alive. If they don&#x27;t want to moderate custom maps they should let the community build their own integrated platforms. Brood War is ac",
+        "summary": "Genuine question, I&#x27;m not a crypo&#x2F;security savvy guy so I&#x27;m probably asking something dumb, correct me gently if my assumption is incorrect. Also, this is more a comment on the usual comments on this kind of article, not on the article itself. Here I go anyway: I wonder why people assume AI is magical, in the sense &quot;it will always create a breakthrough in &lt;topic&gt;, if not the current model then the next one&quot;. In my mind, good crypto, if based on sound math, should b",
         "score": 0.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "团队/企业",
+        "audience": "个人用户",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
+        "url": "https://news.ycombinator.com/item?id=51074766",
+        "source": "Hacker News",
+        "summary": "I am the author and posting from my &quot;work&quot; account. Yes, the two-sided cold start is the hardest part of this platform, and perhaps any marketplace-type platform, and I agree that few people would sign up and add credit card details just for trash pickup reminders. However, this is exactly the problem I&#x27;m trying to solve, namely lowering the bar for people to try and use early-stage or narrowly scoped services. The idea is that once customers have signed up for one service, trying",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
         "evidence": "关键词命中 1 项"
       },
       {
@@ -536,17 +536,30 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "[P1] Add end-to-end agent observability, tracing, and cost attribution",
-        "url": "https://github.com/aliahsan9/BusinessOS/issues/46",
+        "title": "待ち時間に別計画の実行可能な工程を進め、元の目標への復帰と優先順位を守る",
+        "url": "https://github.com/stillshore-chirp/mc-bot-egent-practice-2/issues/478",
         "source": "GitHub Issues",
-        "summary": "## Goal\n\nProvide a trustworthy execution history for every agent run, including tool calls, handoffs, model usage, latency, failures, and estimated cost.\n\n## Existing code to inspect\n\n- `BusinessOS.Infrastructure/AI/Agents/Runtime/AgentActionLogger.cs`\n- Existing Serilog configuration and logging conventions.\n- Agent workflow run/step entities and AI usage tracking.\n\n## Scope\n\n- Define a correlation/trace model spanning workflow, agent, LLM call, tool invocation, and delegated task.\n- Record pro",
-        "score": 7.0,
+        "summary": "## 利用者が求める成果\n\n複数の仕事を持つBotが、目の前の一工程を待つ間に他の仕事を進め、条件が整えば中断した目標に戻れるようにする。\n\n## 背景と観測事実\n\n操作の空白は4時間で毎時17回ずつ60秒を超えた。12:04台は同じ探索の再開待ちが繰り返された。[休止設定](https://github.com/stillshore-chirp/mc-bot-egent-practice-2/blob/89974b7757a4a6dc6dc34ec90d3a04f5d279a2eb/src/control/prospect.ts#L685-L700)には通常180秒の待機と20秒後の再検討があり、[生活作業の代替候補](https://github.com/stillshore-chirp/mc-bot-egent-practice-2/blob/89974b7757a4a6dc6dc34ec90d3a04f5d279a2eb/src/control/provision.ts#L2370-L2493)もある。どの候補がその時点で安全に可能だったかを全時間で断定できる記録はない。\n\n#",
+        "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "隐私与合规",
         "urgency": "中",
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Embed deterministic Python scripts in pick-*, static review-*, and setup-environment skills",
+        "url": "https://github.com/mojo-molotov/ocarina-holy-book/issues/11",
+        "source": "GitHub Issues",
+        "summary": "## Context\nSeveral skills currently instruct the LLM in prose to perform 100% deterministic tasks (sorting files by `mtime`, cross-referencing `.ocarina_logs_*` with flat screenshots, AST/grep scans, copying skills and concatenating `CLAUDE.md` appendices). Moving deterministic extraction to embedded scripts (`scripts/`) reduces token burn, eliminates parsing mistakes, and keeps the LLM focused on judgment and recommendations (*surface, don't apply*).\n\n## Scope\nAdd self-contained, zero-dependenc",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
         "audience": "开发者",
-        "evidence": "关键词命中 3 项"
+        "evidence": "关键词命中 0 项"
       },
       {
         "title": "Can anybody suggest another method to split a large Excel file into multiple files in any tool other than VBA?",
@@ -575,52 +588,39 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-        "url": "https://news.ycombinator.com/item?id=51062323",
+        "title": "A model up to 800x cheaper beats frontier models at motion design",
+        "url": "https://news.ycombinator.com/item?id=51075345",
         "source": "Hacker News",
-        "summary": "You can start using OpenClaw, Hermes or AgentOS, a kind of personal AI agent, it will work like a proactive agent and cost lots token than just question&#x2F;answer&#x2F;coding. You can setup that agent to use claude_cli or codex_cli that linked with your subscription. Then setup cron job to daily check, update code, auto review PR, auto scan security for your multi repos. For above case I think you can burn all your claude Max sub a week",
+        "summary": "Despite what many of the headlines claim, the frontier models still suck at design. When you add motion to it, it becomes a slop fest so fast. My goal is to fix this. The first step is Iris. Think of it like GitHub Copilot but for animation. As you&#x27;re working, it suggests what to do next. And this is just the MVP. Here&#x27;s what happens when one animation is removed from a finished shot and the AI has to guess what was missing (% close to putting it back, and suggestions per $1). <pre><co",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "价格与付费",
+        "category": "需求缺口",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "We are investigating a security incident affecting the Gem platform",
-        "url": "https://news.ycombinator.com/item?id=51062313",
+        "title": "Ask HN: What is with the whole stop reading code posts?",
+        "url": "https://news.ycombinator.com/item?id=51075311",
         "source": "Hacker News",
-        "summary": "&gt;&gt;  This confirms that AI-backed attacks are extremely dangerous Stunning conclusion. :-) Since for all these attacks, not a single security forensic analysis team published a SINGLE tech report of ANY of these security incidents...how did you conclude this? Does a CURL call tastes different when it comes from an Agent?",
+        "summary": "I still have to read the code, but just because of the requirement of my technical leader. But recently I have successfully persuaded him to not review the codes as carefully as before, because I have well introduced the way of software factory to him. Like in ten years, if we ship the codes ten times faster than currently, then one thousand times faster than currently, then how do you have enough time to review the codes? Which means you don&#x27;t need to review the codes. Right now, because t",
         "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
+        "category": "易用性与流程",
         "urgency": "中",
-        "audience": "团队/企业",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "End of an Era",
-        "url": "https://news.ycombinator.com/item?id=51062234",
-        "source": "Hacker News",
-        "summary": "Games are easy to build for AI because it is remix known code and assets. Business problems solve issues that aren&#x27;t encoded anywhere - you need to dump an entire reasoning chain into a prompt or specify every detail manually to get it right.",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
         "audience": "开发者",
-        "evidence": "关键词命中 0 项"
+        "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
       "集成与兼容": 3,
       "可靠性与质量": 3,
-      "易用性与流程": 1,
       "其他": 3,
-      "价格与付费": 1,
-      "隐私与合规": 1
+      "隐私与合规": 1,
+      "需求缺口": 1,
+      "易用性与流程": 1
     },
     "next_actions": [
       "优先验证「集成与兼容」：今天出现 3 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
