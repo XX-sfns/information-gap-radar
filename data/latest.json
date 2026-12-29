@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 04:15 CST",
+  "generated_at": "2026-12-30 01:29 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,202 +273,228 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 513950,
+      "score": 515322,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-28T20:15:00Z"
+      "published": "2026-12-29T17:27:03Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 396986,
+      "score": 397024,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-28T20:09:06Z"
+      "published": "2026-12-29T17:20:53Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 344987,
+      "score": 345476,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-28T20:15:22Z"
+      "published": "2026-12-29T17:27:11Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 330951,
+      "score": 331580,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-28T20:08:58Z"
+      "published": "2026-12-29T17:27:38Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 276931,
+      "score": 277324,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-28T20:01:12Z"
+      "published": "2026-12-29T17:27:16Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 276931,
+      "score": 277324,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-28T20:01:12Z"
+      "published": "2026-12-29T17:27:16Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 224980,
+      "score": 225409,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-28T20:15:08Z"
+      "published": "2026-12-29T17:27:04Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 224980,
+      "score": 225409,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-28T20:15:08Z"
+      "published": "2026-12-29T17:27:04Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 221095,
+      "score": 221708,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-28T20:12:44Z"
+      "published": "2026-12-29T17:26:40Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 215843,
+      "score": 215956,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-28T19:22:51Z"
+      "published": "2026-12-29T17:28:16Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 191737,
+      "score": 191845,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-28T20:06:51Z"
+      "published": "2026-12-29T17:26:52Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188798,
+      "score": 188821,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-28T19:32:35Z"
+      "published": "2026-12-29T17:11:03Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 142.12,
-      "change_percent": 0.2,
+      "price": 140.19,
+      "change_percent": -1.17,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.20%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -1.17%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1531.49,
-      "change_percent": 0.31,
+      "price": 1528.0,
+      "change_percent": -0.23,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.31%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 -0.23%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "[Bug]: OpenAI, Anthropic and other providers cannot be used through a SOCKS proxy",
-        "url": "https://github.com/kollaborai/kollab/issues/3608",
+        "title": "Report-only trial of SkillSpector (static, offline) on the skills we ship",
+        "url": "https://github.com/TiesL/spec-driven-guardrails/issues/1171",
         "source": "GitHub Issues",
-        "summary": "<!-- agent-note -->\n## Summary\n\nOpenAI, Anthropic, Gemini, OpenRouter and Azure cannot be used on a computer whose proxy is a SOCKS proxy (`ALL_PROXY=socks5://...`, as many VPN and proxy apps set it).\n\n## Steps to reproduce\n\n1. Set `ALL_PROXY=socks5://127.0.0.1:1080` and start Kollab.\n2. Send a message with one of these providers.\n\n## Expected behavior\n\nThe provider is reached through the proxy.\n\n## Actual behavior\n\nCreating the HTTP client fails: `ImportError: Using SOCKS proxy, but the 'socksi",
-        "score": 5.0,
+        "summary": "## Description\n\nDecision 218 (maintainer, 2026-12-26): \"D218: 3 plus the reviewer checklist\". Part of option 3: a report-only trial of SkillSpector in static mode on the skills we ship. Release after v0.14.0. Related: #748, which holds the threat model; this trial is aimed at part of T3 (an agent talked into harm) and T4 (a bad hook or skill reaches adopters).\n\n**Order (set by the manager):** fourth and last, after #748, the reviewer checklist and the zizmor trial.\n\n\"The skills we ship\" means ev",
+        "score": 42.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Regression after v0.2.1: Repeated ESP_GATT_ERROR (status=133) and TimeoutError on EasyTouch 351",
+        "url": "https://github.com/k3vmcd/ha-micro-air-easytouch/issues/66",
+        "source": "GitHub Issues",
+        "summary": "### What happened, and what did you expect?\n\n### Summary\nAfter updating past `v0.2.1`, my single-zone Micro-Air EasyTouch 351 fails to maintain a BLE connection and throws continuous `ESP_GATT_ERROR` (`status=133`) and `TimeoutError` logs across all available Bluetooth adapters. Reverting back to `v0.2.1` immediately resolves the issue and restores normal operation.\n\n### Environment\n- **Thermostat:** Micro-Air EasyTouch 351 (Single zone: `[0]`)\n- **Working Version:** `v0.2.1`\n- **Broken Version:",
+        "score": 7.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
         "audience": "个人用户",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 3 项"
+      },
+      {
+        "title": "feat(review): 确定性前置扫描、权威 Check Run、PR 分层导读/一键补丁及受控正式 APPROVED",
+        "url": "https://github.com/ThinkFlowLab/LaunchPad/issues/44",
+        "source": "GitHub Issues",
+        "summary": "## 背景与目标\n\n当前 LaunchPad 的 PR 检视存在四个影响落地效率与信任度的短板：\n1. 只发表 `COMMENTED` 评审，既无法作为 GitHub 分支保护 / Ruleset 的必需绿灯检查，也无法计入“非作者至少 1 票正式 `APPROVED`”规则；\n2. 凭据泄漏、高危静态安全模式与机械静态错误缺少**挡在 LLM 前面的确定性秒级扫描层**，既缺少独立安全信号又浪费模型 Token；\n3. 面对中大型 PR，人类审校者往往要先花大量时间通读几十个文件才能搞清改动全貌与需求是否漏实现；\n4. 对于明确的局部小修复，行内评论尚未优先给出 GitHub 原生一键可采纳的 `suggestion` 补丁块。\n\n本 Issue 对应 PR 效率跃升体系的**可信信号与高效率审校底座**：让确定性检查先行、LLM 专注深层语义、输出权威 Check Run 与面向人类审校的导读/一键修复体验，并在六重安全闸门下支持项目按需开启受控正式 `APPROVED`。\n\n---\n\n## 核心功能\n\n### 1. 确定性前置检查层（挡在 LLM 前面，零模型成本）\n- 在项目电",
+        "score": 5.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 3 项"
       },
       {
         "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
@@ -484,17 +510,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Ask HN: What are you building in your Christmas holidays?",
-        "url": "https://news.ycombinator.com/item?id=51090326",
-        "source": "Hacker News",
-        "summary": "Components. A full react word processor component that is focused on collaborative editing for work to replace our third party component that is kind of abandoned and has a lot of bugs (been at it awhile and yes it&#x27;s 95% ai coded). A workbook style component to be able to let clients build their own custom reports and leave me alone. Development purely driven from removing either direct support, broken components or custom code for clients.",
-        "score": 0.0,
+        "title": "Tracking: nvosd next to BlueStore and SeaStore, and which pull request closed what",
+        "url": "https://github.com/Amitgb14/nvosd/issues/80",
+        "source": "GitHub Issues",
+        "summary": "What nvosd lacks next to BlueStore and SeaStore (Ceph v21.2.0), the ticket for each gap, and which pull request closed which ticket. Found by reading the code of `main` at 4413e73, Ceph's source and the docs; not measured unless a ticket says so. #19 tracks readiness for large clusters, #51 has the details for NvStore.\n\n## Gaps\n\n| Area | BlueStore | SeaStore | nvosd's store | Ticket |\n|---|---|---|---|---|\n| Checksums on client reads | every read | on read (full check optional) | NvStore: yes. `",
+        "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "价格与付费",
         "urgency": "高",
         "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "How to create a new gym environment in OpenAI?",
@@ -523,43 +549,17 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Draft plans at high reasoning by default, show the elapsed time, and let the owner stop a draft",
-        "url": "https://github.com/mcbelton/proofkin/issues/4412",
+        "title": "[AI / Finance] Add hybrid AI payment reconciliation matcher for unmatched Pix, Mercado Pago & Conta Azul receivables",
+        "url": "https://github.com/asleugim/erp-sidecar/issues/37",
         "source": "GitHub Issues",
-        "summary": "**boss**'s plan 4566 (run `20261228-121935-8971e`), tracked by Proofkin: each step is a sub-issue, and the board follows the run.\n\n**About**\n\nDraft plans at high reasoning by default, show the elapsed time, and let the owner stop a draft\n**Now**\nThe Describe tab of the New plan page drafts at the agent's default reasoning for tasks, which is max on the boss. Drafts at max have taken 10 to 60 minutes, and one never returned; at high they take 1.5 to 5 minutes. While a draft runs, the page doesn't",
-        "score": 4.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Custom model check falsely rejects GGUF repos when Hugging Face API omits repo-level gguf metadata",
-        "url": "https://github.com/amd/gaia/issues/12051",
-        "source": "GitHub Issues",
-        "summary": "## Summary\n\nAdding a Hugging Face GGUF repo that organizes weights in nested subfolders (such as `huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF`) fails GAIA's pre-flight check with a false-positive \"base model\" error, even though the GGUF files themselves contain a valid chat template and supported architecture.\n\n## Reproduction\n\n1. Open GAIA → **Models** → **Add a model from Hugging Face**.\n2. Paste `https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF` (or `https://huggingf",
+        "summary": "## Context\n\n`vw_payment_reconciliation` automatically matches 85–90% of ERP orders against **Mercado Pago** and **Bacen Pix** payments using exact `external_reference` or `txid` joins. The remaining 10–15% — where finance teams spend hours manually every day — are edge cases:\n- Direct Pix transfers to a static key **without `txid`** (only payer name, date, and amount)\n- Partial or combined payments covering multiple invoices/orders\n- Small rounding, shipping, or gateway fee discrepancies (`AMOUN",
         "score": 2.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "集成与兼容",
         "urgency": "中",
         "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "[http] Set independent line and event byte limits on an SSE parser",
-        "url": "https://github.com/anomalyco/blood/issues/2099",
-        "source": "GitHub Issues",
-        "summary": "A stream of small notifications can stay open indefinitely. A cap on the whole response eventually cuts off a healthy stream. Checking each returned event comes too late to bound the memory used while parsing it.\n\n`SseParser` has [fixed limits of 1 MiB per line and 4 MiB for event data](https://github.com/anomalyco/blood/blob/fb47cee867e3d19cbf4ea642ae93f91d2d0f9186/pkg/http/sse.blood#L8-L14). A caller should be able to set smaller limits independently on each parser and tell which limit was exc",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "个人用户",
-        "evidence": "关键词命中 1 项"
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "How can I decode a QR code from a local image file (.png) in JS?",
@@ -588,14 +588,14 @@
         "evidence": "关键词命中 0 项"
       },
       {
-        "title": "A meeting recorded after the chapter reaches its AI limit is deleted, and nobody is warned first",
-        "url": "https://github.com/frapplive/Frapp/issues/8890",
-        "source": "GitHub Issues",
-        "summary": "Asked by: nobody yet. Found by Claude on 2026-12-23 while checking what the marketing site can say about recording (#8871).\nEpic: #427 (full, so this isn't attached to it as a sub-issue)\n\n### Agent brief\ndepth:deep\n\n## Problem\n\nWhen a chapter has used up its Frapp Intelligence for the month, an officer can still record a whole meeting. The recording uploads, the phone drops its own copy once the server confirms it, the transcription is refused for the spend cap, and the audio is deleted. The off",
+        "title": "Cloud management controller initialization aborted as CBCM is not enabled. - How to solve this problem?",
+        "url": "https://stackoverflow.com/questions/76607177/cloud-management-controller-initialization-aborted-as-cbcm-is-not-enabled-how",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm wanting to use web automation in python, with selenium, I'm currently using Microsoft Edge as a browser, but whenever I run my code, this error appears and opens a new Microsoft Edge window for a few seconds, then closes right away.</p>\n<p>Python version I use: Python 3.11\nMicrosoft Edge and MS Edge WebDriver Version: 114.0.1823.67\nSelenium Version: 4.10.0</p>\n<p>I've tried using Google Chrome too, but the same error happens.</p>\n<p>Code:</p>\n<pre class=\"lang-py prettyprint-override\"><cod",
         "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
@@ -615,14 +615,16 @@
       }
     ],
     "category_counts": {
-      "可靠性与质量": 8,
+      "隐私与合规": 2,
+      "可靠性与质量": 5,
       "集成与兼容": 2,
+      "价格与付费": 1,
       "其他": 2
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 8 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
