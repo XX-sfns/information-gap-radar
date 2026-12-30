@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 01:29 CST",
+  "generated_at": "2026-12-31 03:36 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,225 +273,212 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 515322,
+      "score": 516986,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-29T17:27:03Z"
+      "published": "2026-12-30T19:36:16Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 397024,
+      "score": 397128,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-29T17:20:53Z"
+      "published": "2026-12-30T19:35:23Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 345476,
+      "score": 346015,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-29T17:27:11Z"
+      "published": "2026-12-30T19:34:45Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 331580,
+      "score": 332142,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-29T17:27:38Z"
+      "published": "2026-12-30T19:36:13Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 277324,
+      "score": 278094,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-29T17:27:16Z"
+      "published": "2026-12-30T19:34:58Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 277324,
+      "score": 278094,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-29T17:27:16Z"
+      "published": "2026-12-30T19:34:58Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 225409,
+      "score": 226198,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-29T17:27:04Z"
+      "published": "2026-12-30T19:30:38Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 225409,
+      "score": 226198,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-29T17:27:04Z"
+      "published": "2026-12-30T19:30:38Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 221708,
+      "score": 222564,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-29T17:26:40Z"
+      "published": "2026-12-30T19:36:04Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 215956,
+      "score": 216058,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-29T17:28:16Z"
+      "published": "2026-12-30T19:30:26Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 191845,
+      "score": 191955,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-29T17:26:52Z"
+      "published": "2026-12-30T19:31:54Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188821,
+      "score": 188830,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-29T17:11:03Z"
+      "published": "2026-12-30T19:30:19Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 140.19,
-      "change_percent": -1.17,
-      "signal": "观望",
-      "rationale": "近一交易日涨跌 -1.17%；只作信息展示，不构成投资建议。"
+      "price": 135.37,
+      "change_percent": -3.38,
+      "signal": "谨慎",
+      "rationale": "近一交易日涨跌 -3.38%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1528.0,
-      "change_percent": -0.23,
+      "price": 1532.0,
+      "change_percent": 0.26,
       "signal": "观望",
-      "rationale": "近一交易日涨跌 -0.23%；只作信息展示，不构成投资建议。"
+      "rationale": "近一交易日涨跌 +0.26%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "Report-only trial of SkillSpector (static, offline) on the skills we ship",
-        "url": "https://github.com/TiesL/spec-driven-guardrails/issues/1171",
+        "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+        "url": "https://github.com/openai/codex/issues/58530",
         "source": "GitHub Issues",
-        "summary": "## Description\n\nDecision 218 (maintainer, 2026-12-26): \"D218: 3 plus the reviewer checklist\". Part of option 3: a report-only trial of SkillSpector in static mode on the skills we ship. Release after v0.14.0. Related: #748, which holds the threat model; this trial is aimed at part of T3 (an agent talked into harm) and T4 (a bad hook or skill reaches adopters).\n\n**Order (set by the manager):** fourth and last, after #748, the reviewer checklist and the zizmor trial.\n\n\"The skills we ship\" means ev",
-        "score": 42.0,
+        "summary": "## Executive summary\n\nThank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator.\n\n**Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a long agent session. I would welcome a shared allowance if it preserves or improves the practical capacity available ",
+        "score": 280.0,
         "tags": [],
         "published": "",
-        "category": "隐私与合规",
+        "category": "价格与付费",
         "urgency": "高",
-        "audience": "个人用户",
+        "audience": "开发者",
         "evidence": "关键词命中 2 项"
       },
       {
-        "title": "Regression after v0.2.1: Repeated ESP_GATT_ERROR (status=133) and TimeoutError on EasyTouch 351",
-        "url": "https://github.com/k3vmcd/ha-micro-air-easytouch/issues/66",
+        "title": "[GOAL] Dependency refresh: latest stable Dart/Flutter/npm packages + cupertino_http 3.x crash fix",
+        "url": "https://github.com/IstiN/flutter_agent_harness/issues/2875",
         "source": "GitHub Issues",
-        "summary": "### What happened, and what did you expect?\n\n### Summary\nAfter updating past `v0.2.1`, my single-zone Micro-Air EasyTouch 351 fails to maintain a BLE connection and throws continuous `ESP_GATT_ERROR` (`status=133`) and `TimeoutError` logs across all available Bluetooth adapters. Reverting back to `v0.2.1` immediately resolves the issue and restores normal operation.\n\n### Environment\n- **Thermostat:** Micro-Air EasyTouch 351 (Single zone: `[0]`)\n- **Working Version:** `v0.2.1`\n- **Broken Version:",
+        "summary": "## Goal — Dependency refresh to latest stable across the repo (v1)\n\n**Every platform manifest in flutter_agent resolves to its latest stable compatible dependency set** — and the one known crash-causing outlier (`cupertino_http 2.4.0`) is upgraded to ≥3.1.0 first — with major-version jumps treated as explicit, separately verified migrations rather than a blind `pub upgrade`.\n\nAudit date: 2026-12-30. Toolchain on the build machine: Flutter 3.50.4 / Dart 3.14.4; repo SDK floors are Dart 3.12.x (iO",
         "score": 7.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
-        "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 3 项"
-      },
-      {
-        "title": "feat(review): 确定性前置扫描、权威 Check Run、PR 分层导读/一键补丁及受控正式 APPROVED",
-        "url": "https://github.com/ThinkFlowLab/LaunchPad/issues/44",
-        "source": "GitHub Issues",
-        "summary": "## 背景与目标\n\n当前 LaunchPad 的 PR 检视存在四个影响落地效率与信任度的短板：\n1. 只发表 `COMMENTED` 评审，既无法作为 GitHub 分支保护 / Ruleset 的必需绿灯检查，也无法计入“非作者至少 1 票正式 `APPROVED`”规则；\n2. 凭据泄漏、高危静态安全模式与机械静态错误缺少**挡在 LLM 前面的确定性秒级扫描层**，既缺少独立安全信号又浪费模型 Token；\n3. 面对中大型 PR，人类审校者往往要先花大量时间通读几十个文件才能搞清改动全貌与需求是否漏实现；\n4. 对于明确的局部小修复，行内评论尚未优先给出 GitHub 原生一键可采纳的 `suggestion` 补丁块。\n\n本 Issue 对应 PR 效率跃升体系的**可信信号与高效率审校底座**：让确定性检查先行、LLM 专注深层语义、输出权威 Check Run 与面向人类审校的导读/一键修复体验，并在六重安全闸门下支持项目按需开启受控正式 `APPROVED`。\n\n---\n\n## 核心功能\n\n### 1. 确定性前置检查层（挡在 LLM 前面，零模型成本）\n- 在项目电",
-        "score": 5.0,
-        "tags": [],
-        "published": "",
-        "category": "隐私与合规",
+        "category": "集成与兼容",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 3 项"
@@ -510,30 +497,56 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Tracking: nvosd next to BlueStore and SeaStore, and which pull request closed what",
-        "url": "https://github.com/Amitgb14/nvosd/issues/80",
-        "source": "GitHub Issues",
-        "summary": "What nvosd lacks next to BlueStore and SeaStore (Ceph v21.2.0), the ticket for each gap, and which pull request closed which ticket. Found by reading the code of `main` at 4413e73, Ceph's source and the docs; not measured unless a ticket says so. #19 tracks readiness for large clusters, #51 has the details for NvStore.\n\n## Gaps\n\n| Area | BlueStore | SeaStore | nvosd's store | Ticket |\n|---|---|---|---|---|\n| Checksums on client reads | every read | on read (full check optional) | NvStore: yes. `",
-        "score": 1.0,
+        "title": "Ladybird is now available for Windows",
+        "url": "https://news.ycombinator.com/item?id=51122966",
+        "source": "Hacker News",
+        "summary": "Sure, but donors of any size can and do choose to not renew frequently. Even OpenSSL gave up on exclusively relying on donations and now has a for-profit commercial arm that supports the majority of the project: openssl-corporation.org&#x2F;blog&#x2F;2023-08-08-finances.html Aside from the inconsistent donors, problem #2 with a predominantly donation-driven project is that you end up becoming highly dependent on a few major donors like Cloudflare who may attempt to exert their influence on Ladyb",
+        "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "价格与付费",
+        "category": "其他",
+        "urgency": "高",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Disaster recovery on a node with another IP or name: remote appliances refuse the restored control plane, and the documented Re-key cannot reach them",
+        "url": "https://github.com/spatiumnorth/spatiumddi/issues/7261",
+        "source": "GitHub Issues",
+        "summary": "## What happens\n\nThe control plane is lost. It is installed again on a node with another IP or name, and the backup is restored. Remote DNS and DHCP appliances are still running.\n\n- The restore keeps the new install's appliance CA (`backend/app/services/backup/appliance_identity.py`, ~318-331). The remote appliances hold the CA of the old one.\n- The restored self-signed Web UI certificate does not cover the new name and IP, so it is made again (`backend/app/services/appliance/bootstrap.py`, ~151",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "How to create a new gym environment in OpenAI?",
-        "url": "https://stackoverflow.com/questions/45068568/how-to-create-a-new-gym-environment-in-openai",
-        "source": "Stack Overflow",
-        "summary": "<p>I have an assignment to make an AI Agent that will learn to play a video game using ML. I want to create a new environment using OpenAI Gym because I don't want to use an existing environment. How can I create a new, custom Environment?</p>\n<p>Also, is there any other way I can start to develop making AI Agent to play a specific video game without the help of OpenAI Gym?</p>\n",
-        "score": 100.0,
+        "title": "[Studio/L1B] 实现 Context Slimming 瘦身归因对比、Opt-In AST 策略管理与异常回退熔断",
+        "url": "https://github.com/daivelvy/LexWeir/issues/69",
+        "source": "GitHub Issues",
+        "summary": "## 1. 目标与自包含设计基线\n- **要解决什么问题**：\n  MVP 1.1 额度续航页已实现 Token 构成与上下文膨胀定位，但尚无法展示 `#65` Context Slimming 引擎的真实瘦身效果（瘦身前 vs 瘦身后 Token 对比、日志压缩 vs Opt-In AST 折叠的各自贡献），也缺少符合 Opt-In 原则的瘦身策略配置与异常回退可见性。\n- **期望的可观测行为（Before → After）**：\n  - **Before**：`policy.yaml` 与 Studio 尚无 Context Slimming 策略开关，额度页无法拆分展示 `tokens_saved_log_compactor` 与 `tokens_saved_ast_folding` 归因。\n  - **After**：\n    1. **`L1B` 策略配置扩展（严格 Opt-In）**：在 `policy_loader` 支持可选 `context_slimming` 段（`log_compactor_enabled`、`log_compactor_threshold_by",
+        "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Making it lighter, faster and more stable (CPU, RAM, start, Wi-Fi, animations)",
+        "url": "https://github.com/valinet/nbt-aacp/issues/408",
+        "source": "GitHub Issues",
+        "summary": "F3 showed what happens when everybody throws logs and ideas at one problem: it got solved in two days. So let's do the same with speed. I've spent a big part of my time here on making this thing lighter and faster, but there's only so much I can find alone with one car, and I'd like the whole Avengers team on it.\n\nSo this is the one place for everything about it: less CPU, less RAM, faster start, a more stable connection, smoother animations and transitions. Measurements, ideas, theories, stupid",
+        "score": 117.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -549,14 +562,14 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[AI / Finance] Add hybrid AI payment reconciliation matcher for unmatched Pix, Mercado Pago & Conta Azul receivables",
-        "url": "https://github.com/asleugim/erp-sidecar/issues/37",
-        "source": "GitHub Issues",
-        "summary": "## Context\n\n`vw_payment_reconciliation` automatically matches 85–90% of ERP orders against **Mercado Pago** and **Bacen Pix** payments using exact `external_reference` or `txid` joins. The remaining 10–15% — where finance teams spend hours manually every day — are edge cases:\n- Direct Pix transfers to a static key **without `txid`** (only payer name, date, and amount)\n- Partial or combined payments covering multiple invoices/orders\n- Small rounding, shipping, or gateway fee discrepancies (`AMOUN",
-        "score": 2.0,
+        "title": "Selenium clicking a link where the href is javascript:void[0];",
+        "url": "https://stackoverflow.com/questions/16303195/selenium-clicking-a-link-where-the-href-is-javascriptvoid0",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm trying to see if when a link is clicked a report is generated on the page using Selenium WebDriver with Java.</p>\n\n<p>What happens is there are a bunch of links on a page, most of them when clicked go to another page where I have automated filling in the details and submitting the form to check the report is generated. </p>\n\n<p>However, there are three reports that when clicked cause some JS to run and after a few seconds, a new link is displayed on the same page to download the report.</",
+        "score": 3.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 2 项"
@@ -573,19 +586,6 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Can anybody suggest another method to split a large Excel file into multiple files in any tool other than VBA?",
-        "url": "https://stackoverflow.com/questions/80004398/can-anybody-suggest-another-method-to-split-a-large-excel-file-into-multiple-fil",
-        "source": "Stack Overflow",
-        "summary": "<p>I need to split a large Excel file into multiple small files based on the first five digits of the values in a column.</p>\n<p>For example, I have values 1396A0001A,1396A0002A to split based on the first five digits, 1396A, into a separate sheet.</p>\n<p>I have VBA code to do this, but it is taking too much time - 3 hours to split the entire file of 15000 records in a file. Can you suggest any other method to split the file?</p>\n<pre><code>Sub SplitSheetIntoMultipleWorkbooksBasedOnColumn()\n    ",
-        "score": 2.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "低",
-        "audience": "开发者",
-        "evidence": "关键词命中 0 项"
       },
       {
         "title": "Cloud management controller initialization aborted as CBCM is not enabled. - How to solve this problem?",
@@ -615,16 +615,16 @@
       }
     ],
     "category_counts": {
-      "隐私与合规": 2,
-      "可靠性与质量": 5,
-      "集成与兼容": 2,
       "价格与付费": 1,
-      "其他": 2
+      "集成与兼容": 2,
+      "其他": 1,
+      "需求缺口": 1,
+      "可靠性与质量": 7
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「隐私与合规」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 7 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「价格与付费」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
