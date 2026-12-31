@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 03:36 CST",
+  "generated_at": "2027-01-01 01:27 CST",
   "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
   "ai_news": [
     {
@@ -273,212 +273,212 @@
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "score": 516986,
+      "score": 518157,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai",
         "android"
       ],
-      "published": "2026-12-30T19:36:16Z"
+      "published": "2026-12-31T17:26:39Z"
     },
     {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "score": 397128,
+      "score": 397193,
       "tags": [
         "AI/Agent",
         "ai",
         "assistant",
         "crustacean"
       ],
-      "published": "2026-12-30T19:35:23Z"
+      "published": "2026-12-31T17:20:22Z"
     },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "score": 346015,
+      "score": 346506,
       "tags": [
         "AI/Agent",
         "ai",
         "brainstorming",
         "coding"
       ],
-      "published": "2026-12-30T19:34:45Z"
+      "published": "2026-12-31T17:20:22Z"
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 332142,
+      "score": 332592,
       "tags": [
         "AI/Agent",
         "ai-agents",
         "anthropic",
         "claude"
       ],
-      "published": "2026-12-30T19:36:13Z"
+      "published": "2026-12-31T17:23:27Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 278094,
+      "score": 278535,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-30T19:34:58Z"
+      "published": "2026-12-31T17:24:35Z"
     },
     {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
       "summary": "The agent that grows with you",
-      "score": 278094,
+      "score": 278535,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agent",
         "ai-agents"
       ],
-      "published": "2026-12-30T19:34:58Z"
+      "published": "2026-12-31T17:24:35Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 226198,
+      "score": 227116,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-30T19:30:38Z"
+      "published": "2026-12-31T17:27:11Z"
     },
     {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "score": 226198,
+      "score": 227116,
       "tags": [
         "AI/Agent",
         "ai",
         "ai-agents",
         "ai-crawler"
       ],
-      "published": "2026-12-30T19:30:38Z"
+      "published": "2026-12-31T17:27:11Z"
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 222564,
+      "score": 223126,
       "tags": [
         "AI/Agent",
         "agent-skills",
         "ai-agents",
         "claude"
       ],
-      "published": "2026-12-30T19:36:04Z"
+      "published": "2026-12-31T17:24:32Z"
     },
     {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "score": 216058,
+      "score": 216134,
       "tags": [
         "AI/Agent",
         "ai",
         "apis",
         "automation"
       ],
-      "published": "2026-12-30T19:30:26Z"
+      "published": "2026-12-31T16:37:46Z"
     },
     {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "score": 191955,
+      "score": 192041,
       "tags": [
         "AI/Agent",
         "deepseek",
         "gemma",
         "glm"
       ],
-      "published": "2026-12-30T19:31:54Z"
+      "published": "2026-12-31T17:26:32Z"
     },
     {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "score": 188830,
+      "score": 188850,
       "tags": [
         "AI/Agent",
         "agentic-ai",
         "agentic-workflow",
         "agents"
       ],
-      "published": "2026-12-30T19:30:19Z"
+      "published": "2026-12-31T17:15:03Z"
     }
   ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 135.37,
-      "change_percent": -3.38,
-      "signal": "谨慎",
-      "rationale": "近一交易日涨跌 -3.38%；只作信息展示，不构成投资建议。"
+      "price": 134.61,
+      "change_percent": -1.51,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 -1.51%；只作信息展示，不构成投资建议。"
     },
     {
       "symbol": "600519.SS",
       "name": "贵州茅台",
-      "price": 1532.0,
-      "change_percent": 0.26,
-      "signal": "观望",
-      "rationale": "近一交易日涨跌 +0.26%；只作信息展示，不构成投资建议。"
+      "price": 1568.0,
+      "change_percent": 2.35,
+      "signal": "关注",
+      "rationale": "近一交易日涨跌 +2.35%；只作信息展示，不构成投资建议。"
     }
   ],
   "information_gap": {
     "items": [
       {
-        "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
-        "url": "https://github.com/openai/codex/issues/58530",
+        "title": "RFC 0021 C1 — Docs: carry these decisions into ARCHITECTURE.md",
+        "url": "https://github.com/mattwwarren/isekai/issues/1292",
         "source": "GitHub Issues",
-        "summary": "## Executive summary\n\nThank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator.\n\n**Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a long agent session. I would welcome a shared allowance if it preserves or improves the practical capacity available ",
-        "score": 280.0,
+        "summary": "## Context\n\nRestate this RFC's resolved decisions in `ARCHITECTURE.md` as they shipped, rewording D-FODDER, D-CADENCE, D-HEAL, D-SPEED and D-GROW's `roster_mix` sentence, and D-PRESSURE and D-DEFEATPAY if they stand there by then. The operator approves and merges this pull request; no agent merges it.\n\n## Scope\n\n- **D-FLOORPOINTS — A floor spends a pool of points on its ordinary hostiles.** The pool grows with depth (starting `20 + 2 * floor`, near today's 21 bodies on a generated floor zero) an",
+        "score": 5.0,
         "tags": [],
         "published": "",
         "category": "价格与付费",
         "urgency": "高",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[GOAL] Dependency refresh: latest stable Dart/Flutter/npm packages + cupertino_http 3.x crash fix",
-        "url": "https://github.com/IstiN/flutter_agent_harness/issues/2875",
+        "title": "Rename, join and split the tools in one release; server name tableau",
+        "url": "https://github.com/MarcusJellinghaus/tableau-local-mcp/issues/245",
         "source": "GitHub Issues",
-        "summary": "## Goal — Dependency refresh to latest stable across the repo (v1)\n\n**Every platform manifest in flutter_agent resolves to its latest stable compatible dependency set** — and the one known crash-causing outlier (`cupertino_http 2.4.0`) is upgraded to ≥3.1.0 first — with major-version jumps treated as explicit, separately verified migrations rather than a blind `pub upgrade`.\n\nAudit date: 2026-12-30. Toolchain on the build machine: Flutter 3.50.4 / Dart 3.14.4; repo SDK floors are Dart 3.12.x (iO",
-        "score": 7.0,
+        "summary": "Part of epic #213. See [Dependencies](#dependencies--references).\n\n## Goal\n\nEach tool does one job that fits in one sentence, and no two tools do the same thing. An LLM no longer has to choose between two tools that both change a sheet's title.\n\n## Result in short\n\nChecked against `main` at d8a47c4. What the code can't answer stands under \"Look in Tableau before the merge\".\n\n**76 tools become 66.** All planned joins work. None fails for a technical reason, but some need a rule first, because tod",
+        "score": 4.0,
         "tags": [],
         "published": "",
-        "category": "集成与兼容",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 3 项"
@@ -497,56 +497,56 @@
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Ladybird is now available for Windows",
-        "url": "https://news.ycombinator.com/item?id=51122966",
-        "source": "Hacker News",
-        "summary": "Sure, but donors of any size can and do choose to not renew frequently. Even OpenSSL gave up on exclusively relying on donations and now has a for-profit commercial arm that supports the majority of the project: openssl-corporation.org&#x2F;blog&#x2F;2023-08-08-finances.html Aside from the inconsistent donors, problem #2 with a predominantly donation-driven project is that you end up becoming highly dependent on a few major donors like Cloudflare who may attempt to exert their influence on Ladyb",
-        "score": 0.0,
-        "tags": [],
-        "published": "",
-        "category": "其他",
-        "urgency": "高",
-        "audience": "个人用户",
-        "evidence": "关键词命中 0 项"
-      },
-      {
-        "title": "Disaster recovery on a node with another IP or name: remote appliances refuse the restored control plane, and the documented Re-key cannot reach them",
-        "url": "https://github.com/spatiumnorth/spatiumddi/issues/7261",
+        "title": "Say nothing was sent when Gmail's sign in fails before the email is posted",
+        "url": "https://github.com/danwright32/ovation/issues/1286",
         "source": "GitHub Issues",
-        "summary": "## What happens\n\nThe control plane is lost. It is installed again on a node with another IP or name, and the backup is restored. Remote DNS and DHCP appliances are still running.\n\n- The restore keeps the new install's appliance CA (`backend/app/services/backup/appliance_identity.py`, ~318-331). The remote appliances hold the CA of the old one.\n- The restored self-signed Web UI certificate does not cover the new name and IP, so it is made again (`backend/app/services/appliance/bootstrap.py`, ~151",
-        "score": 0.0,
+        "summary": "When Gmail's sign in has expired, or its token refresh fails, a send stops before any email is posted. Ovation then says it cannot tell whether the email went, and leaves the invoice waiting on the Sent folder check. Nothing was sent, so it should say that, keep the invoice as it was and say to connect Gmail again.\n\n`GmailAuthManager.AuthError` (backstage `Sources/BackstageGoogle/GmailAuthManager.swift:356` and `:360`) is thrown while the token is being fetched. The sends in `Ovation/Mail/Invoic",
+        "score": 1.0,
         "tags": [],
         "published": "",
-        "category": "需求缺口",
+        "category": "可靠性与质量",
         "urgency": "高",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
       },
       {
-        "title": "[Studio/L1B] 实现 Context Slimming 瘦身归因对比、Opt-In AST 策略管理与异常回退熔断",
-        "url": "https://github.com/daivelvy/LexWeir/issues/69",
-        "source": "GitHub Issues",
-        "summary": "## 1. 目标与自包含设计基线\n- **要解决什么问题**：\n  MVP 1.1 额度续航页已实现 Token 构成与上下文膨胀定位，但尚无法展示 `#65` Context Slimming 引擎的真实瘦身效果（瘦身前 vs 瘦身后 Token 对比、日志压缩 vs Opt-In AST 折叠的各自贡献），也缺少符合 Opt-In 原则的瘦身策略配置与异常回退可见性。\n- **期望的可观测行为（Before → After）**：\n  - **Before**：`policy.yaml` 与 Studio 尚无 Context Slimming 策略开关，额度页无法拆分展示 `tokens_saved_log_compactor` 与 `tokens_saved_ast_folding` 归因。\n  - **After**：\n    1. **`L1B` 策略配置扩展（严格 Opt-In）**：在 `policy_loader` 支持可选 `context_slimming` 段（`log_compactor_enabled`、`log_compactor_threshold_by",
+        "title": "rm -rf /usr (2011)",
+        "url": "https://news.ycombinator.com/item?id=51113132",
+        "source": "Hacker News",
+        "summary": "I primarily work out of a monorepo that commits dependencies the way the lord intended. The concept of dev workflows being dependent on whatever random bullshit the local environment has accumulated over months or years is fundamentally broken and wrong imho. &gt; or do you update PATH and restart processes when you install anything Mostly this. But to be honest it just doesn&#x27;t come up very often. Because tools go into the monorepo. Then I invoke a build&#x2F;run command and under the hood ",
         "score": 0.0,
         "tags": [],
         "published": "",
         "category": "可靠性与质量",
         "urgency": "高",
-        "audience": "团队/企业",
-        "evidence": "关键词命中 2 项"
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
       },
       {
-        "title": "Making it lighter, faster and more stable (CPU, RAM, start, Wi-Fi, animations)",
-        "url": "https://github.com/valinet/nbt-aacp/issues/408",
-        "source": "GitHub Issues",
-        "summary": "F3 showed what happens when everybody throws logs and ideas at one problem: it got solved in two days. So let's do the same with speed. I've spent a big part of my time here on making this thing lighter and faster, but there's only so much I can find alone with one car, and I'd like the whole Avengers team on it.\n\nSo this is the one place for everything about it: less CPU, less RAM, faster start, a more stable connection, smoother animations and transitions. Measurements, ideas, theories, stupid",
-        "score": 117.0,
+        "title": "California outlaws free AI tools that won't tag your pictures",
+        "url": "https://news.ycombinator.com/item?id=51133374",
+        "source": "Hacker News",
+        "summary": "How can a bot given today’s restrictions provide customer support? Either it can only tell me information that any LLM with web access can because it has (for good reason) no access to write anything and cannot take decisions or the bot has been given the same level of access and privileges a human, accountable customer support rep gets (at which point your bot will get exploited at far greater cost vs just providing actual service). In the former case, it doesn’t provide actual service, in the ",
+        "score": 0.0,
         "tags": [],
         "published": "",
-        "category": "可靠性与质量",
+        "category": "价格与付费",
+        "urgency": "高",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Postgres store: storage adapter",
+        "url": "https://github.com/loon-rocks/dive/issues/286",
+        "source": "GitHub Issues",
+        "summary": "### Problem\n\n_Missing: the issue was filed with no description._\n\n### Who it is for\n\n_Missing._\n\n### Why now\n\n_Missing._\n\n---\n\n## Remaining work\n\nSix of eight tracked fixes are complete. Two remain open.\n\n- #308 lets a failed schema check recover without restarting.\n- #309 preserves run token uniqueness after session deletion.\n\n## Original triage snapshot (Dive PM, 2026-12-28)\n\n- **Type:** feature (empty body)\n- **Already shipped:** Postgres support landed in PRs that don't reference this issue:",
+        "score": 10.0,
+        "tags": [],
+        "published": "",
+        "category": "需求缺口",
         "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 2 项"
+        "audience": "个人用户",
+        "evidence": "关键词命中 1 项"
       },
       {
         "title": "BFloat16 is not supported on MPS (macOS)",
@@ -562,6 +562,19 @@
         "evidence": "关键词命中 1 项"
       },
       {
+        "title": "Finish estimate says now while jobs are still running",
+        "url": "https://github.com/Cloud-Code-Factory/code-factory/issues/386",
+        "source": "GitHub Issues",
+        "summary": "> *This was generated by AI during triage.*\n\nWith five jobs running, the header's finish chip showed the current time (`~10:10 AM`), and its popover said `0m left`, `2 repos paused, not counted` and `4 repos with Auto off, running jobs only`.\n\n**Cause**, confirmed in the code and against the state of the Mac that showed it. Two rules combine:\n\n1. **A paused repo's running jobs aren't counted.** The global Pause was on, and four of the five jobs had been started by hand in two repos with Auto on.",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
         "title": "Selenium clicking a link where the href is javascript:void[0];",
         "url": "https://stackoverflow.com/questions/16303195/selenium-clicking-a-link-where-the-href-is-javascriptvoid0",
         "source": "Stack Overflow",
@@ -572,6 +585,19 @@
         "category": "可靠性与质量",
         "urgency": "中",
         "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "feat(llm): name the voices in platform transcripts, officials in full and residents as First L.",
+        "url": "https://github.com/getcommunityone/open-navigator/issues/5903",
+        "source": "GitHub Issues",
+        "summary": "Story: SRC-5.1\n\n| Epic | User story |\n|---|---|\n| SRC | SRC-5.1 |\n\n## Problem\n\nThe Stockbridge, GA transcripts (#5890) label voices A, B, C. A reader can't tell the mayor from a resident. The owner asked on 2026-12-31 to give them names by our rules: full names for officials, first name and last initial for the public.\n\nThe naming rules we have (`llm.openpublica.speaker_names.rules`, #5424) read only Open Publica meetings. We also hold no officials for Stockbridge. Each agenda's first page lists",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "个人用户",
         "evidence": "关键词命中 2 项"
       },
       {
@@ -586,45 +612,20 @@
         "urgency": "中",
         "audience": "开发者",
         "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Cloud management controller initialization aborted as CBCM is not enabled. - How to solve this problem?",
-        "url": "https://stackoverflow.com/questions/76607177/cloud-management-controller-initialization-aborted-as-cbcm-is-not-enabled-how",
-        "source": "Stack Overflow",
-        "summary": "<p>I'm wanting to use web automation in python, with selenium, I'm currently using Microsoft Edge as a browser, but whenever I run my code, this error appears and opens a new Microsoft Edge window for a few seconds, then closes right away.</p>\n<p>Python version I use: Python 3.11\nMicrosoft Edge and MS Edge WebDriver Version: 114.0.1823.67\nSelenium Version: 4.10.0</p>\n<p>I've tried using Google Chrome too, but the same error happens.</p>\n<p>Code:</p>\n<pre class=\"lang-py prettyprint-override\"><cod",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
-      },
-      {
-        "title": "Error: Could not start a new session in Selenium",
-        "url": "https://stackoverflow.com/questions/76807867/error-could-not-start-a-new-session-in-selenium",
-        "source": "Stack Overflow",
-        "summary": "<p>I seem to be getting the following error in my Eclipse when running my testcase via my Step Definition in my Automation Framework:</p>\n<pre><code>    org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. \nHost info: host: '192.168.1.104', ip: '2a01:4b00:9f00:8d00:f548:778e:6ba3:875d%en0'\n    at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:549)\n    at org.op",
-        "score": 1.0,
-        "tags": [],
-        "published": "",
-        "category": "可靠性与质量",
-        "urgency": "中",
-        "audience": "开发者",
-        "evidence": "关键词命中 1 项"
       }
     ],
     "category_counts": {
-      "价格与付费": 1,
-      "集成与兼容": 2,
-      "其他": 1,
+      "价格与付费": 2,
+      "可靠性与质量": 6,
+      "集成与兼容": 1,
       "需求缺口": 1,
-      "可靠性与质量": 7
+      "其他": 1,
+      "隐私与合规": 1
     },
     "next_actions": [
-      "优先验证「可靠性与质量」：今天出现 7 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「集成与兼容」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
-      "优先验证「价格与付费」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+      "优先验证「可靠性与质量」：今天出现 6 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「价格与付费」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 1 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
     ],
     "llm_status": "规则分类（LLM 未启用）"
   }
