@@ -1,0 +1,630 @@
+{
+  "generated_at": "2027-01-02 01:39 CST",
+  "disclaimer": "股票模块仅供信息参考，不构成任何投资建议。用户内容会保留来源链接，分类是自动初筛，使用前请回看原文。",
+  "ai_news": [
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 18:12:39 GMT"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Mon, 21 Dec 2026 17:08:49 GMT"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 19:24:18 GMT"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 17:52:43 GMT"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 12:20:44 GMT"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "score": 0.0,
+      "tags": [
+        "AI/科技"
+      ],
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "source": "GitHub",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "score": 519169,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai",
+        "android"
+      ],
+      "published": "2027-01-01T17:38:39Z"
+    },
+    {
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "source": "GitHub",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "score": 397246,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "assistant",
+        "crustacean"
+      ],
+      "published": "2027-01-01T17:28:34Z"
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "score": 346868,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "brainstorming",
+        "coding"
+      ],
+      "published": "2027-01-01T17:37:35Z"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "GitHub",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "score": 333006,
+      "tags": [
+        "AI/Agent",
+        "ai-agents",
+        "anthropic",
+        "claude"
+      ],
+      "published": "2027-01-01T17:37:58Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 278731,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2027-01-01T17:34:37Z"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub",
+      "summary": "The agent that grows with you",
+      "score": 278731,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "published": "2027-01-01T17:34:37Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 228069,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2027-01-01T17:38:44Z"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 228069,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "ai-agents",
+        "ai-crawler"
+      ],
+      "published": "2027-01-01T17:38:44Z"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "score": 223683,
+      "tags": [
+        "AI/Agent",
+        "agent-skills",
+        "ai-agents",
+        "claude"
+      ],
+      "published": "2027-01-01T17:37:57Z"
+    },
+    {
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "score": 216221,
+      "tags": [
+        "AI/Agent",
+        "ai",
+        "apis",
+        "automation"
+      ],
+      "published": "2027-01-01T17:26:38Z"
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "source": "GitHub",
+      "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "score": 192126,
+      "tags": [
+        "AI/Agent",
+        "deepseek",
+        "gemma",
+        "glm"
+      ],
+      "published": "2027-01-01T17:36:55Z"
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "source": "GitHub",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "score": 188873,
+      "tags": [
+        "AI/Agent",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents"
+      ],
+      "published": "2027-01-01T17:39:03Z"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 134.85,
+      "change_percent": -1.33,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 -1.33%；只作信息展示，不构成投资建议。"
+    },
+    {
+      "symbol": "600519.SS",
+      "name": "贵州茅台",
+      "price": 1568.0,
+      "change_percent": 0.0,
+      "signal": "观望",
+      "rationale": "近一交易日涨跌 +0.00%；只作信息展示，不构成投资建议。"
+    }
+  ],
+  "information_gap": {
+    "items": [
+      {
+        "title": "Is there a way in MCP to stream a LLM response chunk by chunk back to the client?",
+        "url": "https://stackoverflow.com/questions/79850215/is-there-a-way-in-mcp-to-stream-a-llm-response-chunk-by-chunk-back-to-the-client",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm using FastMCP in python to implement a <strong>MCP server</strong>. Currently I run into a problem when it comes to <strong>streaming</strong> of the <strong>generated tokens from the LLM</strong>. I don't want to wait for the completed response and return the whole text, I rather want to stream chunk by chunk to improve the response time for the user. This seems to be a valid use case to me when working with MCP.</p>\n<p>I don't have control about the Client, since I'm using Clients like ",
+        "score": 4.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "test: symlink tests fail on Windows without permission to create symlinks",
+        "url": "https://github.com/ossf/cve-bin-tool/issues/6811",
+        "source": "GitHub Issues",
+        "summary": "### Description\n\nTwo tests fail on Windows when the user is not allowed to create symbolic links. This is the default for a normal user without Developer Mode.\n\n- `test_dirwalk_symlink_exclusion` in `test/test_util.py`\n- `test_generate_config_refuses_preexisting_symlink` in `test/test_cli.py`\n\nBoth tests create a symlink without checking whether the system allows it, so they stop during setup and never reach the code they are meant to check.\n\n### To reproduce\n\nOn Windows, as a normal user with D",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Show HN: Toil-radar – estimate DevOps toil from Git history and GitHub Actions",
+        "url": "https://news.ycombinator.com/item?id=51143533",
+        "source": "Hacker News",
+        "summary": "I like that this starts from signals teams already leave behind — reverts, hotfix merges, CI re-runs, manual dispatches — instead of asking people to log toil in yet another tracker. The exact minute estimates will always be debatable, but a ranked list of recurring pain is enough to start the right automation conversation. The broken-main handling seems especially well thought through: counting an episode once and tying it to the commit that turned the branch red avoids the usual double-countin",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "高",
+        "audience": "团队/企业",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "NPCs travel along: same result for free text, exit clicks and fast travel",
+        "url": "https://github.com/jschm42/taleweaver/issues/381",
+        "source": "GitHub Issues",
+        "summary": "An NPC who invites the hero along gets lost when the player uses the UI instead of free text.\n\n## Today\n- Free text (\"Follow Emily\"): Pass 1 can set `new_scene_id` and a `moved_entities` entry, so hero and NPC both change scenes (if the NPC is moveable and the scene is in its `allowed_scenes`).\n- Clicking the exit (`/traverse_exit`): only the active companion comes along (`engine/party/follow.py`). Every other NPC stays behind.\n\nFound by reading the code, not reproduced in a running game yet.\n\n#",
+        "score": 0.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "高",
+        "audience": "开发者",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Suppress LLama.Cpp stats output",
+        "url": "https://stackoverflow.com/questions/76567814/suppress-llama-cpp-stats-output",
+        "source": "Stack Overflow",
+        "summary": "<p>How can I suppress LLama.Cpp stats output in LangChain?</p>\n<p>Equivalent code:</p>\n<pre><code>llm = LlamaCpp(model_path=...,  ....)\nllm('who is Caesar')\n</code></pre>\n<p>Input/output:</p>\n<pre class=\"lang-none prettyprint-override\"><code>&gt; who is Caesar?\n\n Julius Caesar was a Roman general and statesman who played a critical role in the events that led to the demise of the Roman Republic and the rise of the Roman Empire. He is widely considered one of Rome's greatest warlords and is often",
+        "score": 7.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "Selenium clicking a link where the href is javascript:void[0];",
+        "url": "https://stackoverflow.com/questions/16303195/selenium-clicking-a-link-where-the-href-is-javascriptvoid0",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm trying to see if when a link is clicked a report is generated on the page using Selenium WebDriver with Java.</p>\n\n<p>What happens is there are a bunch of links on a page, most of them when clicked go to another page where I have automated filling in the details and submitting the form to check the report is generated. </p>\n\n<p>However, there are three reports that when clicked cause some JS to run and after a few seconds, a new link is displayed on the same page to download the report.</",
+        "score": 3.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "[Issue]: Model weigths are being downloaded to `XDG_CONFIG_HOME`",
+        "url": "https://github.com/ROCm/FastFlowLM/issues/782",
+        "source": "GitHub Issues",
+        "summary": "### Problem Description\n\nFastFlowLM downloads quite big binary blobs into the `.config` directory:\n\n```\n$ flm run qwen3.8-mtp:27b\n[...]\n[FLM]  Overall progress:  1/6 files\n[FLM]  Downloading 2/6: model.q4nx\n[FLM]  Downloading: 99.9% (16293.3MB / 16305.3MB)\n[FLM]  Checking Hash...\n```\n\nThe basedir specification (https://specifications.freedesktop.org/basedir/latest/#variables) would assume that this is instead placed into `$XDG_CACHE_HOME` (i.e. like the huggingface cli downloads into `~/.cache/h",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "How can I decode a QR code from a local image file (.png) in JS?",
+        "url": "https://stackoverflow.com/questions/67961249/how-can-i-decode-a-qr-code-from-a-local-image-file-png-in-js",
+        "source": "Stack Overflow",
+        "summary": "<p>I am trying to create a Cypress test that decodes a QR code from a webpage/pdf. I managed to take a screenshot using cy.screenshot(), but I don't find a way to extract the information from the QR image/PNG. Here is what I've tried using @nuintun/qrcode but I get an error: Failed to load image...</p>\n<pre class=\"lang-js prettyprint-override\"><code>it('Takes QR Code Screenshot and Read QR Image', () =&gt; {\n    cy.get('#image').screenshot('qrcode', {\n        onAfterScreenshot($el, props) {\n    ",
+        "score": 2.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "LLM chats: let the model search earlier chats",
+        "url": "https://github.com/nulldxx/comfy-chatbot/issues/34",
+        "source": "GitHub Issues",
+        "summary": "## Problem\nThe model can't look anything up in earlier chats. Memory holds only short facts about the user, so \"what did we decide about X last month?\" has no answer.\n\n## Proposal\nTwo tools over the saved LLM chats:\n- `search_chats(query)`: chat name, date and a short extract for each match. The sidebar search already matches names and message text (`GET /api/chats?q=`), so share that code.\n- `read_chat(name)`: one chat's text, cut to a limit.\n\nPlain text search is enough to start with; embeddin",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "集成与兼容",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      },
+      {
+        "title": "LLM chats: support more than one set of tools in an answer",
+        "url": "https://github.com/nulldxx/comfy-chatbot/issues/31",
+        "source": "GitHub Issues",
+        "summary": "## Problem\n`basalt.chat(tools=…)` takes one object with `definitions` and `run(name, arguments)`, and `WebTools` is the only one. `start_llm_chat_turn` passes it, or nothing. A second tool has nowhere to go.\n\n## Proposal\n- Add a small class that combines several tool sets: it joins their `definitions` and sends each `run` to the set that owns the name. `basalt.chat` needs no change.\n- Move what every set needs out of `WebTools`: parsing the model's JSON arguments, the cancel check, and the \"no t",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "其他",
+        "urgency": "低",
+        "audience": "个人用户",
+        "evidence": "关键词命中 0 项"
+      },
+      {
+        "title": "Every repository gets its own toolchain: versions of Node.js, Python, .NET and others per project, in the sandbox, on Windows, Linux, WSL and macOS (design and phases)",
+        "url": "https://github.com/mcbelton/proofkin/issues/5034",
+        "source": "GitHub Issues",
+        "summary": "**Asked for by the owner:** *\"proofkin boss/peer/workers should be able to handle multiple versions of nodejs and python scoped to repo/project, think similar line for other dependencies to make the development generic and seamless (for example one product with several kinds of C# and an AI runtime) - sandboxed (linux / linux wsl / windows / mac as needed)\"*\n\nThis issue is the design. The phases at the end are its child issues. What it says of today's code was read on `main` at `a688d35c` (2027-",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "隐私与合规",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 2 项"
+      },
+      {
+        "title": "Cloud management controller initialization aborted as CBCM is not enabled. - How to solve this problem?",
+        "url": "https://stackoverflow.com/questions/76607177/cloud-management-controller-initialization-aborted-as-cbcm-is-not-enabled-how",
+        "source": "Stack Overflow",
+        "summary": "<p>I'm wanting to use web automation in python, with selenium, I'm currently using Microsoft Edge as a browser, but whenever I run my code, this error appears and opens a new Microsoft Edge window for a few seconds, then closes right away.</p>\n<p>Python version I use: Python 3.11\nMicrosoft Edge and MS Edge WebDriver Version: 114.0.1823.67\nSelenium Version: 4.10.0</p>\n<p>I've tried using Google Chrome too, but the same error happens.</p>\n<p>Code:</p>\n<pre class=\"lang-py prettyprint-override\"><cod",
+        "score": 1.0,
+        "tags": [],
+        "published": "",
+        "category": "可靠性与质量",
+        "urgency": "中",
+        "audience": "开发者",
+        "evidence": "关键词命中 1 项"
+      }
+    ],
+    "category_counts": {
+      "集成与兼容": 4,
+      "可靠性与质量": 5,
+      "其他": 2,
+      "隐私与合规": 1
+    },
+    "next_actions": [
+      "优先验证「可靠性与质量」：今天出现 5 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「集成与兼容」：今天出现 4 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。",
+      "优先验证「其他」：今天出现 2 条公开用户信号，打开来源链接复核原话并判断是否值得访谈。"
+    ],
+    "llm_status": "规则分类（LLM 未启用）"
+  }
+}
